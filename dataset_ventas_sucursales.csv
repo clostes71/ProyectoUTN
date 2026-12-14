@@ -1,0 +1,1051 @@
+﻿id_venta,fecha,sucursal,canal_venta,categoria,producto,cantidad,precio_unitario,descuento_pct,total_venta,medio_pago,vendedor
+VTA-10353,2025-05-12,Morón,Salón,Herramientas,Taladro Percutor 650W,3,87310.93,15.0,222642.87,Transferencia,V. Romero
+VTA-10690,2025-10-31,Avellaneda,Venta Online,Jardinería,Manguera Reforzada 25m,2,30206.44,10.0,54371.59,Efectivo,M. Gómez
+VTA-10486,2025-05-14,Almagro,Salón,Herramientas,Sierra Circular 1400W,1,139849.19,15.0,118871.81,Billetera Virtual,A. López
+VTA-10389,2025-08-30,Almagro,Salón,Construcción,Membrana Asfáltica 10m,1,48464.22,10.0,43617.8,Tarjeta de Débito,C. Rodríguez
+VTA-10032,2025-05-06,Palermo,salón,Construcción,Membrana Asfáltica 10m,2,52353.98,20.0,83766.37,Billetera Virtual,G. Martínez
+VTA-10443,2025-07-28,Caballito,Salón,Construcción,Adhesivo Cerámico 30kg,1,14996.56,0.0,14996.56,Tarjeta de Crédito,N. Torres
+VTA-10199,2025-07-25,San Martín,Venta Online,Pinturería,Rodillo Antigota 22cm,1,9015.48,0.0,9015.48,Billetera Virtual,A. López
+VTA-10426,2025-10-05,Avellaneda,Venta Online,Herramientas,Set Destornilladores 12pz,2,26030.17,15.0,44251.29,Transferencia,F. Sosa
+VTA-10108,2025-05-02,Caballito,Venta Online,Jardinería,Manguera Reforzada 25m,1,33307.61,20.0,26646.09,Transferencia,A. López
+VTA-10715,2025-08-15,Belgrano,Salón,Electricidad,Disyuntor Diferencial 2x40A,1,45863.12,10.0,41276.81,Tarjeta de Débito,M. Gómez
+VTA-10553,2025-06-29,Belgrano,Retiro en Sucursal,Construcción,Membrana Asfáltica 10m,1,46999.86,10.0,42299.87,Tarjeta de Débito,J. Pérez
+VTA-10676,2025-10-24,Almagro,,Jardinería,Bordeadora Eléctrica 500W,4,66832.31,0.0,267329.24,Tarjeta de Crédito,G. Martínez
+VTA-10159,2025-08-13,San Martín,Salón,Pinturería,Enduido Interior 10kg,3,22514.5,10.0,60789.15,Tarjeta de Débito,F. Sosa
+VTA-10476,2025-10-02,Caballito,Venta Online,Jardinería,Manguera Reforzada 25m,1,33302.43,0.0,33302.43,Billetera Virtual,F. Sosa
+VTA-10424,2025-07-31,Belgrano,Venta Online,Jardinería,Manguera Reforzada 25m,2,32439.83,0.0,64879.66,Billetera Virtual,C. Rodríguez
+VTA-10617,2025-09-11,Avellaneda,venta online,Herramientas,Amoladora Angular 115mm,4,69031.22,15.0,234706.15,Tarjeta de Crédito,M. Gómez
+VTA-10618,2025-12-05,Almagro,Salón,Electricidad,Térmica Bipolar 2x20A,1,,0.0,13413.93,Efectivo,A. López
+VTA-10484,2025-12-09,Caballito,Salón,Pinturería,Látex Interior Blanco 20L,1,85596.04,0.0,85596.04,Efectivo,F. Sosa
+VTA-10885,2025-05-18,Belgrano,salón,Jardinería,Tijera de Podar Profesional,1,18667.76,0.0,18667.76,Tarjeta de Débito,S. Díaz
+VTA-10651,2025-10-18,Belgrano,Retiro en Sucursal,Electricidad,Pack 10 Lámparas LED 12W,1,17925.06,5.0,17028.81,Tarjeta de Crédito,J. Pérez
+VTA-10245,2025-06-14,MORÓN,Salón,Construcción,Membrana Asfáltica 10m,1,51827.72,0.0,51827.72,Transferencia,V. Romero
+VTA-10848,2025-11-20,Almagro,Venta Online,Jardinería,Manguera Reforzada 25m,3,27813.81,0.0,83441.43,Efectivo,L. Fernández
+VTA-10983,2025-01-14,Belgrano,Salón,Electricidad,Cable Unipolar 2.5mm 100m,2,57039.88,0.0,114079.76,Efectivo,L. Fernández
+VTA-10829,2025-12-31,Caballito,Salón,Jardinería,Tijera de Podar Profesional,1,18985.43,0.0,18985.43,TARJETA DE DÉBITO,F. Sosa
+VTA-10571,2025-04-24,Avellaneda,Venta Online,Pinturería,Esmalte Sintético 4L,5,32749.73,20.0,130998.92,Billetera Virtual,V. Romero
+VTA-10060,2025-03-07,Belgrano,Salón,Construcción,Membrana Asfáltica 10m,1,51018.16,5.0,48467.25,Tarjeta de Débito,V. Romero
+VTA-10291,2025-09-11,Belgrano,Salón,Jardinería,Bordeadora Eléctrica 500W,2,59211.09,20.0,94737.74,Billetera Virtual,G. Martínez
+VTA-10071,2025-05-13,Palermo,Salón,Jardinería,Tijera de Podar Profesional,2,21957.42,0.0,43914.84,,L. Fernández
+VTA-10345,2025-03-14,Belgrano,Retiro en Sucursal,Construcción,Membrana Asfáltica 10m,2,48566.91,0.0,97133.82,Tarjeta de Débito,N. Torres
+VTA-10185,2025-08-28,Morón,Venta Telefónica,Pinturería,Látex Interior Blanco 20L,1,75125.67,5.0,71369.39,Transferencia,F. Sosa
+VTA-10142,2025-06-10,Belgrano,Salón,Construcción,Membrana Asfáltica 10m,1,51745.36,0.0,51745.36,Efectivo,M. Gómez
+VTA-10391,2025-11-20,Almagro,Salón,Herramientas,Taladro Percutor 650W,1,88434.9,10.0,79591.41,Billetera Virtual,M. Gómez
+VTA-10492,2025-04-28,Almagro,Retiro en Sucursal,Jardinería,Manguera Reforzada 25m,1,28454.77,15.0,24186.55,Transferencia,N. Torres
+VTA-10827,2025-02-09,Palermo,Venta Online,Construcción,Membrana Asfáltica 10m,3,50966.1,10.0,137608.47,Billetera Virtual,V. Romero
+VTA-10102,2025-06-12,Avellaneda,Venta Online,construcción,Membrana Asfáltica 10m,1,45944.63,5.0,43647.4,Efectivo,C. Rodríguez
+VTA-10750,2025-01-15,Almagro,Venta Online,Electricidad,Térmica Bipolar 2x20A,10,13088.46,0.0,130884.6,Tarjeta de Crédito,C. Rodríguez
+VTA-10552,2025-02-27,Avellaneda,Salón,Electricidad,Pack 10 Lámparas LED 12W,1,16303.62,5.0,15488.44,Efectivo,M. Gómez
+VTA-10307,2025-02-05,Belgrano,Venta Online,Jardinería,Tijera de Podar Profesional,1,19165.05,0.0,19165.05,Tarjeta de Débito,S. Díaz
+VTA-10987,2025-10-10,Belgrano,Retiro en Sucursal,Construcción,Adhesivo Cerámico 30kg,1,15813.24,5.0,15022.58,Tarjeta de Débito,M. Gómez
+VTA-10322,2025-01-19,Belgrano,Retiro en Sucursal,Construcción,Cemento Portland 50kg,1,11665.14,5.0,11081.88,Efectivo,L. Fernández
+VTA-10800,2025-10-19,Morón,Retiro en Sucursal,Herramientas,Set Destornilladores 12pz,2,23313.58,5.0,44295.8,Transferencia,V. Romero
+VTA-10731,2025-02-20,Avellaneda,Salón,Herramientas,Llave Francesa Ajustable,8,19541.19,0.0,156329.52,Efectivo,M. Gómez
+VTA-10678,2025-09-11,Almagro,Salón,Herramientas,Llave Francesa Ajustable,1,20519.76,0.0,20519.76,Tarjeta de Crédito,G. Martínez
+VTA-10654,2025-03-13,San Martín,Salón,Jardinería,Bordeadora Eléctrica 500W,1,61822.94,0.0,61822.94,Efectivo,V. Romero
+VTA-10077,2025-01-24,San Martín,Venta Online,Pinturería,Enduido Interior 10kg,1,20380.87,0.0,20380.87,Transferencia,V. Romero
+VTA-10193,2025-12-19,San Martín,Salón,Construcción,Adhesivo Cerámico 30kg,1,15434.75,0.0,15434.75,Efectivo,J. Pérez
+VTA-10087,2025-01-11,Morón,VENTA ONLINE,Electricidad,Cable Unipolar 2.5mm 100m,1,59541.58,0.0,59541.58,Transferencia,A. López
+VTA-10459,2025-12-04,Morón,Venta Telefónica,Construcción,Adhesivo Cerámico 30kg,3,14179.64,0.0,42538.92,Efectivo,J. Pérez
+VTA-10885,2025-05-18,Belgrano,salón,Jardinería,Tijera de Podar Profesional,1,18667.76,0.0,18667.76,Tarjeta de Débito,S. Díaz
+VTA-10919,2025-04-19,Caballito,Salón,Electricidad,Pack 10 Lámparas LED 12W,4,15820.0,0.0,63280.0,Billetera Virtual,V. Romero
+VTA-11004,2025-02-25,Morón,Salón,Pinturería,Rodillo Antigota 22cm,3,8925.0,0.0,26775.0,Efectivo,S. Díaz
+VTA-10310,2025-12-20,San Martín,Retiro en Sucursal,Electricidad,Disyuntor Diferencial 2x40A,2,44249.09,5.0,84073.27,Efectivo,G. Martínez
+VTA-10744,2025-02-18,Belgrano,Salón,Herramientas,Sierra Circular 1400W,2,160984.38,0.0,321968.76,Tarjeta de Crédito,A. López
+VTA-10874,2025-12-21,Palermo,Retiro en Sucursal,Jardinería,Manguera Reforzada 25m,1,31123.4,0.0,31123.4,Transferencia,G. Martínez
+VTA-10399,2025-08-31,Avellaneda,Salón,Herramientas,Set Destornilladores 12pz,1,25337.27,0.0,25337.27,Billetera Virtual,N. Torres
+VTA-10617,2025-09-11,Avellaneda,venta online,Herramientas,Amoladora Angular 115mm,4,69031.22,15.0,234706.15,Tarjeta de Crédito,M. Gómez
+VTA-10050,2025-03-17,San Martín,Salón,Construcción,Membrana Asfáltica 10m,1,53757.48,0.0,53757.48,Billetera Virtual,C. Rodríguez
+VTA-10200,2025-11-16,Avellaneda,VENTA ONLINE,Pinturería,Látex Interior Blanco 20L,3,80244.9,0.0,240734.7,Efectivo,M. Gómez
+VTA-10599,2025-11-01,San Martín,Retiro en Sucursal,ELECTRICIDAD,Pack 10 Lámparas LED 12W,1,18017.47,0.0,18017.47,Tarjeta de Débito,J. Pérez
+VTA-10970,2025-12-01,Avellaneda,Salón,Herramientas,Llave Francesa Ajustable,2,20213.62,0.0,40427.24,Transferencia,J. Pérez
+VTA-10883,2025-10-27,Caballito,Salón,Herramientas,Llave Francesa Ajustable,2,19947.59,0.0,39895.18,Transferencia,F. Sosa
+VTA-10429,2025-01-17,Palermo,Retiro en Sucursal,Herramientas,Sierra Circular 1400W,3,162923.03,10.0,439892.18,Billetera Virtual,S. Díaz
+VTA-10498,2025-07-06,Morón,Salón,Construcción,Cemento Portland 50kg,8,12239.24,5.0,93018.22,Tarjeta de Crédito,A. López
+VTA-10604,2025-12-04,Avellaneda,Salón,Jardinería,Manguera Reforzada 25m,1,31255.33,0.0,31255.33,Efectivo,A. López
+VTA-10011,2025-04-23,Almagro,salón,Herramientas,Taladro Percutor 650W,1,95388.75,0.0,95388.75,Transferencia,N. Torres
+VTA-10889,2025-07-03,San Martín,Salón,Jardinería,Tijera de Podar Profesional,1,20656.94,0.0,20656.94,Tarjeta de Débito,L. Fernández
+VTA-10671,2025-08-30,Belgrano,Salón,Construcción,Cemento Portland 50kg,2,11422.18,0.0,22844.36,Efectivo,M. Gómez
+VTA-10938,2025-03-01,Morón,Salón,Construcción,Adhesivo Cerámico 30kg,8,16149.97,0.0,129199.76,Tarjeta de Débito,S. Díaz
+VTA-10929,2025-06-05,Palermo,Venta Online,Pinturería,Rodillo Antigota 22cm,2,9541.12,15.0,16219.9,Efectivo,S. Díaz
+VTA-10558,2025-08-27,Avellaneda,Retiro en Sucursal,Herramientas,Llave Francesa Ajustable,2,19477.34,15.0,33111.48,Efectivo,L. Fernández
+VTA-10637,2025-07-14,Avellaneda,Venta Online,Construcción,Adhesivo Cerámico 30kg,4,14489.64,0.0,57958.56,TRANSFERENCIA,S. Díaz
+VTA-10834,2025-03-12,Belgrano,Venta Online,Construcción,Membrana Asfáltica 10m,4,49911.12,0.0,199644.48,Billetera Virtual,N. Torres
+VTA-10372,2025-05-24,Morón,Salón,Herramientas,Amoladora Angular 115mm,8,60566.38,0.0,484531.04,Efectivo,A. López
+VTA-10835,2025-07-29,Caballito,Salón,Construcción,Adhesivo Cerámico 30kg,8,15661.34,10.0,112761.65,Efectivo,L. Fernández
+VTA-10583,2025-01-03,Belgrano,Retiro en Sucursal,Pinturería,Esmalte Sintético 4L,2,36304.26,0.0,72608.52,Tarjeta de Crédito,N. Torres
+VTA-10334,2025-01-26,Avellaneda,Salón,Pinturería,Látex Interior Blanco 20L,4,88952.71,0.0,355810.84,Billetera Virtual,C. Rodríguez
+VTA-10946,2025-04-19,Belgrano,Venta Online,Construcción,Membrana Asfáltica 10m,8,50592.71,0.0,404741.68,Transferencia,V. Romero
+VTA-10211,2025-03-04,Belgrano,Venta Online,Construcción,Adhesivo Cerámico 30kg,8,16482.4,10.0,118673.28,,G. Martínez
+VTA-11020,2025-09-15,Avellaneda,Venta Online,Electricidad,Pack 10 Lámparas LED 12W,1,18488.17,0.0,18488.17,Tarjeta de Crédito,M. Gómez
+VTA-10458,2025-07-06,Belgrano,Salón,Pinturería,Esmalte Sintético 4L,1,37449.0,0.0,37449.0,Billetera Virtual,N. Torres
+VTA-10089,2025-06-18,Caballito,Venta Online,Electricidad,Térmica Bipolar 2x20A,2,13908.92,0.0,27817.84,Efectivo,A. López
+VTA-10880,2025-09-27,Morón,Venta Telefónica,Construcción,Membrana Asfáltica 10m,1,46227.62,15.0,39293.48,Tarjeta de Débito,C. Rodríguez
+VTA-10351,2025-06-12,Morón,venta telefónica,Pinturería,Látex Interior Blanco 20L,1,88712.33,5.0,84276.71,Tarjeta de Débito,J. Pérez
+VTA-10219,2025-09-16,Caballito,Salón,Herramientas,Set Destornilladores 12pz,2,24071.22,0.0,48142.44,TARJETA DE DÉBITO,G. Martínez
+VTA-10414,2025-08-24,Caballito,Retiro en Sucursal,Construcción,Cemento Portland 50kg,1,12895.16,0.0,12895.16,Transferencia,G. Martínez
+VTA-10278,2025-03-19,Palermo,Venta Telefónica,Construcción,Cemento Portland 50kg,5,11604.49,0.0,58022.45,Tarjeta de Débito,J. Pérez
+VTA-10960,2025-06-01,Morón,Salón,Construcción,Cemento Portland 50kg,1,12308.37,5.0,11692.95,Tarjeta de Crédito,N. Torres
+VTA-10926,2025-12-07,almagro,Retiro en Sucursal,Pinturería,Enduido Interior 10kg,1,22140.18,5.0,21033.17,Tarjeta de Crédito,V. Romero
+VTA-10214,2025-11-23,Almagro,Salón,CONSTRUCCIÓN,Adhesivo Cerámico 30kg,1,16183.38,10.0,14565.04,Tarjeta de Crédito,F. Sosa
+VTA-10097,2025-10-03,Caballito,Salón,Jardinería,Tijera de Podar Profesional,5,19996.12,10.0,89982.54,Tarjeta de débito,N. Torres
+VTA-10079,2025-03-19,Almagro,Retiro en Sucursal,Electricidad,Cable Unipolar 2.5mm 100m,1,62034.32,10.0,55830.89,Billetera Virtual,N. Torres
+VTA-10704,2025-03-12,Almagro,Salón,Construcción,Adhesivo Cerámico 30kg,1,15699.45,10.0,14129.51,Billetera Virtual,A. López
+VTA-10137,2025-02-13,San Martín,Salón,Jardinería,Bordeadora Eléctrica 500W,1,64002.83,5.0,60802.69,Transferencia,N. Torres
+VTA-10209,2025-10-07,Palermo,Venta Online,Electricidad,Térmica Bipolar 2x20A,1,12355.66,0.0,12355.66,Tarjeta de Débito,A. López
+VTA-10523,2025-03-23,Avellaneda,Venta Online,Jardinería,Tijera de Podar Profesional,2,19001.35,0.0,38002.7,Efectivo,G. Martínez
+VTA-10838,2025-05-21,Morón,Salón,Jardinería,Manguera Reforzada 25m,2,28040.96,0.0,56081.92,BILLETERA VIRTUAL,G. Martínez
+VTA-10733,2025-09-16,,Salón,Jardinería,Tijera de Podar Profesional,3,18593.91,20.0,44625.38,Tarjeta de Crédito,S. Díaz
+VTA-10569,2025-04-29,Avellaneda,Salón,Herramientas,Llave Francesa Ajustable,4,17582.71,0.0,70330.84,Efectivo,M. Gómez
+VTA-10261,2025-07-23,Morón,salón,Electricidad,Térmica Bipolar 2x20A,1,13101.51,15.0,11136.28,Transferencia,M. Gómez
+VTA-10468,2025-04-21,Caballito,Venta Online,Construcción,Adhesivo Cerámico 30kg,500,14564.88,5.0,7282440.0,Billetera Virtual,M. Gómez
+VTA-10040,2025-05-17,Almagro,Venta Online,Herramientas,Llave Francesa Ajustable,4,20239.8,0.0,80959.2,Transferencia,J. Pérez
+VTA-10031,2025-08-23,Belgrano,Venta Telefónica,Herramientas,Taladro Percutor 650W,2,89889.78,0.0,179779.56,Efectivo,L. Fernández
+VTA-10698,2025-09-27,Almagro,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,2,40089.41,0.0,80178.82,Tarjeta de Crédito,F. Sosa
+VTA-10452,2025-11-12,Avellaneda,Salón,Jardinería,Bordeadora Eléctrica 500W,1,62723.51,0.0,62723.51,Transferencia,M. Gómez
+VTA-10055,2025-11-17,Almagro,Salón,Herramientas,Set Destornilladores 12pz,1,24424.02,10.0,21981.62,Tarjeta de Crédito,M. Gómez
+VTA-10024,2025-02-20,San Martín,Venta Online,Jardinería,Bordeadora Eléctrica 500W,5,67484.16,10.0,303678.72,Tarjeta de Débito,S. Díaz
+VTA-11008,2025-03-03,Almagro,Salón,Electricidad,Disyuntor Diferencial 2x40A,1,47704.43,5.0,45319.21,Tarjeta de Crédito,G. Martínez
+VTA-10114,2025-07-07,San Martín,Venta Online,Herramientas,Set Destornilladores 12pz,2,25904.2,5.0,49217.98,Efectivo,N. Torres
+VTA-10110,2025-06-30,Almagro,Venta Online,Jardinería,Manguera Reforzada 25m,3,31481.03,5.0,89720.94,Tarjeta de Débito,L. Fernández
+VTA-10507,2025-09-24,Caballito,Salón,Pinturería,Látex Interior Blanco 20L,1,76050.62,0.0,76050.62,Tarjeta de Crédito,C. Rodríguez
+VTA-10967,2025-11-30,San Martín,Salón,Jardinería,Bordeadora Eléctrica 500W,10,64054.15,0.0,640541.5,Transferencia,M. Gómez
+VTA-10950,2025-07-31,Avellaneda,Salón,Electricidad,Cable Unipolar 2.5mm 100m,4,58144.79,15.0,197692.29,Efectivo,V. Romero
+VTA-10004,2025-02-17,Caballito,Salón,Electricidad,Pack 10 Lámparas LED 12W,3,18338.52,0.0,55015.56,Transferencia,L. Fernández
+VTA-10276,2025-11-28,Belgrano,Salón,Construcción,Adhesivo Cerámico 30kg,1,16918.52,0.0,16918.52,Efectivo,C. Rodríguez
+VTA-10657,2025-02-06,San Martín,Venta Online,Construcción,Membrana Asfáltica 10m,5,45783.0,5.0,217469.25,Tarjeta de Débito,M. Gómez
+VTA-10785,2025-02-17,Caballito,Salón,Pinturería,Enduido Interior 10kg,4,20324.59,0.0,81298.36,Transferencia,A. López
+VTA-10855,2025-02-16,Morón,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,2,41867.77,0.0,83735.54,Efectivo,V. Romero
+VTA-10760,2025-01-18,Palermo,Retiro en Sucursal,Construcción,Adhesivo Cerámico 30kg,5,16241.35,0.0,81206.75,Transferencia,L. Fernández
+VTA-10797,2025-03-06,Almagro,Salón,Herramientas,Taladro Percutor 650W,1,92582.55,0.0,92582.55,Transferencia,M. Gómez
+VTA-10077,2025-01-24,San Martín,Venta Online,Pinturería,Enduido Interior 10kg,1,20380.87,0.0,20380.87,Transferencia,V. Romero
+VTA-10395,2025-01-24,Palermo,Retiro en Sucursal,Construcción,Membrana Asfáltica 10m,2,50594.77,0.0,101189.54,Tarjeta de Débito,J. Pérez
+VTA-10487,2025-10-03,Morón,venta online,Electricidad,Térmica Bipolar 2x20A,2,14290.14,10.0,25722.25,Efectivo,V. Romero
+VTA-10615,2025-03-30,Avellaneda,Venta Online,Jardinería,Manguera Reforzada 25m,320,28213.07,0.0,9028182.4,Tarjeta de Crédito,V. Romero
+VTA-10878,2025-03-31,Palermo,Retiro en Sucursal,Pinturería,Esmalte Sintético 4L,1,33632.72,0.0,33632.72,Tarjeta de Crédito,G. Martínez
+VTA-10175,2025-04-06,CABALLITO,Venta Online,Electricidad,Pack 10 Lámparas LED 12W,3,18318.79,0.0,54956.37,Billetera Virtual,M. Gómez
+VTA-10918,2025-08-08,San Martín,Salón,Herramientas,Set Destornilladores 12pz,1,24859.5,5.0,23616.52,Tarjeta de Crédito,S. Díaz
+VTA-10059,2025-04-23,Palermo,Salón,Herramientas,Llave Francesa Ajustable,2,18310.07,0.0,36620.14,Tarjeta de Débito,V. Romero
+VTA-10266,2025-07-18,Morón,Salón,Jardinería,Bordeadora Eléctrica 500W,1,62799.13,0.0,62799.13,Tarjeta de Débito,A. López
+VTA-10064,2025-08-27,Avellaneda,Salón,Electricidad,Disyuntor Diferencial 2x40A,8,44989.5,5.0,341920.2,Tarjeta de Débito,A. López
+VTA-10790,2025-02-10,Morón,Salón,Pinturería,Esmalte Sintético 4L,1,36953.33,0.0,36953.33,Transferencia,A. López
+VTA-10262,2025-12-15,Belgrano,Venta Online,Herramientas,Sierra Circular 1400W,1,146316.0,0.0,146316.0,Efectivo,M. Gómez
+VTA-10101,2025-08-29,Morón,Venta Telefónica,Electricidad,Térmica Bipolar 2x20A,4,13499.59,10.0,48598.52,Billetera Virtual,S. Díaz
+VTA-10362,2025-08-27,,Salón,Electricidad,Cable Unipolar 2.5mm 100m,2,52932.21,0.0,105864.42,EFECTIVO,F. Sosa
+VTA-10300,2025-04-22,Caballito,Retiro en Sucursal,CONSTRUCCIÓN,Adhesivo Cerámico 30kg,1,15015.68,0.0,15015.68,Tarjeta de Débito,N. Torres
+VTA-10616,2025-04-01,Palermo,Venta Telefónica,Herramientas,Sierra Circular 1400W,3,140903.59,10.0,380439.69,Transferencia,J. Pérez
+VTA-10179,2025-01-18,Almagro,Salón,Electricidad,Pack 10 Lámparas LED 12W,2,16938.42,5.0,32183.0,Transferencia,J. Pérez
+VTA-10934,2025-09-08,Palermo,Venta Online,Jardinería,Bordeadora Eléctrica 500W,1,60873.69,15.0,51742.64,Transferencia,N. Torres
+VTA-10779,2025-06-28,San Martín,Salón,Electricidad,Disyuntor Diferencial 2x40A,3,46913.61,10.0,126666.75,Billetera Virtual,N. Torres
+VTA-10140,2025-05-11,Palermo,Salón,Herramientas,Llave Francesa Ajustable,1,19789.25,0.0,19789.25,Tarjeta de Débito,F. Sosa
+VTA-10804,2025-06-26,Caballito,Salón,Pinturería,Rodillo Antigota 22cm,4,9641.95,5.0,36639.41,,M. Gómez
+VTA-10169,2025-09-26,Palermo,Salón,Jardinería,Tijera de Podar Profesional,10,20503.58,0.0,205035.8,Transferencia,V. Romero
+VTA-10067,2025-12-05,Palermo,Salón,Electricidad,Cable Unipolar 2.5mm 100m,4,60475.42,0.0,241901.68,Efectivo,
+VTA-10257,2025-01-22,Almagro,Salón,Jardinería,Manguera Reforzada 25m,5,29122.35,5.0,138331.16,Efectivo,F. Sosa
+VTA-10068,2025-12-29,Almagro,Salón,Jardinería,Tijera de Podar Profesional,3,19578.32,0.0,58734.96,Transferencia,V. Romero
+VTA-10733,2025-09-16,,Salón,Jardinería,Tijera de Podar Profesional,3,18593.91,20.0,44625.38,Tarjeta de Crédito,S. Díaz
+VTA-10013,2025-05-17,Morón,Venta Online,Herramientas,Set Destornilladores 12pz,2,25405.35,15.0,43189.09,Efectivo,F. Sosa
+VTA-10532,2025-09-26,Avellaneda,Salón,Jardinería,Bordeadora Eléctrica 500W,1,63283.86,5.0,60119.67,Tarjeta de Crédito,L. Fernández
+VTA-10320,2025-09-19,Palermo,Salón,Jardinería,Bordeadora Eléctrica 500W,1,60388.72,0.0,60388.72,Billetera Virtual,L. Fernández
+VTA-10985,2025-02-23,Morón,Retiro en Sucursal,Pinturería,Rodillo Antigota 22cm,3,9076.01,0.0,27228.03,Efectivo,N. Torres
+VTA-10867,2025-02-19,Belgrano,Venta Online,Pinturería,Látex Interior Blanco 20L,2,81173.22,0.0,162346.44,Billetera Virtual,N. Torres
+VTA-10577,2025-02-27,Almagro,Venta Online,Jardinería,Bordeadora Eléctrica 500W,1,60688.19,0.0,60688.19,Transferencia,N. Torres
+VTA-10335,2025-02-18,Caballito,Salón,Pinturería,Látex Interior Blanco 20L,4,74286.53,20.0,237716.9,Tarjeta de Débito,C. Rodríguez
+VTA-10287,2025-08-03,BELGRANO,Salón,Construcción,Adhesivo Cerámico 30kg,2,14609.83,5.0,27758.68,Tarjeta de Débito,F. Sosa
+VTA-10912,2025-08-30,Morón,Salón,Pinturería,Esmalte Sintético 4L,2,38001.77,0.0,76003.54,,F. Sosa
+VTA-10324,2025-08-27,Morón,Salón,Electricidad,Pack 10 Lámparas LED 12W,2,15960.07,0.0,31920.14,Efectivo,N. Torres
+VTA-10891,2025-12-28,Belgrano,Venta Telefónica,Jardinería,Manguera Reforzada 25m,1,27599.5,10.0,24839.55,Transferencia,S. Díaz
+VTA-10537,2025-02-06,Morón,Salón,Pinturería,Látex Interior Blanco 20L,1,75679.11,0.0,75679.11,Tarjeta de Débito,F. Sosa
+VTA-10693,2025-08-14,Palermo,Salón,Pinturería,Látex Interior Blanco 20L,8,84482.63,0.0,675861.04,Transferencia,F. Sosa
+VTA-10650,2025-08-12,Caballito,Retiro en Sucursal,Herramientas,Sierra Circular 1400W,1,144299.56,5.0,137084.58,Transferencia,L. Fernández
+VTA-10529,2025-10-05,Avellaneda,Salón,JARDINERÍA,Bordeadora Eléctrica 500W,1,62464.72,0.0,62464.72,Billetera Virtual,F. Sosa
+VTA-10514,2025-10-01,San Martín,Venta Online,Construcción,Adhesivo Cerámico 30kg,3,14946.85,10.0,40356.5,Billetera Virtual,C. Rodríguez
+VTA-10586,2025-02-14,San martín,Salón,Pinturería,Esmalte Sintético 4L,2,36870.22,5.0,70053.42,Billetera Virtual,N. Torres
+VTA-10003,2025-04-23,Caballito,Venta Online,Herramientas,Amoladora Angular 115mm,1,67556.93,0.0,67556.93,Efectivo,L. Fernández
+VTA-10446,2025-03-11,Avellaneda,Salón,Jardinería,Manguera Reforzada 25m,1,33118.78,5.0,31462.84,Efectivo,G. Martínez
+VTA-10238,2025-06-03,Palermo,Salón,Jardinería,Tijera de Podar Profesional,2,22080.15,0.0,44160.3,TRANSFERENCIA,G. Martínez
+VTA-10496,2025-08-24,,Venta Online,Herramientas,Amoladora Angular 115mm,1,-63604.91,0.0,-63604.91,Efectivo,M. Gómez
+VTA-10782,2025-06-15,Almagro,Salón,Construcción,Membrana Asfáltica 10m,2,51931.58,15.0,88283.69,Billetera Virtual,G. Martínez
+VTA-10328,2025-12-31,Palermo,Salón,Pinturería,Enduido Interior 10kg,1,22893.56,20.0,18314.85,Tarjeta de Crédito,N. Torres
+VTA-10548,2025-06-17,Belgrano,Venta Online,Pinturería,Látex Interior Blanco 20L,10,84608.71,20.0,676869.68,Billetera Virtual,N. Torres
+VTA-10859,2025-05-10,Avellaneda,Venta Online,Construcción,Cemento Portland 50kg,2,13082.15,15.0,22239.65,Tarjeta de Crédito,J. Pérez
+VTA-10530,2025-03-24,San Martín,Salón,Construcción,Adhesivo Cerámico 30kg,2,16485.48,0.0,32970.96,Billetera Virtual,S. Díaz
+VTA-10347,2025-01-31,San Martín,Salón,Pinturería,Látex Interior Blanco 20L,4,87305.1,15.0,296837.34,Efectivo,S. Díaz
+VTA-11018,2025-09-11,Avellaneda,Salón,Jardinería,Bordeadora Eléctrica 500W,3,58003.11,0.0,174009.33,Transferencia,S. Díaz
+VTA-10584,2025-11-04,San Martín,Salón,Jardinería,Manguera Reforzada 25m,2,31144.64,10.0,56060.35,Tarjeta de Crédito,M. Gómez
+VTA-10594,2025-06-03,Belgrano,Salón,Herramientas,Taladro Percutor 650W,1,92409.21,5.0,87788.75,Billetera Virtual,G. Martínez
+VTA-10588,2025-02-04,Morón,Salón,Jardinería,Bordeadora Eléctrica 500W,1,59505.43,5.0,56530.16,Efectivo,J. Pérez
+VTA-10309,2025-08-08,Palermo,Venta Online,Pinturería,Rodillo Antigota 22cm,1,9170.85,5.0,8712.31,Billetera Virtual,A. López
+VTA-10425,2025-04-13,Almagro,Venta Online,Electricidad,Pack 10 Lámparas LED 12W,1,18714.93,5.0,17779.18,Tarjeta de Débito,F. Sosa
+VTA-10994,2025-01-22,Belgrano,Salón,Pinturería,Esmalte Sintético 4L,1,33488.74,0.0,33488.74,Efectivo,G. Martínez
+VTA-10232,2025-03-02,Almagro,Venta Telefónica,Construcción,Membrana Asfáltica 10m,8,46822.53,10.0,337122.22,Tarjeta de Crédito,A. López
+VTA-10630,2025-06-30,Morón,Salón,Pinturería,Látex Interior Blanco 20L,2,84942.8,0.0,169885.6,Billetera Virtual,A. López
+VTA-10602,2025-06-17,Almagro,Venta Online,Herramientas,Sierra Circular 1400W,1,157374.8,5.0,149506.06,Transferencia,S. Díaz
+VTA-10663,2025-04-02,San Martín,Venta Online,Jardinería,Manguera Reforzada 25m,3,29964.09,10.0,80903.04,Tarjeta de Débito,C. Rodríguez
+VTA-11010,2025-02-26,Palermo,Salón,Electricidad,Térmica Bipolar 2x20A,4,12492.42,0.0,49969.68,Tarjeta de Crédito,G. Martínez
+VTA-10916,2025-08-04,San Martín,Venta Telefónica,Electricidad,Disyuntor Diferencial 2x40A,1,45611.66,15.0,38769.91,Tarjeta de Crédito,M. Gómez
+VTA-10315,2025-04-15,Morón,Salón,Electricidad,Térmica Bipolar 2x20A,3,13341.09,5.0,38022.11,,A. López
+VTA-10107,2025-06-03,Avellaneda,Venta Telefónica,Electricidad,Térmica Bipolar 2x20A,1,13988.26,0.0,13988.26,Transferencia,L. Fernández
+VTA-10824,2025-10-25,Belgrano,Venta Online,Jardinería,Tijera de Podar Profesional,1,19436.97,5.0,18465.12,Billetera Virtual,M. Gómez
+VTA-10056,2025-03-19,Almagro,Salón,Pinturería,Esmalte Sintético 4L,1,32736.76,0.0,32736.76,Transferencia,G. Martínez
+VTA-10121,2025-06-20,Almagro,Venta Telefónica,Jardinería,Bordeadora Eléctrica 500W,3,56859.6,0.0,170578.8,Tarjeta de Débito,C. Rodríguez
+VTA-10371,2025-12-20,Almagro,Salón,Construcción,Adhesivo Cerámico 30kg,1,-16715.21,10.0,-15043.69,Efectivo,A. López
+VTA-10026,2025-08-05,Avellaneda,Venta Telefónica,Jardinería,Tijera de Podar Profesional,1,21326.79,0.0,21326.79,Tarjeta de Crédito,N. Torres
+VTA-10073,2025-05-31,Almagro,Salón,Pinturería,Rodillo Antigota 22cm,1,9203.73,0.0,9203.73,Efectivo,S. Díaz
+VTA-10524,2025-12-08,Almagro,VENTA TELEFÓNICA,Pinturería,Enduido Interior 10kg,1,21312.96,0.0,21312.96,Tarjeta de Crédito,S. Díaz
+VTA-10045,2025-08-09,San Martín,Retiro en Sucursal,Electricidad,Pack 10 Lámparas LED 12W,1,17864.18,15.0,15184.55,Billetera Virtual,A. López
+VTA-10297,2025-05-08,Almagro,Venta Online,Pinturería,Enduido Interior 10kg,2,22005.73,0.0,99999999.99,Transferencia,S. Díaz
+VTA-10329,2025-02-18,Belgrano,Salón,Construcción,Cemento Portland 50kg,1,12286.36,5.0,11672.04,Tarjeta de Débito,C. Rodríguez
+VTA-10248,2025-10-19,Morón,Salón,Jardinería,Tijera de Podar Profesional,1,22204.51,10.0,19984.06,Transferencia,V. Romero
+VTA-10337,2025-11-27,Caballito,Retiro en Sucursal,Herramientas,Set Destornilladores 12pz,5,23875.39,0.0,119376.95,Billetera Virtual,S. Díaz
+VTA-10352,2025-06-13,Almagro,,Herramientas,Set Destornilladores 12pz,1,25463.49,0.0,25463.49,Tarjeta de Crédito,J. Pérez
+VTA-10362,2025-08-27,,Salón,Electricidad,Cable Unipolar 2.5mm 100m,2,52932.21,0.0,105864.42,EFECTIVO,F. Sosa
+VTA-11002,2025-01-17,Almagro,Venta Online,Construcción,Membrana Asfáltica 10m,1,55036.12,0.0,55036.12,Transferencia,M. Gómez
+VTA-10961,2025-06-13,Palermo,Salón,Herramientas,Set Destornilladores 12pz,3,28159.56,0.0,84478.68,Tarjeta de Débito,V. Romero
+VTA-10421,2025-09-13,San Martín,Salón,Herramientas,Sierra Circular 1400W,4,164873.94,0.0,659495.76,Billetera Virtual,M. Gómez
+VTA-10382,2025-11-28,Belgrano,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,1,56502.77,0.0,56502.77,,A. López
+VTA-10695,2025-01-03,,Salón,Jardinería,Manguera Reforzada 25m,1,31304.01,10.0,28173.61,BILLETERA VIRTUAL,M. Gómez
+VTA-10540,2025-06-30,Palermo,Venta Online,Electricidad,Pack 10 Lámparas LED 12W,2,17035.73,10.0,30664.31,Efectivo,N. Torres
+VTA-10450,2025-11-27,Belgrano,Salón,Herramientas,Set Destornilladores 12pz,3,23756.19,0.0,71268.57,Efectivo,J. Pérez
+VTA-10623,2025-03-20,Palermo,Venta Telefónica,Pinturería,Esmalte Sintético 4L,2,32378.9,0.0,64757.8,Transferencia,S. Díaz
+VTA-10210,2025-05-28,Avellaneda,Salón,Construcción,Adhesivo Cerámico 30kg,2,15480.22,15.0,26316.37,Efectivo,A. López
+VTA-10555,2025-01-08,Palermo,Venta Online,Herramientas,Set Destornilladores 12pz,1,25480.3,0.0,25480.3,Billetera Virtual,C. Rodríguez
+VTA-11013,2025-10-29,Belgrano,Venta Online,Pinturería,Rodillo Antigota 22cm,1,8432.06,10.0,7588.85,Tarjeta de Débito,N. Torres
+VTA-10482,2025-04-14,Morón,Venta Online,Jardinería,Manguera Reforzada 25m,3,28679.53,0.0,86038.59,Tarjeta de Débito,N. Torres
+VTA-10433,2025-03-03,Caballito,,Electricidad,Pack 10 Lámparas LED 12W,2,16104.22,0.0,32208.44,Efectivo,V. Romero
+VTA-10627,2025-02-27,Belgrano,Salón,Herramientas,Amoladora Angular 115mm,2,67954.3,10.0,122317.74,Efectivo,V. Romero
+VTA-10061,2025-04-04,San Martín,Salón,Electricidad,Disyuntor Diferencial 2x40A,1,43719.47,10.0,39347.52,Efectivo,S. Díaz
+VTA-10622,2025-07-15,Caballito,Salón,Pinturería,Enduido Interior 10kg,2,20534.09,10.0,36961.36,Efectivo,S. Díaz
+VTA-10756,2025-09-09,Belgrano,Salón,Herramientas,Set Destornilladores 12pz,2,25949.15,0.0,51898.3,Efectivo,M. Gómez
+VTA-10093,2025-10-10,San Martín,Venta Online,Herramientas,Amoladora Angular 115mm,5,71203.99,0.0,356019.95,Tarjeta de Crédito,M. Gómez
+VTA-10902,2025-04-16,Palermo,Salón,Construcción,Cemento Portland 50kg,5,12313.53,0.0,61567.65,Billetera Virtual,V. Romero
+VTA-10463,2025-06-26,Caballito,Venta Online,JARDINERÍA,Bordeadora Eléctrica 500W,1,61971.68,0.0,61971.68,Tarjeta de Crédito,F. Sosa
+VTA-10667,2025-04-10,San Martín,Venta Online,Construcción,Adhesivo Cerámico 30kg,2,14581.92,0.0,29163.84,Efectivo,A. López
+VTA-10977,2025-07-06,Belgrano,Salón,Herramientas,Amoladora Angular 115mm,5,62627.44,0.0,313137.2,Efectivo,F. Sosa
+VTA-10478,2025-12-04,San Martín,Venta Online,Construcción,Membrana Asfáltica 10m,1,54712.75,0.0,54712.75,Efectivo,F. Sosa
+VTA-10333,2025-12-27,Avellaneda,Venta Online,Pinturería,Rodillo Antigota 22cm,3,8327.15,15.0,21234.23,Transferencia,F. Sosa
+VTA-10939,2025-03-26,Morón,Salón,Electricidad,Térmica Bipolar 2x20A,3,13340.2,10.0,36018.54,Tarjeta de Crédito,L. Fernández
+VTA-10701,2025-04-21,Avellaneda,Retiro en Sucursal,Construcción,Adhesivo Cerámico 30kg,3,14914.36,20.0,35794.46,Transferencia,S. Díaz
+VTA-10465,2025-06-19,Avellaneda,Salón,Construcción,Adhesivo Cerámico 30kg,1,14683.68,10.0,13215.31,Tarjeta de Crédito,C. Rodríguez
+VTA-10356,2025-07-12,Almagro,Venta Online,Jardinería,Bordeadora Eléctrica 500W,10,60037.82,10.0,540340.38,Tarjeta de Crédito,S. Díaz
+VTA-10363,2025-07-31,Morón,Venta Online,Jardinería,Bordeadora Eléctrica 500W,3,65971.41,0.0,197914.23,Billetera Virtual,V. Romero
+VTA-10313,2025-10-28,SAN MARTÍN,Salón,Pinturería,Látex Interior Blanco 20L,5,88492.24,0.0,442461.2,Efectivo,F. Sosa
+VTA-10319,2025-06-21,MORÓN,Salón,Jardinería,Bordeadora Eléctrica 500W,8,59152.81,5.0,99999999.99,Transferencia,V. Romero
+VTA-11014,2025-03-03,San Martín,Venta Online,Pinturería,Esmalte Sintético 4L,5,37091.69,0.0,185458.45,Billetera Virtual,N. Torres
+VTA-10381,2025-08-27,Palermo,Venta Online,Jardinería,Manguera Reforzada 25m,1,30940.03,20.0,24752.02,Efectivo,F. Sosa
+VTA-10183,2025-12-16,Morón,Venta Telefónica,Electricidad,Cable Unipolar 2.5mm 100m,1,57239.97,0.0,57239.97,Tarjeta de Débito,M. Gómez
+VTA-10717,2025-01-10,Morón,Salón,Construcción,Cemento Portland 50kg,1,11376.61,5.0,10807.78,Billetera Virtual,G. Martínez
+VTA-10111,2025-11-18,Avellaneda,Salón,Construcción,Cemento Portland 50kg,3,12258.02,0.0,36774.06,Efectivo,J. Pérez
+VTA-10531,2025-04-05,San Martín,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,1,42593.83,15.0,36204.76,Transferencia,C. Rodríguez
+VTA-10378,2025-05-26,San Martín,Salón,Pinturería,Esmalte Sintético 4L,2,38128.36,5.0,72443.88,Efectivo,S. Díaz
+VTA-10714,2025-08-02,Caballito,Retiro en Sucursal,Herramientas,Amoladora Angular 115mm,2,70350.28,0.0,140700.56,Efectivo,M. Gómez
+VTA-10873,2025-04-11,Almagro,Venta Online,Pinturería,Látex Interior Blanco 20L,2,79428.21,5.0,150913.6,Transferencia,N. Torres
+VTA-10940,2025-11-22,Belgrano,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,1,42159.78,5.0,40051.79,Efectivo,
+VTA-10732,2025-06-05,Belgrano,Venta Online,Herramientas,Sierra Circular 1400W,3,160009.59,0.0,480028.77,Transferencia,V. Romero
+VTA-10293,2025-05-15,Palermo,Retiro en Sucursal,Herramientas,Llave Francesa Ajustable,1,20215.05,10.0,18193.54,Tarjeta de Débito,N. Torres
+VTA-10437,2025-11-13,Belgrano,Salón,Jardinería,Tijera de Podar Profesional,2,18559.33,0.0,37118.66,Billetera Virtual,N. Torres
+VTA-10836,2025-03-26,Avellaneda,Salón,Electricidad,Cable Unipolar 2.5mm 100m,1,58254.27,15.0,49516.13,Billetera Virtual,N. Torres
+VTA-10308,2025-11-12,Avellaneda,Salón,Pinturería,Látex Interior Blanco 20L,1,88086.85,0.0,88086.85,Transferencia,J. Pérez
+VTA-10290,2025-03-27,San Martín,VENTA ONLINE,Pinturería,Rodillo Antigota 22cm,1,8130.58,0.0,8130.58,Transferencia,N. Torres
+VTA-10969,2025-08-11,Almagro,Venta Online,Construcción,Cemento Portland 50kg,1,11003.18,0.0,11003.18,Billetera Virtual,M. Gómez
+VTA-10216,2025-02-15,Avellaneda,Venta Online,Jardinería,Tijera de Podar Profesional,5,21345.16,15.0,90716.93,Tarjeta de Débito,S. Díaz
+VTA-10631,2025-02-01,Avellaneda,Salón,Pinturería,Látex Interior Blanco 20L,1,84338.59,5.0,80121.66,Tarjeta de Crédito,A. López
+VTA-10281,2025-09-22,Almagro,Venta Online,Electricidad,Térmica Bipolar 2x20A,1,14271.16,0.0,14271.16,Tarjeta de Débito,M. Gómez
+VTA-10674,2025-11-23,Belgrano,Retiro en Sucursal,Jardinería,Tijera de Podar Profesional,1,,10.0,19673.57,Transferencia,C. Rodríguez
+VTA-10451,2025-03-07,Avellaneda,Venta Online,Herramientas,Set Destornilladores 12pz,5,26310.63,0.0,131553.15,Transferencia,J. Pérez
+VTA-10299,2025-09-07,Palermo,Venta Online,Herramientas,Llave Francesa Ajustable,2,19385.43,10.0,34893.77,Billetera Virtual,S. Díaz
+VTA-10786,2025-11-28,Morón,Venta Telefónica,Pinturería,Látex Interior Blanco 20L,3,78757.33,5.0,224458.39,Efectivo,N. Torres
+VTA-10138,2025-08-15,Caballito,Salón,Jardinería,Bordeadora Eléctrica 500W,1,60123.04,5.0,57116.89,,V. Romero
+VTA-10306,2025-07-16,San Martín,Venta Online,Herramientas,Taladro Percutor 650W,4,86076.98,0.0,344307.92,Tarjeta de Débito,M. Gómez
+VTA-10808,2025-09-15,San Martín,Retiro en Sucursal,Electricidad,Térmica Bipolar 2x20A,1,12159.92,0.0,12159.92,Transferencia,A. López
+VTA-10295,2025-10-19,Palermo,Salón,Jardinería,Tijera de Podar Profesional,8,19181.67,0.0,153453.36,Billetera Virtual,A. López
+VTA-10600,2025-08-20,Morón,Venta Telefónica,Pinturería,Rodillo Antigota 22cm,1,,0.0,8372.52,Tarjeta de Débito,L. Fernández
+VTA-10582,2025-03-02,Almagro,Venta Telefónica,Herramientas,Sierra Circular 1400W,1,159946.48,0.0,159946.48,Transferencia,
+VTA-10030,2025-12-09,,Salón,Electricidad,Térmica Bipolar 2x20A,2,12202.2,0.0,24404.4,Tarjeta de Crédito,G. Martínez
+VTA-10166,2025-02-10,San Martín,Salón,Pinturería,Enduido Interior 10kg,1,20416.98,0.0,20416.98,Tarjeta de Crédito,C. Rodríguez
+VTA-10249,2025-08-24,Almagro,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,2,4107565.0,0.0,8215130.0,Billetera Virtual,G. Martínez
+VTA-10311,2025-05-03,Caballito,Salón,Pinturería,Enduido Interior 10kg,1,22629.95,10.0,20366.96,Tarjeta de Crédito,J. Pérez
+VTA-10686,2025-08-20,Belgrano,Salón,Herramientas,Amoladora Angular 115mm,2,-69959.6,0.0,-139919.2,,A. López
+VTA-10844,2025-02-03,Caballito,Salón,Pinturería,Látex Interior Blanco 20L,8,78298.89,5.0,595071.56,Tarjeta de Débito,F. Sosa
+VTA-10343,2025-05-07,Avellaneda,Salón,Jardinería,Tijera de Podar Profesional,10,18743.04,0.0,187430.4,Transferencia,J. Pérez
+VTA-10606,2025-09-21,San Martín,Salón,Electricidad,Pack 10 Lámparas LED 12W,5,16569.47,10.0,74562.62,Billetera Virtual,C. Rodríguez
+VTA-10527,2025-11-27,Almagro,Venta Online,Herramientas,Amoladora Angular 115mm,1,64949.25,0.0,64949.25,Efectivo,V. Romero
+VTA-10066,2025-12-23,Morón,Salón,Jardinería,Bordeadora Eléctrica 500W,2,65445.48,0.0,130890.96,Billetera Virtual,S. Díaz
+VTA-10632,2025-09-06,San Martín,Salón,Herramientas,Set Destornilladores 12pz,2,24510.05,0.0,49020.1,Efectivo,G. Martínez
+VTA-10892,2025-10-24,Morón,Venta Online,Construcción,Membrana Asfáltica 10m,3,50521.41,0.0,151564.23,Transferencia,C. Rodríguez
+VTA-10255,2025-06-03,Avellaneda,Retiro en Sucursal,Herramientas,Taladro Percutor 650W,1,82339.51,0.0,82339.51,Tarjeta de Crédito,G. Martínez
+VTA-10719,2025-04-16,Belgrano,Retiro en Sucursal,Pinturería,Rodillo Antigota 22cm,1,8124.74,5.0,7718.5,Efectivo,N. Torres
+VTA-10771,2025-07-16,Avellaneda,Salón,Jardinería,Manguera Reforzada 25m,2,27973.72,0.0,55947.44,Tarjeta de Débito,V. Romero
+VTA-10222,2025-07-16,Almagro,Salón,Electricidad,Pack 10 Lámparas LED 12W,3,16671.42,0.0,50014.26,Efectivo,C. Rodríguez
+VTA-10236,2025-08-13,Almagro,Salón,Herramientas,Amoladora Angular 115mm,1,65148.31,10.0,58633.48,Billetera Virtual,J. Pérez
+VTA-10430,2025-05-02,Belgrano,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,1,61306.04,15.0,52110.13,,F. Sosa
+VTA-10544,2025-10-26,Almagro,Salón,Electricidad,Cable Unipolar 2.5mm 100m,2,,0.0,114922.52,Tarjeta de Crédito,J. Pérez
+VTA-10441,2025-02-23,Almagro,Salón,Construcción,Membrana Asfáltica 10m,1,53440.84,5.0,50768.8,Tarjeta de Crédito,V. Romero
+VTA-10589,2025-09-27,Caballito,Salón,Pinturería,Látex Interior Blanco 20L,3,75805.11,5.0,216044.56,Tarjeta de Crédito,V. Romero
+VTA-10973,2025-10-20,Almagro,Salón,Herramientas,Sierra Circular 1400W,3,143111.81,0.0,429335.43,Billetera Virtual,F. Sosa
+VTA-10250,2025-09-26,San Martín,Retiro en Sucursal,Herramientas,Taladro Percutor 650W,1,93743.76,10.0,84369.38,Tarjeta de Débito,L. Fernández
+VTA-10579,2025-02-16,San Martín,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,1,56957.23,10.0,51261.51,Billetera Virtual,N. Torres
+VTA-10410,2025-05-14,Avellaneda,Salón,Jardinería,Tijera de Podar Profesional,2,2077393.0,20.0,3323829.0,Efectivo,F. Sosa
+VTA-10072,2025-05-04,Avellaneda,Salón,Jardinería,Bordeadora Eléctrica 500W,2,64199.19,0.0,128398.38,Tarjeta de Crédito,L. Fernández
+VTA-10095,2025-07-16,Almagro,Retiro en Sucursal,Jardinería,Tijera de Podar Profesional,4,21954.37,0.0,87817.48,Transferencia,J. Pérez
+VTA-10034,2025-05-25,Belgrano,Salón,Electricidad,Disyuntor Diferencial 2x40A,4,45674.98,0.0,99999999.99,Efectivo,G. Martínez
+VTA-10645,2025-12-21,Avellaneda,Venta Online,Electricidad,Pack 10 Lámparas LED 12W,1,16209.49,10.0,14588.54,Transferencia,S. Díaz
+VTA-10260,2025-09-14,Avellaneda,Venta Telefónica,Herramientas,Taladro Percutor 650W,4,88180.5,0.0,352722.0,Billetera Virtual,N. Torres
+VTA-10205,2025-08-31,Palermo,Venta Telefónica,Jardinería,Tijera de Podar Profesional,1,19412.42,0.0,19412.42,Billetera Virtual,N. Torres
+VTA-10799,2025-03-01,Almagro,Retiro en Sucursal,Construcción,Adhesivo Cerámico 30kg,4,15455.61,0.0,61822.44,Tarjeta de Débito,A. López
+VTA-10621,2025-07-03,San Martín,Retiro en Sucursal,Herramientas,Amoladora Angular 115mm,2,64253.27,5.0,122081.21,Transferencia,S. Díaz
+VTA-10366,2025-01-22,Caballito,SALÓN,Construcción,Cemento Portland 50kg,2,13218.72,10.0,23793.7,Efectivo,J. Pérez
+VTA-10078,2025-06-24,Almagro,Venta Telefónica,Electricidad,Térmica Bipolar 2x20A,1,12160.22,0.0,12160.22,Billetera Virtual,G. Martínez
+VTA-10085,2025-10-19,Palermo,Salón,Construcción,Membrana Asfáltica 10m,1,48519.28,0.0,48519.28,Billetera Virtual,V. Romero
+VTA-10995,2025-08-05,Caballito,Salón,Electricidad,Cable Unipolar 2.5mm 100m,2,54949.95,10.0,98909.91,Tarjeta de Crédito,A. López
+VTA-10083,2025-12-26,Morón,Salón,Pinturería,Rodillo Antigota 22cm,2,9414.31,5.0,17887.19,Tarjeta de Débito,S. Díaz
+VTA-10526,2025-03-22,Caballito,Salón,Jardinería,Manguera Reforzada 25m,10,32948.92,5.0,313014.74,Tarjeta de Crédito,J. Pérez
+VTA-10440,2025-02-12,San Martín,Salón,Jardinería,Tijera de Podar Profesional,1,18553.59,5.0,17625.91,Tarjeta de Débito,S. Díaz
+VTA-10568,2025-04-07,San Martín,Salón,Herramientas,Sierra Circular 1400W,2,155641.45,5.0,295718.76,Billetera Virtual,C. Rodríguez
+VTA-10561,2025-06-20,Caballito,Salón,Pinturería,Látex Interior Blanco 20L,1,79509.77,5.0,75534.28,Tarjeta de Débito,F. Sosa
+VTA-10543,2025-04-20,Morón,Salón,Electricidad,Disyuntor Diferencial 2x40A,2,40692.01,0.0,81384.02,Efectivo,J. Pérez
+VTA-10888,2025-08-28,Caballito,Salón,Construcción,Adhesivo Cerámico 30kg,1,14868.14,0.0,14868.14,Efectivo,L. Fernández
+VTA-10332,2025-10-02,Palermo,Venta Telefónica,pinturería,Enduido Interior 10kg,1,21244.89,0.0,21244.89,Tarjeta de Débito,A. López
+VTA-10006,2025-02-10,Morón,Salón,Herramientas,Llave Francesa Ajustable,2,18100.7,0.0,36201.4,Efectivo,J. Pérez
+VTA-10480,2025-11-04,Caballito,Salón,Electricidad,Disyuntor Diferencial 2x40A,2,43015.02,5.0,81728.54,Transferencia,N. Torres
+VTA-10105,2025-02-10,Belgrano,Retiro en Sucursal,Jardinería,Tijera de Podar Profesional,5,19464.24,0.0,97321.2,Transferencia,A. López
+VTA-10098,2025-07-16,Almagro,Retiro en Sucursal,Construcción,Cemento Portland 50kg,2,11656.81,15.0,19816.58,Transferencia,S. Díaz
+VTA-10833,2025-01-23,Caballito,Salón,Electricidad,Térmica Bipolar 2x20A,3,14125.72,0.0,42377.16,Billetera Virtual,M. Gómez
+VTA-10788,2025-08-05,San Martín,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,1,43546.49,0.0,43546.49,Efectivo,V. Romero
+VTA-10425,2025-04-13,Almagro,Venta Online,Electricidad,Pack 10 Lámparas LED 12W,1,18714.93,5.0,17779.18,Tarjeta de Débito,F. Sosa
+VTA-10935,2025-03-25,Almagro,Venta Online,Electricidad,Pack 10 Lámparas LED 12W,2,17356.71,5.0,32977.75,Tarjeta de Crédito,S. Díaz
+VTA-10282,2025-11-24,Avellaneda,Salón,Herramientas,Sierra Circular 1400W,1,163359.82,0.0,163359.82,Tarjeta de Crédito,C. Rodríguez
+VTA-10267,2025-06-04,Palermo,Salón,Herramientas,Amoladora Angular 115mm,1,64289.99,0.0,64289.99,Tarjeta de Crédito,J. Pérez
+VTA-10535,2025-02-06,San Martín,Retiro en Sucursal,Pinturería,Enduido Interior 10kg,4,23849.3,0.0,95397.2,Tarjeta de Crédito,J. Pérez
+VTA-10454,2025-08-25,Caballito,Salón,Electricidad,Térmica Bipolar 2x20A,1,13254.18,5.0,12591.47,Efectivo,M. Gómez
+VTA-10360,2025-04-16,Almagro,Venta Online,Herramientas,Llave Francesa Ajustable,1,20137.57,0.0,20137.57,Transferencia,A. López
+VTA-10491,2025-04-04,Avellaneda,Venta Online,Pinturería,Enduido Interior 10kg,1,23045.87,0.0,23045.87,Efectivo,C. Rodríguez
+VTA-10992,2025-12-13,Belgrano,Retiro en Sucursal,Pinturería,Enduido Interior 10kg,2,22040.78,5.0,41877.48,Billetera Virtual,L. Fernández
+VTA-10817,2025-02-01,Caballito,Venta Online,Pinturería,Látex Interior Blanco 20L,10,89352.63,10.0,804173.67,Billetera Virtual,A. López
+VTA-10119,2025-12-20,Palermo,Salón,Construcción,Cemento Portland 50kg,1,12892.54,5.0,12247.91,Billetera Virtual,J. Pérez
+VTA-10635,2025-07-31,Morón,Salón,Construcción,Membrana Asfáltica 10m,1,51720.72,5.0,49134.68,Efectivo,G. Martínez
+VTA-10251,2025-12-29,Almagro,Salón,Jardinería,Manguera Reforzada 25m,2,29714.56,5.0,56457.66,Billetera Virtual,V. Romero
+VTA-10406,2025-11-15,Palermo,Retiro en Sucursal,Herramientas,Set Destornilladores 12pz,1,27268.33,0.0,27268.33,Transferencia,A. López
+VTA-10718,2025-08-29,San Martín,Retiro en Sucursal,Herramientas,Taladro Percutor 650W,1,85877.98,0.0,85877.98,Tarjeta de Crédito,N. Torres
+VTA-10705,2025-09-10,Belgrano,Venta Online,Pinturería,Látex Interior Blanco 20L,1,86443.02,0.0,86443.02,Transferencia,L. Fernández
+VTA-10010,2025-05-16,Almagro,,Jardinería,Tijera de Podar Profesional,2,19549.69,10.0,35189.44,Transferencia,J. Pérez
+VTA-10860,2025-08-10,Morón,Venta Telefónica,Electricidad,Cable Unipolar 2.5mm 100m,2,58645.87,0.0,117291.74,Tarjeta de Crédito,C. Rodríguez
+VTA-10197,2025-09-16,Caballito,Venta Telefónica,Pinturería,Rodillo Antigota 22cm,1,8157.72,0.0,8157.72,Transferencia,A. López
+VTA-10653,2025-07-16,Avellaneda,Salón,Construcción,Cemento Portland 50kg,1,12375.42,0.0,12375.42,Transferencia,C. Rodríguez
+VTA-10082,2025-10-10,San Martín,Salón,Construcción,Adhesivo Cerámico 30kg,2,16100.54,0.0,32201.08,Efectivo,A. López
+VTA-10448,2025-04-18,Avellaneda,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,2,43366.3,0.0,86732.6,Tarjeta de Débito,M. Gómez
+VTA-10534,2025-10-20,Avellaneda,Retiro en Sucursal,Construcción,Membrana Asfáltica 10m,2,51590.12,0.0,103180.24,Tarjeta de Débito,N. Torres
+VTA-10669,2025-01-15,Caballito,Salón,Herramientas,Amoladora Angular 115mm,2,67845.4,0.0,135690.8,Tarjeta de Débito,J. Pérez
+VTA-10240,2025-08-31,Almagro,Retiro en Sucursal,Electricidad,Disyuntor Diferencial 2x40A,5,46668.52,0.0,233342.6,Transferencia,F. Sosa
+VTA-10412,2025-10-13,,Salón,pinturería,Enduido Interior 10kg,4,23527.86,0.0,94111.44,Transferencia,J. Pérez
+VTA-10212,2025-05-28,,Salón,Construcción,Membrana Asfáltica 10m,2,48061.86,0.0,96123.72,Billetera Virtual,A. López
+VTA-10774,2025-03-09,San Martín,Salón,Jardinería,Manguera Reforzada 25m,1,28372.42,0.0,28372.42,Tarjeta de Débito,V. Romero
+VTA-10546,2025-02-10,Morón,Salón,Electricidad,Pack 10 Lámparas LED 12W,1,18578.32,15.0,15791.57,Tarjeta de Crédito,C. Rodríguez
+VTA-10520,2025-12-23,Morón,Salón,Herramientas,Amoladora Angular 115mm,3,59594.88,0.0,178784.64,Transferencia,M. Gómez
+VTA-10228,2025-08-17,Morón,Salón,Pinturería,Enduido Interior 10kg,1,21868.55,0.0,21868.55,Efectivo,G. Martínez
+VTA-10923,2025-05-02,Avellaneda,Salón,Pinturería,Látex Interior Blanco 20L,1,75034.8,0.0,75034.8,Tarjeta de Débito,S. Díaz
+VTA-10405,2025-02-18,Morón,Venta Online,Herramientas,Taladro Percutor 650W,2,95233.98,0.0,190467.96,Efectivo,V. Romero
+VTA-10890,2025-03-02,San Martín,Salón,Jardinería,Bordeadora Eléctrica 500W,2,59988.34,0.0,119976.68,Efectivo,C. Rodríguez
+VTA-10178,2025-12-10,Avellaneda,Salón,Jardinería,Tijera de Podar Profesional,8,21174.7,0.0,169397.6,Billetera Virtual,V. Romero
+VTA-11007,2025-12-28,Morón,Retiro en Sucursal,Jardinería,Tijera de Podar Profesional,10,19231.63,0.0,192316.3,Tarjeta de Débito,C. Rodríguez
+VTA-10466,2025-01-23,Almagro,Venta Online,Pinturería,Esmalte Sintético 4L,1,36580.87,0.0,36580.87,Tarjeta de Crédito,M. Gómez
+VTA-10431,2025-01-28,San Martín,Venta Online,Pinturería,Enduido Interior 10kg,5,23435.93,5.0,111320.67,Efectivo,N. Torres
+VTA-10533,2025-09-25,Avellaneda,Salón,Pinturería,Esmalte Sintético 4L,1,38239.75,,38239.75,Tarjeta de Crédito,G. Martínez
+VTA-10696,2025-10-17,Avellaneda,Retiro en Sucursal,Construcción,Adhesivo Cerámico 30kg,3,16099.88,15.0,41054.69,Tarjeta de Débito,F. Sosa
+VTA-10479,2025-11-11,Avellaneda,Venta Online,Herramientas,Amoladora Angular 115mm,2,63724.89,10.0,114704.8,Tarjeta de Débito,V. Romero
+VTA-10689,2025-02-02,San Martín,Retiro en Sucursal,Pinturería,Rodillo Antigota 22cm,1,8774.88,5.0,8336.14,Efectivo,V. Romero
+VTA-10008,2025-05-19,Avellaneda,Venta Online,Pinturería,Rodillo Antigota 22cm,3,9507.85,0.0,28523.55,Tarjeta de Crédito,J. Pérez
+VTA-10156,2025-02-17,Avellaneda,Venta Online,Jardinería,Manguera Reforzada 25m,1,27655.74,15.0,23507.38,Efectivo,V. Romero
+VTA-10358,2025-10-04,Palermo,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,1,40705.69,0.0,40705.69,,M. Gómez
+VTA-10585,2025-03-17,San Martín,Venta Online,Herramientas,Amoladora Angular 115mm,2,69487.48,10.0,125077.46,Efectivo,J. Pérez
+VTA-10224,2025-11-24,Palermo,Salón,Pinturería,Esmalte Sintético 4L,2,38810.05,0.0,77620.1,Billetera Virtual,J. Pérez
+VTA-10330,2025-05-30,Palermo,Retiro en Sucursal,Construcción,Membrana Asfáltica 10m,1,53586.24,0.0,53586.24,Tarjeta de Débito,L. Fernández
+VTA-10634,2025-09-06,Almagro,Venta Online,Herramientas,Set Destornilladores 12pz,8,28096.95,0.0,224775.6,Tarjeta de Débito,V. Romero
+VTA-10823,2025-11-18,Belgrano,Salón,Herramientas,Taladro Percutor 650W,2,88378.53,0.0,176757.06,Efectivo,C. Rodríguez
+VTA-10869,2025-02-04,Belgrano,Venta Online,Pinturería,Esmalte Sintético 4L,1,36634.07,0.0,36634.07,Billetera Virtual,V. Romero
+VTA-10612,2025-08-25,Morón,Salón,Electricidad,Disyuntor Diferencial 2x40A,1,44166.78,5.0,41958.44,tarjeta de crédito,J. Pérez
+VTA-10901,2025-07-20,Almagro,Venta Telefónica,Pinturería,Enduido Interior 10kg,1,21958.65,15.0,18664.85,Tarjeta de Débito,M. Gómez
+VTA-10747,2025-11-23,Belgrano,Retiro en Sucursal,Construcción,Membrana Asfáltica 10m,1,52575.5,0.0,52575.5,Transferencia,M. Gómez
+VTA-11006,2025-09-19,Almagro,Salón,Herramientas,Set Destornilladores 12pz,1,28146.86,10.0,25332.17,Tarjeta de Débito,V. Romero
+VTA-10810,2025-12-09,San Martín,Venta Online,Construcción,Adhesivo Cerámico 30kg,3,16909.44,20.0,40582.66,Billetera virtual,N. Torres
+VTA-10495,2025-09-02,Belgrano,Salón,Electricidad,Térmica Bipolar 2x20A,3,14026.0,0.0,42078.0,Tarjeta de Crédito,F. Sosa
+VTA-10573,2025-07-21,Belgrano,Retiro en Sucursal,Jardinería,Tijera de Podar Profesional,2,20616.02,5.0,39170.44,Tarjeta de Crédito,F. Sosa
+VTA-10629,2025-10-24,Palermo,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,2,56363.78,0.0,112727.56,Efectivo,S. Díaz
+VTA-10763,2025-10-22,San Martín,Salón,Pinturería,Esmalte Sintético 4L,2,38059.33,10.0,68506.79,Efectivo,V. Romero
+VTA-10959,2025-08-05,Palermo,Venta Online,Pinturería,Esmalte Sintético 4L,1,33024.78,10.0,29722.3,Efectivo,M. Gómez
+VTA-10164,2025-07-11,Almagro,Salón,Herramientas,Set Destornilladores 12pz,1,24375.24,0.0,24375.24,Efectivo,M. Gómez
+VTA-10229,2025-07-22,Palermo,Retiro en Sucursal,Pinturería,Látex Interior Blanco 20L,1,74806.52,0.0,74806.52,Tarjeta de Crédito,L. Fernández
+VTA-10524,2025-12-08,Almagro,VENTA TELEFÓNICA,Pinturería,Enduido Interior 10kg,1,21312.96,0.0,21312.96,Tarjeta de Crédito,S. Díaz
+VTA-10787,2025-03-09,Palermo,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,4,44012.83,0.0,176051.32,Billetera Virtual,N. Torres
+VTA-10213,2025-10-15,Avellaneda,Salón,Herramientas,Sierra Circular 1400W,1,159235.84,0.0,159235.84,Billetera Virtual,C. Rodríguez
+VTA-10826,2025-03-17,Avellaneda,Salón,Construcción,Cemento Portland 50kg,1,11137.17,0.0,11137.17,Tarjeta de Débito,V. Romero
+VTA-10080,2025-11-13,Almagro,Venta Online,Construcción,Adhesivo Cerámico 30kg,1,16749.17,0.0,16749.17,Transferencia,A. López
+VTA-10149,2025-01-20,San Martín,Salón,Electricidad,Cable Unipolar 2.5mm 100m,8,58262.4,0.0,466099.2,Billetera Virtual,F. Sosa
+VTA-10303,2025-05-21,San Martín,,Electricidad,Cable Unipolar 2.5mm 100m,5,55315.91,0.0,276579.55,Transferencia,A. López
+VTA-10449,2025-04-24,Belgrano,Retiro en Sucursal,Pinturería,Látex Interior Blanco 20L,3,76929.18,10.0,207708.79,Billetera Virtual,V. Romero
+VTA-10502,2025-06-21,Palermo,Salón,Jardinería,Tijera de Podar Profesional,1,22159.19,0.0,22159.19,Tarjeta de Crédito,J. Pérez
+VTA-10549,2025-09-16,San Martín,Salón,Electricidad,Térmica Bipolar 2x20A,1,12245.03,0.0,12245.03,Tarjeta de Crédito,F. Sosa
+VTA-10842,2025-03-14,Caballito,Retiro en Sucursal,Electricidad,Térmica Bipolar 2x20A,4,14228.94,0.0,56915.76,Tarjeta de Débito,N. Torres
+VTA-10044,2025-07-17,Belgrano,Salón,Herramientas,Llave Francesa Ajustable,5,17106.09,0.0,85530.45,Tarjeta de Débito,J. Pérez
+VTA-10494,2025-09-09,Almagro,Venta Telefónica,Jardinería,Manguera Reforzada 25m,3,29857.7,0.0,89573.1,Billetera Virtual,S. Díaz
+VTA-10134,2025-12-12,Avellaneda,Venta Online,Jardinería,Tijera de Podar Profesional,1,21759.9,0.0,21759.9,Efectivo,J. Pérez
+VTA-10595,2025-03-31,Almagro,Salón,Electricidad,Térmica Bipolar 2x20A,3,14165.41,5.0,40371.42,Transferencia,M. Gómez
+VTA-10312,2025-06-12,Almagro,Salón,Jardinería,Manguera Reforzada 25m,2,29669.39,10.0,53404.9,Tarjeta de Crédito,G. Martínez
+VTA-10508,2025-03-27,Caballito,Salón,Herramientas,Llave Francesa Ajustable,1,19074.36,0.0,19074.36,Tarjeta de Crédito,L. Fernández
+VTA-10656,2025-04-19,Morón,Venta Online,Jardinería,Manguera Reforzada 25m,4,33002.52,0.0,132010.08,Billetera Virtual,C. Rodríguez
+VTA-10517,2025-02-05,Almagro,Salón,Herramientas,Llave Francesa Ajustable,1,19323.83,5.0,18357.64,Tarjeta de Débito,J. Pérez
+VTA-10850,2025-11-22,Palermo,Venta Telefónica,Construcción,Adhesivo Cerámico 30kg,10,14787.95,0.0,147879.5,Transferencia,N. Torres
+VTA-10812,2025-05-30,Avellaneda,Salón,Jardinería,Manguera Reforzada 25m,1,31798.8,5.0,30208.86,Efectivo,M. Gómez
+VTA-10001,2025-11-24,San Martín,Salón,Electricidad,Disyuntor Diferencial 2x40A,3,41774.97,5.0,119058.66,Billetera Virtual,L. Fernández
+VTA-10783,2025-06-18,San Martín,Venta Online,Construcción,Adhesivo Cerámico 30kg,10,16864.36,15.0,143347.06,Billetera Virtual,M. Gómez
+VTA-10383,2025-05-14,Avellaneda,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,3,41159.41,10.0,111130.41,Billetera Virtual,S. Díaz
+VTA-10317,2025-01-29,Palermo,Venta Online,Pinturería,Látex Interior Blanco 20L,1,74297.57,0.0,74297.57,Transferencia,J. Pérez
+VTA-10762,2025-12-22,SAN MARTÍN,Venta Online,Pinturería,Enduido Interior 10kg,1,23272.28,0.0,23272.28,Efectivo,J. Pérez
+VTA-10592,2025-12-29,Palermo,Venta Telefónica,Herramientas,Taladro Percutor 650W,2,81157.78,0.0,162315.56,Tarjeta de Débito,N. Torres
+VTA-10409,2025-01-15,Morón,Venta online,Pinturería,Enduido Interior 10kg,1,23815.67,0.0,23815.67,Tarjeta de Crédito,L. Fernández
+VTA-10942,2025-03-29,Almagro,Salón,Pinturería,Esmalte Sintético 4L,2,-35608.0,0.0,-71216.0,Billetera Virtual,C. Rodríguez
+VTA-11005,2025-11-02,Avellaneda,Salón,Construcción,Adhesivo Cerámico 30kg,1,14895.38,0.0,14895.38,Billetera Virtual,M. Gómez
+VTA-10751,2025-03-23,Palermo,Salón,Electricidad,Pack 10 Lámparas LED 12W,1,17848.61,10.0,16063.75,Transferencia,G. Martínez
+VTA-10173,2025-06-08,Belgrano,Salón,Jardinería,Manguera Reforzada 25m,3,,0.0,87057.66,Efectivo,G. Martínez
+VTA-10126,2025-11-26,San Martín,Salón,Construcción,Adhesivo Cerámico 30kg,1,15321.77,5.0,14555.68,Transferencia,L. Fernández
+VTA-10697,2025-03-01,Palermo,Salón,Jardinería,Bordeadora Eléctrica 500W,1,61312.48,0.0,61312.48,Tarjeta de Débito,N. Torres
+VTA-10500,2025-08-04,Caballito,Salón,Jardinería,Tijera de Podar Profesional,3,21335.19,0.0,64005.57,Billetera Virtual,N. Torres
+VTA-10597,2025-06-03,Belgrano,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,2,,10.0,96388.61,Efectivo,L. Fernández
+VTA-10972,2025-10-21,Caballito,Salón,Herramientas,Sierra Circular 1400W,2,143001.8,5.0,271703.42,Transferencia,A. López
+VTA-10091,2025-01-28,Almagro,Salón,Jardinería,Manguera Reforzada 25m,3,3117737.0,0.0,9353211.0,,M. Gómez
+VTA-11011,2025-12-05,Avellaneda,Salón,Electricidad,Térmica Bipolar 2x20A,2,12575.4,0.0,25150.8,Efectivo,V. Romero
+VTA-10182,2025-11-10,Palermo,Venta Online,Construcción,Cemento Portland 50kg,4,11207.07,0.0,99999999.99,Transferencia,L. Fernández
+VTA-10364,2025-10-21,Almagro,Salón,Herramientas,Llave Francesa Ajustable,3,20350.0,0.0,61050.0,Billetera Virtual,N. Torres
+VTA-10275,2025-01-19,Morón,Venta Telefónica,Jardinería,Tijera de Podar Profesional,1,21013.9,10.0,18912.51,Efectivo,M. Gómez
+VTA-10753,2025-07-23,Morón,Venta Online,Pinturería,Esmalte Sintético 4L,3,33061.14,15.0,84305.91,Billetera Virtual,N. Torres
+VTA-10963,2025-04-02,Morón,Salón,Construcción,Adhesivo Cerámico 30kg,2,16973.79,10.0,30552.82,Tarjeta de Crédito,F. Sosa
+VTA-10070,2025-08-26,Belgrano,Venta Online,Construcción,Adhesivo Cerámico 30kg,4,14144.95,0.0,56579.8,Tarjeta de Débito,J. Pérez
+VTA-10292,2025-08-14,Belgrano,Salón,Construcción,Cemento Portland 50kg,2,12617.77,0.0,25235.54,Tarjeta de Crédito,V. Romero
+VTA-10132,2025-05-28,Belgrano,Salón,Herramientas,Sierra Circular 1400W,1,152464.96,0.0,152464.96,Tarjeta de Crédito,J. Pérez
+VTA-10301,2025-09-06,Morón,Salón,Herramientas,Taladro Percutor 650W,3,82442.77,0.0,247328.31,Tarjeta de Crédito,M. Gómez
+VTA-10713,2025-04-07,Morón,Retiro en Sucursal,Jardinería,Tijera de Podar Profesional,2,21767.52,0.0,43535.04,Billetera Virtual,L. Fernández
+VTA-10327,2025-01-01,Morón,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,10,53516.1,0.0,535161.0,Tarjeta de Crédito,M. Gómez
+VTA-10145,2025-09-19,Almagro,Retiro en Sucursal,Electricidad,Pack 10 Lámparas LED 12W,3,18075.35,10.0,48803.44,Tarjeta de Débito,L. Fernández
+VTA-11001,2025-07-01,Avellaneda,Salón,Electricidad,Disyuntor Diferencial 2x40A,1,40829.59,0.0,40829.59,Transferencia,J. Pérez
+VTA-10964,2025-07-20,Palermo,Salón,Construcción,Adhesivo Cerámico 30kg,1,16302.83,0.0,16302.83,Efectivo,A. López
+VTA-10887,2025-02-13,Palermo,Salón,Electricidad,Disyuntor Diferencial 2x40A,2,44805.28,5.0,85130.03,Transferencia,V. Romero
+VTA-10136,2025-04-21,Caballito,Salón,Electricidad,Disyuntor Diferencial 2x40A,3,43008.45,10.0,116122.81,Billetera Virtual,N. Torres
+VTA-10997,2025-01-19,Caballito,Retiro en Sucursal,Construcción,Cemento Portland 50kg,2,11743.21,0.0,23486.42,Efectivo,L. Fernández
+VTA-10723,2025-08-06,Almagro,Salón,Construcción,Cemento Portland 50kg,1,12676.24,0.0,12676.24,Billetera Virtual,M. Gómez
+VTA-10165,2025-03-12,San Martín,Salón,Construcción,Membrana Asfáltica 10m,3,53578.66,0.0,160735.98,Billetera Virtual,G. Martínez
+VTA-10029,2025-10-24,Belgrano,Salón,Herramientas,Llave Francesa Ajustable,2,19466.54,0.0,38933.08,Efectivo,C. Rodríguez
+VTA-10680,2025-04-05,Morón,Retiro en Sucursal,Construcción,Membrana Asfáltica 10m,4,51680.66,0.0,206722.64,Efectivo,F. Sosa
+VTA-10194,2025-07-24,Almagro,Venta Online,Jardinería,Tijera de Podar Profesional,1,18939.12,0.0,18939.12,Transferencia,C. Rodríguez
+VTA-10903,2025-05-22,Almagro,Salón,Pinturería,Enduido Interior 10kg,1,20218.67,10.0,18196.8,Billetera Virtual,J. Pérez
+VTA-10814,2025-02-13,Palermo,Salón,Construcción,Adhesivo Cerámico 30kg,1,15923.14,10.0,14330.83,Billetera Virtual,S. Díaz
+VTA-10434,2025-12-30,Almagro,Salón,Electricidad,Cable Unipolar 2.5mm 100m,2,59655.54,10.0,107379.97,Efectivo,V. Romero
+VTA-10988,2025-03-15,Caballito,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,2,61219.17,0.0,122438.34,Tarjeta de Débito,N. Torres
+VTA-10170,2025-01-23,Avellaneda,Salón,Electricidad,Pack 10 Lámparas LED 12W,1,18141.14,0.0,18141.14,Tarjeta de Débito,L. Fernández
+VTA-10542,2025-01-01,Avellaneda,Salón,Electricidad,Cable Unipolar 2.5mm 100m,10,56890.18,,568901.8,Efectivo,C. Rodríguez
+VTA-10141,2025-10-14,Morón,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,3,55588.37,0.0,166765.11,Transferencia,L. Fernández
+VTA-10174,2025-12-02,Palermo,Salón,Electricidad,Térmica Bipolar 2x20A,3,14098.72,10.0,38066.54,Transferencia,J. Pérez
+VTA-10007,2025-04-18,Avellaneda,Salón,Herramientas,Sierra Circular 1400W,2,156164.37,0.0,312328.74,Transferencia,S. Díaz
+VTA-10821,2025-10-04,Palermo,Salón,Jardinería,Tijera de Podar Profesional,1,19742.78,5.0,18755.64,Tarjeta de Crédito,G. Martínez
+VTA-10536,2025-10-13,Avellaneda,Retiro en Sucursal,Construcción,Adhesivo Cerámico 30kg,1,16410.98,5.0,15590.43,Billetera Virtual,G. Martínez
+VTA-10962,2025-05-30,Avellaneda,Venta Telefónica,Herramientas,Set Destornilladores 12pz,3,24023.24,10.0,64862.75,Tarjeta de Débito,G. Martínez
+VTA-10856,2025-12-27,Avellaneda,Venta Online,Herramientas,Amoladora Angular 115mm,2,7110487.0,0.0,14220974.0,Efectivo,N. Torres
+VTA-10074,2025-10-09,Palermo,Salón,Construcción,Adhesivo Cerámico 30kg,1,14967.6,5.0,14219.22,Efectivo,L. Fernández
+VTA-10738,2025-11-17,Palermo,Salón,Construcción,Adhesivo Cerámico 30kg,1,16996.16,0.0,16996.16,Tarjeta de Débito,C. Rodríguez
+VTA-10528,2025-04-09,San Martín,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,1,42005.85,5.0,39905.56,Billetera Virtual,A. López
+VTA-10239,2025-06-26,Avellaneda,Venta Online,Jardinería,Manguera Reforzada 25m,1,31588.59,0.0,31588.59,Tarjeta de Débito,F. Sosa
+VTA-10146,2025-03-16,Palermo,Salón,Jardinería,Bordeadora Eléctrica 500W,2,65020.54,0.0,130041.08,Transferencia,V. Romero
+VTA-10853,2025-12-10,Caballito,Venta Online,Electricidad,Térmica Bipolar 2x20A,1,13943.67,0.0,13943.67,Tarjeta de Crédito,L. Fernández
+VTA-10235,2025-02-04,San Martín,Venta Online,Construcción,Membrana Asfáltica 10m,4,52051.43,0.0,208205.72,Tarjeta de Crédito,S. Díaz
+VTA-10221,2025-06-17,San Martín,Salón,Herramientas,Amoladora Angular 115mm,2,71072.9,15.0,120823.93,Tarjeta de Crédito,A. López
+VTA-10215,2025-03-22,Caballito,Venta Online,Construcción,Adhesivo Cerámico 30kg,3,15985.59,0.0,47956.77,Efectivo,G. Martínez
+VTA-10712,2025-05-25,Palermo,Venta Online,Construcción,Adhesivo Cerámico 30kg,1,16785.89,0.0,16785.89,Billetera Virtual,C. Rodríguez
+VTA-10133,2025-10-12,Palermo,Salón,Electricidad,Disyuntor Diferencial 2x40A,4,46680.66,20.0,149378.11,Billetera Virtual,N. Torres
+VTA-10612,2025-08-25,Morón,Salón,Electricidad,Disyuntor Diferencial 2x40A,1,44166.78,5.0,41958.44,tarjeta de crédito,J. Pérez
+VTA-10907,2025-03-22,Palermo,Retiro en Sucursal,Jardinería,Manguera Reforzada 25m,1,31416.61,5.0,29845.78,Tarjeta de Débito,V. Romero
+VTA-10708,2025-07-11,Belgrano,Venta Online,Herramientas,Set Destornilladores 12pz,1,24072.95,0.0,24072.95,Tarjeta de Débito,J. Pérez
+VTA-10423,2025-08-03,Belgrano,Retiro en Sucursal,Pinturería,Rodillo Antigota 22cm,1,8751.38,0.0,8751.38,Tarjeta de Débito,M. Gómez
+VTA-10186,2025-07-30,Morón,Salón,Jardinería,Bordeadora Eléctrica 500W,1,57528.86,0.0,57528.86,Transferencia,F. Sosa
+VTA-10042,2025-06-29,Avellaneda,Salón,Jardinería,Manguera Reforzada 25m,1,32997.58,20.0,26398.06,Tarjeta de Débito,N. Torres
+VTA-10768,2025-04-25,Avellaneda,Salón,Electricidad,Pack 10 Lámparas LED 12W,1,18138.26,0.0,18138.26,Tarjeta de Débito,N. Torres
+VTA-10109,2025-01-05,Belgrano,Retiro en Sucursal,Herramientas,Sierra Circular 1400W,4,159359.99,15.0,541823.97,Tarjeta de Débito,N. Torres
+VTA-10636,2025-11-25,Palermo,Venta Online,Herramientas,Taladro Percutor 650W,1,83599.21,0.0,83599.21,Billetera Virtual,C. Rodríguez
+VTA-10057,2025-04-16,Morón,Salón,Jardinería,Tijera de Podar Profesional,4,,0.0,74404.68,Transferencia,G. Martínez
+VTA-10483,2025-03-28,Avellaneda,Salón,Pinturería,Látex Interior Blanco 20L,1,89320.08,0.0,89320.08,Transferencia,J. Pérez
+VTA-10754,2025-09-26,Palermo,Salón,Herramientas,Amoladora Angular 115mm,3,66337.78,0.0,199013.34,Billetera Virtual,S. Díaz
+VTA-10794,2025-06-24,Morón,Retiro en Sucursal,Pinturería,Esmalte Sintético 4L,10,32831.9,0.0,328319.0,Tarjeta de Crédito,S. Díaz
+VTA-10469,2025-11-16,Avellaneda,Salón,Pinturería,Rodillo Antigota 22cm,2,9643.0,0.0,19286.0,Transferencia,S. Díaz
+VTA-10927,2025-02-05,Almagro,Salón,Pinturería,Esmalte Sintético 4L,1,33153.81,0.0,33153.81,Tarjeta de Débito,C. Rodríguez
+VTA-10436,2025-10-06,Belgrano,Salón,Electricidad,Disyuntor Diferencial 2x40A,2,47320.53,0.0,94641.06,Efectivo,C. Rodríguez
+VTA-10025,2025-09-06,Caballito,Salón,Construcción,Cemento Portland 50kg,1,11303.67,0.0,11303.67,Transferencia,A. López
+VTA-10550,2025-07-24,Palermo,Salón,Jardinería,Manguera Reforzada 25m,1,32038.19,0.0,32038.19,Billetera Virtual,C. Rodríguez
+VTA-10519,2025-04-30,San Martín,Salón,Construcción,Cemento Portland 50kg,1,11711.4,10.0,10540.26,Efectivo,V. Romero
+VTA-10721,2025-09-28,almagro,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,2,47473.95,20.0,75958.32,Tarjeta de Crédito,C. Rodríguez
+VTA-10668,2025-04-18,Caballito,Salón,Jardinería,Manguera Reforzada 25m,3,27801.24,15.0,70893.16,Tarjeta de Débito,M. Gómez
+VTA-10603,2025-09-25,San Martín,salón,Herramientas,Sierra Circular 1400W,1,163034.38,10.0,146730.94,Tarjeta de Crédito,F. Sosa
+VTA-10998,2025-01-03,Palermo,Retiro en Sucursal,Pinturería,Enduido Interior 10kg,1,21439.04,0.0,21439.04,Tarjeta de Crédito,F. Sosa
+VTA-10339,2025-01-18,Belgrano,Venta Online,Pinturería,Rodillo Antigota 22cm,4,8923.12,0.0,35692.48,Tarjeta de Crédito,A. López
+VTA-10052,2025-04-23,Almagro,Retiro en Sucursal,Jardinería,Manguera Reforzada 25m,1,27841.27,10.0,25057.14,Transferencia,M. Gómez
+VTA-10384,2025-12-05,Palermo,Venta Online,Herramientas,Llave Francesa Ajustable,1,20690.89,0.0,20690.89,Transferencia,G. Martínez
+VTA-10862,2025-04-26,Avellaneda,Salón,Herramientas,Amoladora Angular 115mm,1,61341.27,0.0,61341.27,Tarjeta de Crédito,G. Martínez
+VTA-10990,2025-04-28,Palermo,Venta Online,Herramientas,Set Destornilladores 12pz,1,25266.92,0.0,25266.92,Tarjeta de Crédito,L. Fernández
+VTA-10683,2025-12-27,San Martín,Venta Online,Pinturería,Esmalte Sintético 4L,1,38972.51,0.0,38972.51,Transferencia,N. Torres
+VTA-10996,2025-06-03,Caballito,Salón,Pinturería,Látex Interior Blanco 20L,2,85613.2,0.0,171226.4,Efectivo,F. Sosa
+VTA-10265,2025-01-14,San Martín,Salón,Herramientas,Sierra Circular 1400W,1,155093.27,0.0,155093.27,Efectivo,S. Díaz
+VTA-10709,2025-03-25,San Martín,Salón,Construcción,Membrana Asfáltica 10m,1,54356.2,0.0,54356.2,Billetera Virtual,L. Fernández
+VTA-10766,2025-02-15,Caballito,Salón,Pinturería,Látex Interior Blanco 20L,1,80356.14,0.0,80356.14,Tarjeta de Crédito,J. Pérez
+VTA-10737,2025-05-26,Palermo,Salón,Jardinería,Bordeadora Eléctrica 500W,1,57562.74,10.0,51806.47,Billetera Virtual,G. Martínez
+VTA-10445,2025-02-14,Palermo,VENTA ONLINE,Construcción,Adhesivo Cerámico 30kg,2,15229.54,0.0,30459.08,Billetera Virtual,C. Rodríguez
+VTA-10396,2025-09-08,Palermo,Venta Online,Pinturería,Enduido Interior 10kg,1,20030.32,20.0,16024.26,Tarjeta de Débito,G. Martínez
+VTA-10559,2025-01-10,Palermo,Retiro en Sucursal,Construcción,Cemento Portland 50kg,2,13178.52,5.0,25039.19,Efectivo,V. Romero
+VTA-10177,2025-12-20,Caballito,Salón,Herramientas,Set Destornilladores 12pz,1,26287.77,5.0,24973.38,Tarjeta de Crédito,L. Fernández
+VTA-10019,2025-10-11,Almagro,Venta Online,Herramientas,Taladro Percutor 650W,1,92783.3,0.0,92783.3,Tarjeta de Crédito,J. Pérez
+VTA-10980,2025-08-05,San Martín,Salón,Electricidad,Térmica Bipolar 2x20A,1,13499.42,0.0,13499.42,Efectivo,S. Díaz
+VTA-10539,2025-02-23,Almagro,,Jardinería,Manguera Reforzada 25m,2,30477.22,0.0,60954.44,Billetera Virtual,V. Romero
+VTA-10614,2025-09-04,Caballito,Salón,Pinturería,Enduido Interior 10kg,1,23244.12,10.0,20919.71,Billetera Virtual,C. Rodríguez
+VTA-10591,2025-03-08,Belgrano,Venta Online,Jardinería,Tijera de Podar Profesional,2,20989.24,0.0,41978.48,Billetera Virtual,C. Rodríguez
+VTA-10368,2025-10-28,Belgrano,Venta Online,Herramientas,Llave Francesa Ajustable,2,17638.71,0.0,35277.42,Tarjeta de Crédito,L. Fernández
+VTA-10084,2025-02-28,Belgrano,Salón,Pinturería,Rodillo Antigota 22cm,1,9480.27,0.0,9480.27,Efectivo,N. Torres
+VTA-10062,2025-05-10,Morón,Salón,Herramientas,Sierra Circular 1400W,8,-139260.48,0.0,-1114083.84,Tarjeta de Crédito,G. Martínez
+VTA-10515,2025-01-04,Belgrano,Salón,Construcción,Membrana Asfáltica 10m,1,49796.22,5.0,47306.41,Transferencia,S. Díaz
+VTA-10273,2025-12-21,San Martín,Retiro en Sucursal,Construcción,Membrana Asfáltica 10m,2,50393.31,0.0,100786.62,Tarjeta de Débito,S. Díaz
+VTA-10286,2025-02-13,Avellaneda,Salón,Herramientas,Amoladora Angular 115mm,1,62686.71,5.0,59552.37,Billetera Virtual,S. Díaz
+VTA-10361,2025-02-16,Avellaneda,Salón,Pinturería,Rodillo Antigota 22cm,1,9580.34,0.0,9580.34,Efectivo,V. Romero
+VTA-10355,2025-08-20,San Martín,Venta Online,Herramientas,Set Destornilladores 12pz,1,,0.0,23373.38,Efectivo,M. Gómez
+VTA-10952,2025-07-17,Palermo,Venta Online,Pinturería,Látex Interior Blanco 20L,3,76094.64,0.0,228283.92,Billetera Virtual,V. Romero
+VTA-10279,2025-06-09,Palermo,Salón,Pinturería,Enduido Interior 10kg,1,21412.86,5.0,20342.22,Transferencia,J. Pérez
+VTA-10369,2025-10-16,,Salón,Electricidad,Pack 10 Lámparas LED 12W,1,18572.05,5.0,17643.45,Billetera Virtual,N. Torres
+VTA-10665,2025-09-13,Belgrano,Venta Telefónica,Electricidad,Pack 10 Lámparas LED 12W,2,17056.99,0.0,34113.98,Billetera Virtual,L. Fernández
+VTA-10619,2025-10-19,Morón,Retiro en Sucursal,Electricidad,Térmica Bipolar 2x20A,5,13669.48,20.0,54677.92,Billetera Virtual,G. Martínez
+VTA-10590,2025-12-19,Belgrano,retiro en sucursal,Electricidad,Térmica Bipolar 2x20A,1,13397.11,0.0,13397.11,Billetera Virtual,J. Pérez
+VTA-10658,2025-01-08,Almagro,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,1,56226.79,0.0,56226.79,Tarjeta de Crédito,L. Fernández
+VTA-11019,2025-11-07,Palermo,Salón,Herramientas,Amoladora Angular 115mm,2,65991.53,0.0,131983.06,Billetera Virtual,V. Romero
+VTA-10457,2025-07-20,Almagro,Retiro en Sucursal,Jardinería,Tijera de Podar Profesional,1,21867.94,0.0,21867.94,,S. Díaz
+VTA-10394,2025-11-17,Avellaneda,Salón,Electricidad,Pack 10 Lámparas LED 12W,1,16100.47,0.0,16100.47,Tarjeta de Débito,L. Fernández
+VTA-10685,2025-02-02,Palermo,Salón,Construcción,Membrana Asfáltica 10m,1,50656.15,5.0,48123.34,Billetera Virtual,A. López
+VTA-10724,2025-09-11,Morón,Salón,Electricidad,Cable Unipolar 2.5mm 100m,2,52188.28,0.0,104376.56,Transferencia,N. Torres
+VTA-10376,2025-07-08,Morón,Salón,Construcción,Membrana Asfáltica 10m,2,54461.51,0.0,108923.02,Transferencia,N. Torres
+VTA-10413,2025-05-04,Palermo,Venta Telefónica,Herramientas,Sierra Circular 1400W,2,144208.49,0.0,288416.98,Tarjeta de Débito,L. Fernández
+VTA-10075,2025-10-02,Morón,Venta Online,Pinturería,Esmalte Sintético 4L,1,37322.51,0.0,37322.51,Billetera Virtual,N. Torres
+VTA-10948,2025-11-09,San Martín,Venta Telefónica,Electricidad,Cable Unipolar 2.5mm 100m,4,51333.31,0.0,205333.24,Tarjeta de Débito,G. Martínez
+VTA-10501,2025-01-25,Caballito,Salón,Pinturería,Látex Interior Blanco 20L,1,77461.29,10.0,69715.16,Tarjeta de Crédito,V. Romero
+VTA-10605,2025-09-30,Palermo,Venta Online,Herramientas,Set Destornilladores 12pz,1,24006.67,0.0,24006.67,Billetera Virtual,F. Sosa
+VTA-10115,2025-07-15,Morón,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,2,58588.23,5.0,111317.64,Billetera Virtual,J. Pérez
+VTA-10418,2025-06-24,Palermo,Retiro en Sucursal,Electricidad,Pack 10 Lámparas LED 12W,1,17991.92,0.0,17991.92,Tarjeta de Débito,S. Díaz
+VTA-10090,2025-06-15,San Martín,Venta Telefónica,Construcción,Membrana Asfáltica 10m,1,53519.3,10.0,48167.37,Transferencia,S. Díaz
+VTA-10991,2025-05-03,San Martín,Salón,Herramientas,Taladro Percutor 650W,2,93387.96,0.0,186775.92,Tarjeta de Crédito,S. Díaz
+VTA-10933,2025-01-07,Morón,Salón,Electricidad,Térmica Bipolar 2x20A,1,12886.39,0.0,12886.39,Efectivo,S. Díaz
+VTA-10875,2025-09-11,Almagro,Retiro en Sucursal,Pinturería,Esmalte Sintético 4L,1,35472.45,0.0,35472.45,Efectivo,S. Díaz
+VTA-10661,2025-06-21,San Martín,Salón,Pinturería,Enduido Interior 10kg,1,20655.81,0.0,20655.81,Tarjeta de Débito,N. Torres
+VTA-10012,2025-02-02,Caballito,Salón,Construcción,Membrana Asfáltica 10m,2,48013.58,15.0,81623.09,Tarjeta de Crédito,F. Sosa
+VTA-10397,2025-10-29,Belgrano,Salón,Electricidad,Cable Unipolar 2.5mm 100m,2,55352.08,10.0,99633.74,Billetera Virtual,G. Martínez
+VTA-10576,2025-03-27,Caballito,Salón,Herramientas,Sierra Circular 1400W,2,163956.59,5.0,311517.52,Tarjeta de Crédito,F. Sosa
+VTA-10043,2025-05-16,San Martín,Salón,Construcción,Adhesivo Cerámico 30kg,1,16216.49,,15405.67,Billetera Virtual,L. Fernández
+VTA-10168,2025-10-22,Almagro,Venta Online,Electricidad,Térmica Bipolar 2x20A,1,11878.91,0.0,11878.91,Tarjeta de Débito,L. Fernández
+VTA-10417,2025-10-14,Morón,Venta Online,Construcción,Membrana Asfáltica 10m,3,51908.81,0.0,155726.43,Tarjeta de Débito,G. Martínez
+VTA-10968,2025-01-29,San Martín,Salón,Construcción,Cemento Portland 50kg,1,13098.65,0.0,13098.65,Efectivo,N. Torres
+VTA-10427,2025-05-27,Morón,Salón,Herramientas,Sierra Circular 1400W,1,140837.64,0.0,140837.64,Tarjeta de Crédito,C. Rodríguez
+VTA-10545,2025-09-05,Almagro,Salón,Jardinería,Bordeadora Eléctrica 500W,1,63073.73,5.0,59920.04,Billetera Virtual,S. Díaz
+VTA-10949,2025-11-05,San Martín,Retiro en Sucursal,Electricidad,Disyuntor Diferencial 2x40A,2,42994.81,5.0,81690.14,Transferencia,F. Sosa
+VTA-10569,2025-04-29,Avellaneda,Salón,Herramientas,Llave Francesa Ajustable,4,17582.71,0.0,70330.84,Efectivo,M. Gómez
+VTA-10905,2025-12-25,Morón,Venta Online,Electricidad,Térmica Bipolar 2x20A,3,13407.57,0.0,40222.71,Tarjeta de Débito,M. Gómez
+VTA-10662,2025-01-21,Almagro,Salón,Jardinería,Manguera Reforzada 25m,1,32060.44,0.0,32060.44,Tarjeta de Crédito,G. Martínez
+VTA-10258,2025-10-16,Avellaneda,Salón,Electricidad,Cable Unipolar 2.5mm 100m,2,61683.87,10.0,111030.97,Transferencia,L. Fernández
+VTA-10336,2025-07-25,Palermo,Venta Online,Herramientas,Sierra Circular 1400W,5,154747.44,0.0,773737.2,Tarjeta de Crédito,C. Rodríguez
+VTA-10016,2025-10-18,San Martín,Salón,Construcción,Cemento Portland 50kg,2,13174.36,0.0,26348.72,Transferencia,F. Sosa
+VTA-10679,2025-09-03,Avellaneda,Salón,Construcción,Membrana Asfáltica 10m,1,52773.95,0.0,52773.95,Tarjeta de Débito,S. Díaz
+VTA-10325,2025-06-05,Avellaneda,Venta Online,Construcción,Adhesivo Cerámico 30kg,2,15811.41,10.0,28460.54,Tarjeta de Débito,F. Sosa
+VTA-10818,2025-08-03,Caballito,Retiro en Sucursal,Jardinería,Manguera Reforzada 25m,1,31735.0,0.0,31735.0,Efectivo,F. Sosa
+VTA-10223,2025-02-01,Avellaneda,Salón,Electricidad,Disyuntor Diferencial 2x40A,2,43305.5,10.0,77949.9,Efectivo,L. Fernández
+VTA-10180,2025-07-10,Caballito,Venta Online,Jardinería,Bordeadora Eléctrica 500W,1,62297.63,5.0,59182.75,Tarjeta de Débito,L. Fernández
+VTA-10100,2025-08-14,San Martín,Salón,Construcción,Cemento Portland 50kg,1,12586.62,5.0,11957.29,Tarjeta de Débito,L. Fernández
+VTA-10522,2025-01-18,Almagro,Salón,Herramientas,Sierra Circular 1400W,1,157064.23,0.0,157064.23,Efectivo,J. Pérez
+VTA-10023,2025-04-08,Belgrano,Salón,Construcción,Cemento Portland 50kg,1,11565.65,15.0,9830.8,Transferencia,F. Sosa
+VTA-10357,2025-12-01,Almagro,Venta Online,Construcción,Cemento Portland 50kg,1,11048.18,20.0,8838.54,Transferencia,F. Sosa
+VTA-10721,2025-09-28,almagro,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,2,47473.95,20.0,75958.32,Tarjeta de Crédito,C. Rodríguez
+VTA-10928,2025-09-17,San Martín,Salón,Construcción,Adhesivo Cerámico 30kg,1,14545.91,0.0,14545.91,Billetera Virtual,C. Rodríguez
+VTA-10758,2025-05-10,Belgrano,Salón,Electricidad,Cable Unipolar 2.5mm 100m,1,57077.04,0.0,57077.04,Tarjeta de Crédito,S. Díaz
+VTA-10341,2025-09-03,Belgrano,Venta Online,Electricidad,Pack 10 Lámparas LED 12W,1,16956.66,0.0,16956.66,Tarjeta de Débito,
+VTA-10432,2025-10-07,Avellaneda,Venta Online,Pinturería,Rodillo Antigota 22cm,10,8837.99,0.0,88379.9,Tarjeta de Débito,F. Sosa
+VTA-10596,2025-11-18,Caballito,Retiro en Sucursal,Jardinería,Manguera Reforzada 25m,3,30232.33,15.0,77092.44,Tarjeta de Crédito,F. Sosa
+VTA-10899,2025-02-23,Avellaneda,Venta Online,Herramientas,Sierra Circular 1400W,1,151919.79,0.0,151919.79,Transferencia,A. López
+VTA-10204,2025-06-19,Avellaneda,Salón,Construcción,Membrana Asfáltica 10m,4,48553.71,10.0,174793.36,Tarjeta de Crédito,N. Torres
+VTA-10761,2025-03-24,Avellaneda,Salón,Herramientas,Set Destornilladores 12pz,3,25337.27,0.0,76011.81,Efectivo,V. Romero
+VTA-10094,2025-09-13,Avellaneda,Salón,Electricidad,Térmica Bipolar 2x20A,10,13961.81,0.0,139618.1,Billetera Virtual,M. Gómez
+VTA-10603,2025-09-25,San Martín,salón,Herramientas,Sierra Circular 1400W,1,163034.38,10.0,146730.94,Tarjeta de Crédito,F. Sosa
+VTA-10069,2025-08-12,Morón,Venta Online,Electricidad,Pack 10 Lámparas LED 12W,4,18485.65,0.0,73942.6,Transferencia,C. Rodríguez
+VTA-10954,2025-08-11,Avellaneda,Salón,Electricidad,Térmica Bipolar 2x20A,1,13790.77,0.0,13790.77,Transferencia,L. Fernández
+VTA-10285,2025-02-28,Palermo,Salón,Construcción,Membrana Asfáltica 10m,2,47256.26,10.0,85061.27,Billetera Virtual,N. Torres
+VTA-10866,2025-08-15,San Martín,Salón,Construcción,Cemento Portland 50kg,1,11159.2,0.0,11159.2,Transferencia,S. Díaz
+VTA-10435,2025-10-21,Belgrano,Salón,Electricidad,Disyuntor Diferencial 2x40A,2,47938.7,10.0,86289.66,Tarjeta de Débito,S. Díaz
+VTA-10154,2025-12-14,Caballito,Salón,Jardinería,Bordeadora Eléctrica 500W,2,59983.67,0.0,119967.34,Efectivo,A. López
+VTA-10076,2025-05-25,San Martín,Retiro en Sucursal,Electricidad,Disyuntor Diferencial 2x40A,1,42931.4,5.0,40784.83,Tarjeta de Débito,A. López
+VTA-10789,2025-12-13,Almagro,Venta Online,Pinturería,Enduido Interior 10kg,2,22164.57,0.0,44329.14,Transferencia,S. Díaz
+VTA-10581,2025-03-16,Almagro,Venta Online,Herramientas,Llave Francesa Ajustable,3,18209.02,15.0,46433.0,Efectivo,M. Gómez
+VTA-10447,2025-10-11,Morón,Venta Online,Herramientas,Taladro Percutor 650W,2,80835.51,0.0,161671.02,Tarjeta de Crédito,A. López
+VTA-10189,2025-02-10,Palermo,Salón,Jardinería,Manguera Reforzada 25m,1,28275.99,0.0,28275.99,Billetera Virtual,
+VTA-10272,2025-10-31,Belgrano,Salón,Jardinería,Bordeadora Eléctrica 500W,2,67295.45,5.0,127861.35,Transferencia,A. López
+VTA-10237,2025-10-23,Belgrano,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,1,42434.82,5.0,40313.08,Tarjeta de Débito,S. Díaz
+VTA-10488,2025-12-15,Caballito,Retiro en Sucursal,Herramientas,Llave Francesa Ajustable,1,17518.57,5.0,16642.64,Tarjeta de Débito,C. Rodríguez
+VTA-10560,2025-11-02,Belgrano,Salón,Pinturería,Enduido Interior 10kg,3,22304.89,0.0,66914.67,Billetera Virtual,A. López
+VTA-10118,2025-10-28,Avellaneda,Venta Online,Construcción,Membrana Asfáltica 10m,2,46550.61,0.0,93101.22,Efectivo,G. Martínez
+VTA-10881,2025-09-30,Caballito,Venta Online,Electricidad,Térmica Bipolar 2x20A,1,14317.45,0.0,14317.45,Billetera Virtual,N. Torres
+VTA-10513,2025-07-31,Palermo,Salón,Herramientas,Taladro Percutor 650W,3,89646.38,0.0,268939.14,Efectivo,V. Romero
+VTA-10598,2025-03-18,Palermo,Retiro en Sucursal,Electricidad,Térmica Bipolar 2x20A,4,13441.28,0.0,53765.12,Transferencia,M. Gómez
+VTA-10644,2025-12-23,Almagro,Salón,Construcción,Membrana Asfáltica 10m,2,54587.35,15.0,92798.49,Efectivo,S. Díaz
+VTA-10127,2025-02-11,Palermo,Venta Online,Herramientas,Amoladora Angular 115mm,2,62310.2,0.0,124620.4,Efectivo,S. Díaz
+VTA-10117,2025-09-10,San Martín,Salón,Jardinería,Bordeadora Eléctrica 500W,1,60636.02,15.0,51540.62,Billetera Virtual,S. Díaz
+VTA-10474,2025-11-03,Belgrano,Salón,Pinturería,Látex Interior Blanco 20L,3,85162.72,0.0,255488.16,Tarjeta de Crédito,F. Sosa
+VTA-10676,2025-10-24,Almagro,,Jardinería,Bordeadora Eléctrica 500W,4,66832.31,0.0,267329.24,Tarjeta de Crédito,G. Martínez
+VTA-10058,2025-06-30,Palermo,Venta Online,Construcción,Membrana Asfáltica 10m,2,52776.15,5.0,100274.68,Tarjeta de Débito,V. Romero
+VTA-10729,2025-05-20,Morón,Venta Online,Construcción,Adhesivo Cerámico 30kg,2,15468.45,0.0,30936.9,Transferencia,F. Sosa
+VTA-10981,2025-12-22,Almagro,Salón,Herramientas,Set Destornilladores 12pz,2,28152.26,0.0,56304.52,Efectivo,N. Torres
+VTA-10370,2025-08-31,San Martín,Salón,Construcción,Cemento Portland 50kg,2,12346.96,0.0,24693.92,Transferencia,J. Pérez
+VTA-10269,2025-06-20,Morón,Venta Online,Electricidad,Térmica Bipolar 2x20A,3,12711.84,10.0,34321.97,Billetera Virtual,M. Gómez
+VTA-10047,2025-10-19,Palermo,Salón,Herramientas,Set Destornilladores 12pz,1,24680.88,0.0,24680.88,Efectivo,V. Romero
+VTA-10350,2025-03-07,Almagro,Venta Online,Jardinería,Manguera Reforzada 25m,3,32484.39,0.0,97453.17,Tarjeta de Débito,N. Torres
+VTA-10196,2025-06-10,Almagro,Venta Online,Construcción,Membrana Asfáltica 10m,4,50081.43,0.0,200325.72,Tarjeta de Crédito,S. Díaz
+VTA-10103,2025-02-16,Caballito,Venta Telefónica,Herramientas,Llave Francesa Ajustable,1,17698.91,0.0,17698.91,Efectivo,G. Martínez
+VTA-10900,2025-04-16,Almagro,Salón,Jardinería,Bordeadora Eléctrica 500W,1,61415.03,0.0,61415.03,Efectivo,S. Díaz
+VTA-10746,2025-04-03,San Martín,Venta Online,Jardinería,Bordeadora Eléctrica 500W,1,62856.75,15.0,53428.24,Transferencia,A. López
+VTA-10894,2025-02-13,Palermo,Retiro en Sucursal,Construcción,Membrana Asfáltica 10m,1,49609.8,10.0,44648.82,Tarjeta de Crédito,J. Pérez
+VTA-10264,2025-07-04,Morón,Salón,Pinturería,Látex Interior Blanco 20L,1,77023.31,0.0,77023.31,Transferencia,L. Fernández
+VTA-10444,2025-02-02,Morón,Venta Online,Herramientas,Taladro Percutor 650W,2,86830.9,0.0,173661.8,Efectivo,N. Torres
+VTA-10793,2025-01-24,San Martín,Salón,Electricidad,Pack 10 Lámparas LED 12W,2,17612.79,5.0,33464.3,Billetera Virtual,A. López
+VTA-10305,2025-12-15,Caballito,Salón,Electricidad,Cable Unipolar 2.5mm 100m,1,61972.07,0.0,61972.07,Tarjeta de Crédito,C. Rodríguez
+VTA-10342,2025-05-24,San Martín,Retiro en Sucursal,Construcción,Membrana Asfáltica 10m,2,49031.36,0.0,98062.72,Tarjeta de Débito,L. Fernández
+VTA-10937,2025-05-14,Belgrano,Salón,Pinturería,Rodillo Antigota 22cm,2,8495.61,5.0,16141.66,Tarjeta de Débito,G. Martínez
+VTA-10314,2025-08-01,Caballito,Venta Online,Herramientas,Sierra Circular 1400W,1,153342.01,0.0,153342.01,Tarjeta de Crédito,F. Sosa
+VTA-10150,2025-07-16,Caballito,Venta Online,Herramientas,Llave Francesa Ajustable,2,20372.58,0.0,40745.16,Billetera Virtual,V. Romero
+VTA-10125,2025-10-31,San Martín,Salón,Pinturería,Látex Interior Blanco 20L,5,,5.0,405863.7,Efectivo,V. Romero
+VTA-10847,2025-05-29,Avellaneda,Venta Telefónica,Herramientas,Taladro Percutor 650W,2,96619.62,0.0,193239.24,Transferencia,J. Pérez
+VTA-10886,2025-04-22,Palermo,Salón,Construcción,Membrana Asfáltica 10m,4,47109.21,0.0,188436.84,Tarjeta de Crédito,M. Gómez
+VTA-10051,2025-12-23,Caballito,Salón,Pinturería,Esmalte Sintético 4L,1,36761.19,10.0,33085.07,Tarjeta de Crédito,S. Díaz
+VTA-10354,2025-07-13,Palermo,Salón,Herramientas,Llave Francesa Ajustable,2,19939.43,10.0,35890.97,Tarjeta de Débito,M. Gómez
+VTA-10999,2025-09-21,Almagro,Salón,Construcción,Cemento Portland 50kg,2,11282.95,0.0,22565.9,Transferencia,J. Pérez
+VTA-10143,2025-11-13,Caballito,Retiro en Sucursal,Electricidad,Cable Unipolar 2.5mm 100m,1,56016.49,0.0,56016.49,Transferencia,F. Sosa
+VTA-10471,2025-11-11,Belgrano,Salón,Jardinería,Tijera de Podar Profesional,1,21459.29,5.0,20386.33,Billetera Virtual,F. Sosa
+VTA-10400,2025-12-25,Almagro,Salón,Herramientas,Sierra Circular 1400W,1,158594.22,0.0,158594.22,Tarjeta de Crédito,V. Romero
+VTA-10930,2025-07-13,Almagro,Salón,Construcción,Membrana Asfáltica 10m,1,51450.18,0.0,51450.18,Transferencia,G. Martínez
+VTA-10321,2025-04-27,Avellaneda,Salón,Herramientas,Taladro Percutor 650W,2,84907.37,0.0,169814.74,Tarjeta de Débito,M. Gómez
+VTA-10020,2025-02-06,Belgrano,Salón,Construcción,Cemento Portland 50kg,3,12165.24,10.0,32846.15,Billetera Virtual,V. Romero
+VTA-10908,2025-07-30,Morón,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,2,59458.29,10.0,107024.92,Transferencia,V. Romero
+VTA-10851,2025-06-18,San Martín,Retiro en Sucursal,Pinturería,Látex Interior Blanco 20L,1,83597.07,0.0,83597.07,Tarjeta de Débito,S. Díaz
+VTA-10895,2025-03-13,,Retiro en Sucursal,Electricidad,Cable Unipolar 2.5mm 100m,2,56697.84,0.0,113395.68,Tarjeta de Débito,S. Díaz
+VTA-10408,2025-02-23,Caballito,Retiro en Sucursal,Construcción,Membrana Asfáltica 10m,1,52112.57,0.0,52112.57,Efectivo,N. Torres
+VTA-10538,2025-12-03,Almagro,Venta Online,Pinturería,Enduido Interior 10kg,3,23083.66,0.0,69250.98,Transferencia,S. Díaz
+VTA-10694,2025-03-25,Belgrano,SALÓN,Herramientas,Llave Francesa Ajustable,3,20451.85,15.0,52152.22,Efectivo,M. Gómez
+VTA-10039,2025-05-02,Morón,Salón,Pinturería,Enduido Interior 10kg,3,20054.1,0.0,60162.3,Transferencia,C. Rodríguez
+VTA-10176,2025-10-07,Palermo,Salón,Herramientas,Set Destornilladores 12pz,1,26513.5,5.0,25187.82,Transferencia,M. Gómez
+VTA-10246,2025-02-20,Morón,,Construcción,Adhesivo Cerámico 30kg,1,16766.42,0.0,16766.42,Billetera Virtual,C. Rodríguez
+VTA-10893,2025-04-27,Avellaneda,Venta Online,Construcción,Cemento Portland 50kg,3,12111.4,10.0,32700.78,Transferencia,J. Pérez
+VTA-10722,2025-09-16,Morón,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,8,43593.19,0.0,348745.52,Efectivo,S. Díaz
+VTA-10944,2025-11-22,Almagro,Salón,Herramientas,Llave Francesa Ajustable,1,17548.85,0.0,17548.85,Tarjeta de Débito,V. Romero
+VTA-10925,2025-08-01,Avellaneda,Retiro en Sucursal,HERRAMIENTAS,Amoladora Angular 115mm,1,69401.99,0.0,69401.99,Billetera Virtual,G. Martínez
+VTA-10155,2025-12-02,Avellaneda,Venta Online,Pinturería,Látex Interior Blanco 20L,1,78929.48,10.0,71036.53,Tarjeta de Débito,F. Sosa
+VTA-10639,2025-11-30,Morón,Salón,Electricidad,Pack 10 Lámparas LED 12W,1,18322.64,0.0,18322.64,Transferencia,C. Rodríguez
+VTA-10288,2025-03-27,Caballito,Salón,Pinturería,Rodillo Antigota 22cm,2,9506.37,10.0,17111.47,Tarjeta de Crédito,V. Romero
+VTA-10626,2025-05-02,Avellaneda,Salón,Construcción,Membrana Asfáltica 10m,1,51132.98,0.0,51132.98,Transferencia,J. Pérez
+VTA-10742,2025-09-12,Belgrano,Retiro en Sucursal,Electricidad,Disyuntor Diferencial 2x40A,1,45064.55,0.0,45064.55,Transferencia,L. Fernández
+VTA-10570,2025-07-18,Caballito,Salón,Pinturería,Esmalte Sintético 4L,1,33838.66,15.0,28762.86,Efectivo,S. Díaz
+VTA-10802,2025-04-29,Avellaneda,Salón,Herramientas,Llave Francesa Ajustable,2,19175.05,0.0,38350.1,Transferencia,V. Romero
+VTA-10018,2025-07-24,Avellaneda,Venta Online,Construcción,Membrana Asfáltica 10m,1,49934.27,0.0,49934.27,Tarjeta de Crédito,N. Torres
+VTA-10128,2025-11-02,Belgrano,Salón,Jardinería,Tijera de Podar Profesional,3,20202.78,0.0,60608.34,Billetera Virtual,C. Rodríguez
+VTA-10323,2025-10-20,Palermo,Salón,Herramientas,Amoladora Angular 115mm,2,61667.49,0.0,123334.98,Transferencia,L. Fernández
+VTA-10256,2025-12-26,Almagro,Salón,Construcción,Membrana Asfáltica 10m,2,53130.01,10.0,95634.02,Tarjeta de Crédito,F. Sosa
+VTA-10791,2025-10-19,San Martín,Venta Online,Herramientas,Sierra Circular 1400W,1,140871.33,0.0,140871.33,Billetera Virtual,A. López
+VTA-10102,2025-06-12,Avellaneda,Venta Online,construcción,Membrana Asfáltica 10m,1,45944.63,5.0,43647.4,Efectivo,C. Rodríguez
+VTA-10191,2025-02-11,San Martín,Retiro en Sucursal,Jardinería,Manguera Reforzada 25m,3,31326.55,0.0,93979.65,Tarjeta de Crédito,V. Romero
+VTA-10116,2025-11-09,Almagro,Venta Online,Construcción,Membrana Asfáltica 10m,1,48501.03,0.0,48501.03,Tarjeta de Crédito,A. López
+VTA-10666,2025-11-13,Palermo,Retiro en Sucursal,Jardinería,Tijera de Podar Profesional,3,19380.18,5.0,55233.51,Efectivo,G. Martínez
+VTA-10607,2025-03-29,San Martín,Salón,Electricidad,Térmica Bipolar 2x20A,1,12001.82,15.0,10201.55,Tarjeta de Crédito,L. Fernández
+VTA-10181,2025-01-14,Avellaneda,Salón,Jardinería,Manguera Reforzada 25m,1,32848.55,10.0,29563.7,Transferencia,C. Rodríguez
+VTA-10302,2025-08-14,Caballito,Salón,Construcción,Cemento Portland 50kg,5,13215.1,10.0,59467.95,Efectivo,M. Gómez
+VTA-10830,2025-07-09,San Martín,Venta Online,Construcción,Cemento Portland 50kg,2,11202.99,0.0,22405.98,Tarjeta de Débito,L. Fernández
+VTA-10901,2025-07-20,Almagro,Venta Telefónica,Pinturería,Enduido Interior 10kg,1,21958.65,15.0,18664.85,Tarjeta de Débito,M. Gómez
+VTA-10781,2025-12-13,San Martín,Retiro en Sucursal,Herramientas,Set Destornilladores 12pz,2,26613.43,0.0,53226.86,Billetera Virtual,L. Fernández
+VTA-10740,2025-01-20,Caballito,Venta Online,Construcción,Membrana Asfáltica 10m,1,50541.69,0.0,50541.69,Transferencia,N. Torres
+VTA-10716,2025-12-22,Almagro,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,10,41662.66,0.0,416626.6,Tarjeta de Crédito,L. Fernández
+VTA-10518,2025-01-10,Almagro,Salón,Jardinería,Bordeadora Eléctrica 500W,1,58244.06,0.0,58244.06,Transferencia,G. Martínez
+VTA-10373,2025-08-02,Belgrano,Venta Online,Pinturería,Enduido Interior 10kg,4,20837.84,5.0,79183.79,Billetera Virtual,J. Pérez
+VTA-10046,2025-12-08,Caballito,Salón,Electricidad,Disyuntor Diferencial 2x40A,2,41511.46,0.0,83022.92,Tarjeta de Débito,N. Torres
+VTA-10978,2025-08-16,Almagro,Venta Online,Electricidad,Pack 10 Lámparas LED 12W,2,17675.37,5.0,33583.2,Tarjeta de Crédito,C. Rodríguez
+VTA-10158,2025-01-20,Avellaneda,Salón,Jardinería,Bordeadora Eléctrica 500W,1,63097.51,0.0,63097.51,Billetera Virtual,M. Gómez
+VTA-10803,2025-03-01,Caballito,Venta Online,Electricidad,Térmica Bipolar 2x20A,1,13618.79,0.0,13618.79,Tarjeta de Débito,V. Romero
+VTA-10172,2025-11-20,Almagro,Retiro en Sucursal,Herramientas,Llave Francesa Ajustable,1,17233.14,10.0,15509.83,Tarjeta de Crédito,J. Pérez
+VTA-10017,2025-03-26,Palermo,Salón,Jardinería,Manguera Reforzada 25m,5,33143.3,10.0,149144.85,Tarjeta de Débito,A. López
+VTA-10512,2025-09-26,Avellaneda,Venta Online,Electricidad,Pack 10 Lámparas LED 12W,1,17264.45,0.0,17264.45,Efectivo,J. Pérez
+VTA-10049,2025-09-21,Avellaneda,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,3,60138.97,5.0,171396.06,Tarjeta de Débito,C. Rodríguez
+VTA-10192,2025-11-18,Belgrano,Salón,Electricidad,Térmica Bipolar 2x20A,3,12487.19,0.0,37461.57,Transferencia,L. Fernández
+VTA-10906,2025-11-13,Avellaneda,Salón,Construcción,Membrana Asfáltica 10m,2,47361.07,0.0,94722.14,Tarjeta de Crédito,C. Rodríguez
+VTA-10516,2025-04-23,Palermo,Salón,Pinturería,Rodillo Antigota 22cm,3,8558.95,10.0,23109.17,Transferencia,C. Rodríguez
+VTA-10735,2025-09-09,Caballito,Salón,Construcción,Adhesivo Cerámico 30kg,2,16321.47,0.0,32642.94,Billetera Virtual,F. Sosa
+VTA-10741,2025-01-12,Palermo,Salón,CONSTRUCCIÓN,Adhesivo Cerámico 30kg,3,15754.71,0.0,47264.13,Tarjeta de Débito,J. Pérez
+VTA-10481,2025-12-02,Belgrano,Salón,Jardinería,Bordeadora Eléctrica 500W,4,67209.45,5.0,255395.91,Transferencia,G. Martínez
+VTA-10284,2025-08-23,San Martín,Salón,Construcción,Membrana Asfáltica 10m,1,54872.8,0.0,54872.8,Transferencia,N. Torres
+VTA-10775,2025-05-24,Avellaneda,Salón,Construcción,Adhesivo Cerámico 30kg,1,16732.27,10.0,15059.04,Efectivo,F. Sosa
+VTA-10707,2025-09-10,San Martín,Venta Online,Electricidad,Térmica Bipolar 2x20A,4,13288.94,5.0,50497.97,Transferencia,L. Fernández
+VTA-10226,2025-09-27,Caballito,Salón,Electricidad,Cable Unipolar 2.5mm 100m,1,61206.24,10.0,55085.62,Billetera Virtual,C. Rodríguez
+VTA-10027,2025-10-05,San Martín,Venta Online,Herramientas,Taladro Percutor 650W,2,90681.02,10.0,163225.84,Tarjeta de Débito,G. Martínez
+VTA-10843,2025-10-28,Almagro,Salón,Jardinería,Manguera Reforzada 25m,1,33056.27,0.0,33056.27,Billetera Virtual,S. Díaz
+VTA-10438,2025-05-05,San Martín,Venta Online,Electricidad,Térmica Bipolar 2x20A,5,14164.83,0.0,70824.15,Billetera Virtual,A. López
+VTA-10527,2025-11-27,Almagro,Venta Online,Herramientas,Amoladora Angular 115mm,1,64949.25,0.0,64949.25,Efectivo,V. Romero
+VTA-10365,2025-12-13,Belgrano,Salón,Construcción,Cemento Portland 50kg,1,13107.84,0.0,13107.84,Tarjeta de Débito,M. Gómez
+VTA-10230,2025-08-30,San Martín,Salón,Pinturería,Esmalte Sintético 4L,8,37507.63,5.0,285057.99,Transferencia,J. Pérez
+VTA-10038,2025-04-18,Avellaneda,Salón,Herramientas,Set Destornilladores 12pz,4,27097.57,0.0,108390.28,Billetera Virtual,M. Gómez
+VTA-10670,2025-04-28,Morón,Salón,Pinturería,Látex Interior Blanco 20L,1,77799.05,0.0,77799.05,Tarjeta de Débito,L. Fernández
+VTA-10895,2025-03-13,,Retiro en Sucursal,Electricidad,Cable Unipolar 2.5mm 100m,2,56697.84,0.0,113395.68,Tarjeta de Débito,S. Díaz
+VTA-10375,2025-01-15,Almagro,Salón,Pinturería,Látex Interior Blanco 20L,2,77992.05,15.0,132586.49,Tarjeta de Débito,A. López
+VTA-10470,2025-03-09,San Martín,Salón,Jardinería,Tijera de Podar Profesional,4,21194.03,5.0,80537.31,Tarjeta de Débito,V. Romero
+VTA-10926,2025-12-07,almagro,Retiro en Sucursal,Pinturería,Enduido Interior 10kg,1,22140.18,5.0,21033.17,Tarjeta de Crédito,V. Romero
+VTA-10688,2025-08-02,Avellaneda,Salón,Pinturería,Enduido Interior 10kg,1,21406.14,5.0,20335.83,Efectivo,C. Rodríguez
+VTA-10917,2025-03-27,San Martín,Salón,Herramientas,Set Destornilladores 12pz,2,24856.13,5.0,47226.65,Billetera Virtual,S. Díaz
+VTA-10759,2025-05-11,Palermo,Salón,Pinturería,Rodillo Antigota 22cm,4,8432.66,15.0,28671.04,Efectivo,S. Díaz
+VTA-10784,2025-04-19,Morón,Salón,Electricidad,Pack 10 Lámparas LED 12W,3,18308.89,0.0,54926.67,Billetera Virtual,S. Díaz
+VTA-10195,2025-03-14,San Martín,Salón,Construcción,Membrana Asfáltica 10m,8,49614.09,15.0,99999999.99,Efectivo,N. Torres
+VTA-10921,2025-06-20,Almagro,Venta Online,Electricidad,Térmica Bipolar 2x20A,1,12043.78,15.0,10237.21,Transferencia,S. Díaz
+VTA-10931,2025-07-15,Caballito,Retiro en Sucursal,Electricidad,Disyuntor Diferencial 2x40A,1,44543.96,0.0,44543.96,Efectivo,V. Romero
+VTA-10504,2025-12-11,Belgrano,Salón,Construcción,Cemento Portland 50kg,1,11801.46,5.0,11211.39,Tarjeta de Débito,M. Gómez
+VTA-10630,2025-06-30,Morón,Salón,Pinturería,Látex Interior Blanco 20L,2,84942.8,0.0,169885.6,Billetera Virtual,A. López
+VTA-10896,2025-08-06,Avellaneda,Venta Online,Jardinería,Manguera Reforzada 25m,1,29441.26,10.0,26497.13,Tarjeta de Débito,M. Gómez
+VTA-10580,2025-03-23,Caballito,Venta Online,Herramientas,Amoladora Angular 115mm,2,70211.93,5.0,133402.67,Tarjeta de Débito,M. Gómez
+VTA-10161,2025-07-15,Belgrano,Salón,Pinturería,Esmalte Sintético 4L,1,37748.56,0.0,37748.56,Transferencia,J. Pérez
+VTA-10681,2025-01-17,Palermo,Salón,Electricidad,Disyuntor Diferencial 2x40A,1,46516.61,10.0,41864.95,Tarjeta de Crédito,F. Sosa
+VTA-10163,2025-08-12,San Martín,Retiro en Sucursal,Pinturería,Enduido Interior 10kg,5,23665.45,0.0,118327.25,Transferencia,F. Sosa
+VTA-10706,2025-12-01,Avellaneda,Retiro en Sucursal,Construcción,Cemento Portland 50kg,2,12056.34,0.0,24112.68,TARJETA DE CRÉDITO,A. López
+VTA-10757,2025-07-05,Caballito,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,5,58270.29,0.0,291351.45,Tarjeta de Crédito,C. Rodríguez
+VTA-10153,2025-07-29,Morón,Salón,Jardinería,Bordeadora Eléctrica 500W,2,65362.88,0.0,130725.76,Tarjeta de Crédito,F. Sosa
+VTA-10801,2025-10-24,Belgrano,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,2,56564.96,0.0,113129.92,Billetera Virtual,V. Romero
+VTA-10755,2025-05-01,Caballito,Salón,Herramientas,Amoladora Angular 115mm,1,61554.95,0.0,61554.95,Billetera Virtual,G. Martínez
+VTA-10815,2025-04-27,Almagro,Retiro en Sucursal,Construcción,Adhesivo Cerámico 30kg,8,16718.27,0.0,133746.16,Efectivo,G. Martínez
+VTA-10112,2025-08-01,Almagro,Salón,Jardinería,Manguera Reforzada 25m,5,30628.94,10.0,137830.23,Efectivo,V. Romero
+VTA-10227,2025-10-21,Belgrano,Salón,Electricidad,Térmica Bipolar 2x20A,1,12165.6,0.0,12165.6,Tarjeta de Crédito,F. Sosa
+VTA-10884,2025-07-11,Caballito,Salón,Pinturería,Rodillo Antigota 22cm,2,9286.23,0.0,18572.46,Transferencia,V. Romero
+VTA-10104,2025-05-31,Palermo,Salón,Pinturería,Esmalte Sintético 4L,2,35911.93,10.0,64641.47,Tarjeta de Débito,M. Gómez
+VTA-10422,2025-12-21,Belgrano,Salón,Pinturería,Látex Interior Blanco 20L,2,80143.53,10.0,144258.35,Billetera Virtual,S. Díaz
+VTA-10420,2025-02-25,Morón,Salón,Jardinería,Bordeadora Eléctrica 500W,2,65161.31,5.0,123806.49,Billetera Virtual,M. Gómez
+VTA-10809,2025-06-24,Morón,Salón,Herramientas,Sierra Circular 1400W,1,145507.25,5.0,138231.89,Billetera Virtual,N. Torres
+VTA-10587,2025-10-15,Almagro,Venta Telefónica,Jardinería,Manguera Reforzada 25m,1,32952.58,0.0,32952.58,Efectivo,S. Díaz
+VTA-11012,2025-07-06,Palermo,Salón,Herramientas,Taladro Percutor 650W,3,92360.35,0.0,277081.05,Efectivo,J. Pérez
+VTA-10673,2025-03-11,San Martín,Retiro en Sucursal,Construcción,Adhesivo Cerámico 30kg,1,14566.76,10.0,13110.08,Billetera Virtual,M. Gómez
+VTA-10120,2025-02-01,Caballito,Salón,Herramientas,Llave Francesa Ajustable,1,17430.02,5.0,16558.52,Tarjeta de Crédito,G. Martínez
+VTA-10054,2025-10-08,Caballito,Retiro en Sucursal,Construcción,Adhesivo Cerámico 30kg,1,14827.21,5.0,14085.85,Billetera Virtual,V. Romero
+VTA-10152,2025-11-27,Almagro,Salón,Construcción,Adhesivo Cerámico 30kg,2,15611.24,0.0,31222.48,Efectivo,S. Díaz
+VTA-10404,2025-08-26,San Martín,Salón,Pinturería,Látex Interior Blanco 20L,1,87395.08,5.0,99999999.99,Transferencia,L. Fernández
+VTA-11017,2025-03-27,Belgrano,Salón,Pinturería,Rodillo Antigota 22cm,2,8152.26,10.0,14674.07,Tarjeta de Débito,S. Díaz
+VTA-10208,2025-09-23,Almagro,Venta Online,Construcción,Membrana Asfáltica 10m,8,49217.52,0.0,393740.16,Billetera Virtual,J. Pérez
+VTA-10659,2025-09-12,Belgrano,Venta Online,Pinturería,Látex Interior Blanco 20L,1,86649.48,10.0,77984.53,Transferencia,J. Pérez
+VTA-10910,2025-06-25,Avellaneda,Salón,Pinturería,Enduido Interior 10kg,1,20108.65,5.0,19103.22,Tarjeta de Débito,J. Pérez
+VTA-10979,2025-01-19,Almagro,Salón,Pinturería,Esmalte Sintético 4L,1,36394.58,0.0,36394.58,Tarjeta de Débito,N. Torres
+VTA-10009,2025-07-25,Palermo,Salón,Jardinería,Tijera de Podar Profesional,2,19752.24,0.0,39504.48,Transferencia,M. Gómez
+VTA-10870,2025-04-06,Almagro,Salón,Herramientas,Taladro Percutor 650W,2,82920.57,0.0,165841.14,Efectivo,A. López
+VTA-10037,2025-01-19,Morón,Salón,Jardinería,Bordeadora Eléctrica 500W,1,61121.48,0.0,61121.48,Tarjeta de Crédito,J. Pérez
+VTA-10453,2025-01-03,Palermo,Salón,Pinturería,Enduido Interior 10kg,1,21112.06,5.0,20056.46,Efectivo,V. Romero
+VTA-10652,2025-10-01,Morón,Venta Telefónica,Herramientas,Llave Francesa Ajustable,1,19837.63,0.0,19837.63,Billetera Virtual,G. Martínez
+VTA-10254,2025-09-27,Palermo,Retiro en Sucursal,Electricidad,Térmica Bipolar 2x20A,8,12072.55,0.0,96580.4,Tarjeta de Débito,C. Rodríguez
+VTA-10304,2025-12-25,Morón,Salón,Herramientas,Taladro Percutor 650W,2,80768.47,0.0,161536.94,Tarjeta de Débito,F. Sosa
+VTA-10911,2025-12-10,Avellaneda,Salón,Construcción,Cemento Portland 50kg,2,11114.86,5.0,21118.23,Transferencia,M. Gómez
+VTA-10572,2025-12-19,Palermo,Retiro en Sucursal,Pinturería,Enduido Interior 10kg,1,21650.44,5.0,20567.92,Transferencia,J. Pérez
+VTA-10624,2025-03-11,San Martín,Salón,Construcción,Adhesivo Cerámico 30kg,2,16705.0,15.0,28398.5,Billetera Virtual,M. Gómez
+VTA-10765,2025-08-01,Palermo,Salón,Construcción,Membrana Asfáltica 10m,5,47755.08,15.0,202959.09,Billetera Virtual,C. Rodríguez
+VTA-10993,2025-07-27,San Martín,Venta Online,Herramientas,Llave Francesa Ajustable,3,19629.33,0.0,58887.99,Billetera Virtual,N. Torres
+VTA-10263,2025-07-14,Avellaneda,Venta Online,Pinturería,Enduido Interior 10kg,1,21280.05,0.0,21280.05,Efectivo,V. Romero
+VTA-10611,2025-07-06,Caballito,Salón,Electricidad,Pack 10 Lámparas LED 12W,1,17170.83,0.0,17170.83,Efectivo,V. Romero
+VTA-10298,2025-08-20,San Martín,Venta Online,Herramientas,Llave Francesa Ajustable,1,18956.21,15.0,16112.78,Efectivo,V. Romero
+VTA-10415,2025-02-22,Caballito,Salón,Jardinería,Tijera de Podar Profesional,1,18525.66,5.0,17599.38,Billetera Virtual,A. López
+VTA-10151,2025-09-14,Almagro,Venta Telefónica,Construcción,Cemento Portland 50kg,4,12790.22,20.0,40928.7,Tarjeta de Crédito,F. Sosa
+VTA-10849,2025-07-22,Avellaneda,Salón,Pinturería,Rodillo Antigota 22cm,1,9568.07,0.0,9568.07,Efectivo,J. Pérez
+VTA-10641,2025-02-04,San Martín,Salón,Jardinería,Bordeadora Eléctrica 500W,1,64138.89,5.0,60931.95,Efectivo,C. Rodríguez
+VTA-10957,2025-05-13,San Martín,Salón,Herramientas,Taladro Percutor 650W,2,86534.04,0.0,173068.08,Tarjeta de Crédito,N. Torres
+VTA-10551,2025-09-07,Caballito,Venta Online,Pinturería,Esmalte Sintético 4L,1,33947.74,0.0,33947.74,Billetera Virtual,
+VTA-10852,2025-10-12,Avellaneda,Venta Online,Construcción,Membrana Asfáltica 10m,4,46379.03,5.0,176240.31,Billetera Virtual,G. Martínez
+VTA-10489,2025-06-11,Caballito,Venta Telefónica,Jardinería,Tijera de Podar Profesional,4,18562.92,0.0,74251.68,Tarjeta de Crédito,S. Díaz
+VTA-10711,2025-05-19,Avellaneda,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,1,57071.74,0.0,57071.74,Tarjeta de Débito,F. Sosa
+VTA-10148,2025-08-14,San Martín,Salón,Electricidad,Pack 10 Lámparas LED 12W,1,17626.69,0.0,17626.69,Transferencia,V. Romero
+VTA-10147,2025-10-16,Morón,Venta Online,Jardinería,Tijera de Podar Profesional,2,21002.66,10.0,37804.79,Efectivo,M. Gómez
+VTA-10778,2025-01-21,Caballito,Salón,Jardinería,Manguera Reforzada 25m,1,30205.01,5.0,28694.76,Tarjeta de Débito,L. Fernández
+VTA-11003,2025-06-16,Morón,Venta Online,Construcción,Membrana Asfáltica 10m,3,52569.55,10.0,141937.79,Tarjeta de Débito,L. Fernández
+VTA-10854,2025-08-25,Palermo,Retiro en Sucursal,Construcción,Cemento Portland 50kg,1,11434.5,0.0,11434.5,Efectivo,C. Rodríguez
+VTA-10951,2025-04-30,Belgrano,Salón,Jardinería,Bordeadora Eléctrica 500W,5,60160.34,15.0,255681.44,Transferencia,L. Fernández
+VTA-10660,2025-03-03,Avellaneda,Venta Online,Pinturería,Rodillo Antigota 22cm,3,9496.93,10.0,25641.71,Billetera Virtual,M. Gómez
+VTA-10349,2025-03-31,Avellaneda,Venta Telefónica,Jardinería,Manguera Reforzada 25m,2,28844.78,0.0,57689.56,Efectivo,A. López
+VTA-10464,2025-11-26,Palermo,Salón,Pinturería,Esmalte Sintético 4L,3,34763.12,0.0,104289.36,Tarjeta de Débito,S. Díaz
+VTA-10326,2025-05-06,Almagro,Salón,Construcción,Cemento Portland 50kg,1,11460.89,10.0,10314.8,Tarjeta de Crédito,J. Pérez
+VTA-10187,2025-06-26,Almagro,Retiro en Sucursal,Jardinería,Tijera de Podar Profesional,3,20817.37,0.0,62452.11,Billetera Virtual,G. Martínez
+VTA-10124,2025-03-31,Palermo,Salón,Construcción,Membrana Asfáltica 10m,1,46691.03,0.0,46691.03,Efectivo,F. Sosa
+VTA-10920,2025-02-22,Avellaneda,Salón,Jardinería,Bordeadora Eléctrica 500W,1,59022.89,0.0,59022.89,Transferencia,M. Gómez
+VTA-10609,2025-07-02,Palermo,Salón,Pinturería,Látex Interior Blanco 20L,3,89289.44,0.0,267868.32,Tarjeta de Débito,L. Fernández
+VTA-10144,2025-02-10,Caballito,Retiro en Sucursal,Electricidad,Disyuntor Diferencial 2x40A,1,42697.78,0.0,42697.78,Tarjeta de Crédito,F. Sosa
+VTA-10752,2025-01-29,Morón,Retiro en Sucursal,Electricidad,Pack 10 Lámparas LED 12W,5,18536.67,0.0,92683.35,Efectivo,L. Fernández
+VTA-10412,2025-10-13,,Salón,pinturería,Enduido Interior 10kg,4,23527.86,0.0,94111.44,Transferencia,J. Pérez
+VTA-10198,2025-10-02,San Martín,Retiro en Sucursal,Construcción,Cemento Portland 50kg,3,12954.65,10.0,34977.56,Efectivo,G. Martínez
+VTA-10610,2025-12-24,Caballito,Salón,Electricidad,Térmica Bipolar 2x20A,5,13051.36,0.0,65256.8,Billetera Virtual,A. López
+VTA-10280,2025-02-04,Palermo,Salón,Herramientas,Taladro Percutor 650W,2,95186.06,5.0,180853.51,Tarjeta de Débito,C. Rodríguez
+VTA-10294,2025-12-19,Palermo,Retiro en Sucursal,Jardinería,Tijera de Podar Profesional,2,20194.85,10.0,36350.73,Tarjeta de Débito,G. Martínez
+VTA-10897,2025-06-19,Belgrano,Venta Online,Jardinería,Tijera de Podar Profesional,1,20763.13,0.0,20763.13,Transferencia,L. Fernández
+VTA-10401,2025-04-12,Belgrano,Salón,Electricidad,Disyuntor Diferencial 2x40A,1,42906.54,0.0,42906.54,Billetera Virtual,V. Romero
+VTA-10123,2025-03-31,San Martín,Venta Online,Herramientas,Amoladora Angular 115mm,3,59084.27,0.0,177252.81,Efectivo,G. Martínez
+VTA-10184,2025-07-05,Belgrano,Salón,Pinturería,Esmalte Sintético 4L,2,33909.81,0.0,67819.62,Billetera Virtual,J. Pérez
+VTA-10203,2025-10-31,,Salón,Jardinería,Tijera de Podar Profesional,2,20435.4,0.0,40870.8,Tarjeta de Crédito,J. Pérez
+VTA-10439,2025-01-13,Belgrano,Retiro en Sucursal,Electricidad,Térmica Bipolar 2x20A,1,13092.01,5.0,12437.41,Efectivo,F. Sosa
+VTA-10247,2025-03-16,San Martín,Salón,Jardinería,Tijera de Podar Profesional,1,21333.05,0.0,21333.05,Tarjeta de Débito,S. Díaz
+VTA-10416,2025-09-18,Belgrano,Salón,Construcción,Adhesivo Cerámico 30kg,1,15135.49,0.0,15135.49,Transferencia,J. Pérez
+VTA-10837,2025-01-28,Belgrano,Salón,Construcción,Membrana Asfáltica 10m,1,54209.9,15.0,46078.42,Tarjeta de Débito,G. Martínez
+VTA-10825,2025-07-13,Belgrano,Venta Online,Herramientas,Set Destornilladores 12pz,1,25805.61,10.0,23225.05,Transferencia,L. Fernández
+VTA-10975,2025-04-03,Morón,Venta Online,Pinturería,Látex Interior Blanco 20L,3,82753.66,0.0,248260.98,Tarjeta de Débito,N. Torres
+VTA-10828,2025-11-22,Caballito,Venta Telefónica,Construcción,Membrana Asfáltica 10m,4,54943.42,0.0,219773.68,Tarjeta de Débito,V. Romero
+VTA-10955,2025-12-07,Almagro,Retiro en Sucursal,Construcción,Cemento Portland 50kg,1,12754.74,0.0,12754.74,Billetera Virtual,N. Torres
+VTA-10130,2025-06-10,Avellaneda,Salón,Pinturería,Enduido Interior 10kg,4,20231.96,0.0,80927.84,Tarjeta de Crédito,J. Pérez
+VTA-10638,2025-12-14,Palermo,Venta Telefónica,Herramientas,Taladro Percutor 650W,2,96351.11,15.0,163796.89,Transferencia,N. Torres
+VTA-10403,2025-03-18,San Martín,Venta Online,Herramientas,Taladro Percutor 650W,2,96131.25,0.0,192262.5,Efectivo,A. López
+VTA-10845,2025-11-30,Morón,Salón,Jardinería,Manguera Reforzada 25m,4,30136.7,,120546.8,Tarjeta de Débito,J. Pérez
+VTA-10831,2025-07-10,Palermo,Venta Telefónica,Electricidad,Pack 10 Lámparas LED 12W,3,17278.55,0.0,51835.65,Billetera Virtual,S. Díaz
+VTA-10736,2025-10-20,Caballito,Salón,Pinturería,Látex Interior Blanco 20L,2,80205.6,20.0,128328.96,Billetera Virtual,J. Pérez
+VTA-10982,2025-12-03,avellaneda,Retiro en Sucursal,Jardinería,Bordeadora Eléctrica 500W,1,61002.3,20.0,48801.84,Transferencia,S. Díaz
+VTA-10220,2025-06-22,Morón,Salón,Pinturería,Esmalte Sintético 4L,2,36454.49,0.0,72908.98,Transferencia,F. Sosa
+VTA-10642,2025-01-18,San Martín,Venta Online,Herramientas,Sierra Circular 1400W,4,156791.56,15.0,533091.3,Tarjeta de Crédito,L. Fernández
+VTA-10984,2025-07-05,Palermo,Venta Online,Pinturería,Esmalte Sintético 4L,1,34160.8,20.0,27328.64,Tarjeta de Débito,S. Díaz
+VTA-10811,2025-02-22,Morón,Venta Online,Jardinería,Bordeadora Eléctrica 500W,1,58021.15,0.0,58021.15,Efectivo,M. Gómez
+VTA-10868,2025-02-21,Palermo,Venta Online,Herramientas,Llave Francesa Ajustable,2,18961.97,0.0,37923.94,Tarjeta de Crédito,N. Torres
+VTA-10989,2025-08-03,Avellaneda,Salón,Construcción,Adhesivo Cerámico 30kg,2,16423.47,0.0,32846.94,Transferencia,F. Sosa
+VTA-10625,2025-08-21,Belgrano,Salón,Construcción,Adhesivo Cerámico 30kg,1,15111.71,5.0,14356.12,Billetera Virtual,V. Romero
+VTA-10904,2025-10-19,Caballito,Salón,Jardinería,Bordeadora Eléctrica 500W,1,64750.03,10.0,58275.03,Transferencia,J. Pérez
+VTA-10820,2025-11-29,Caballito,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,1,51699.28,5.0,49114.32,Tarjeta de Débito,F. Sosa
+VTA-10387,2025-12-15,Palermo,Venta Online,Pinturería,Rodillo Antigota 22cm,4,8454.66,0.0,33818.64,Efectivo,J. Pérez
+VTA-10925,2025-08-01,Avellaneda,Retiro en Sucursal,HERRAMIENTAS,Amoladora Angular 115mm,1,69401.99,0.0,69401.99,Billetera Virtual,G. Martínez
+VTA-10807,2025-09-10,Palermo,Salón,Jardinería,Bordeadora Eléctrica 500W,1,67841.28,0.0,67841.28,Tarjeta de Débito,M. Gómez
+VTA-10510,2025-09-27,Morón,Salón,Herramientas,Set Destornilladores 12pz,1,27490.81,0.0,27490.81,Billetera Virtual,A. López
+VTA-10268,2025-05-09,Almagro,Venta Online,Construcción,Membrana Asfáltica 10m,2,51520.02,0.0,103040.04,Tarjeta de Crédito,S. Díaz
+VTA-10882,2025-04-07,Morón,Salón,Pinturería,Rodillo Antigota 22cm,2,8495.19,0.0,16990.38,Tarjeta de Débito,F. Sosa
+VTA-10442,2025-06-19,San Martín,Salón,Herramientas,Amoladora Angular 115mm,2,68748.26,0.0,137496.52,Tarjeta de Débito,A. López
+VTA-10497,2025-10-08,Palermo,Salón,Construcción,Membrana Asfáltica 10m,1,48893.73,0.0,48893.73,Transferencia,J. Pérez
+VTA-10113,2025-06-01,Avellaneda,Retiro en Sucursal,Herramientas,Llave Francesa Ajustable,1,20566.42,15.0,17481.46,Transferencia,F. Sosa
+VTA-10692,2025-12-31,Belgrano,Salón,Pinturería,Esmalte Sintético 4L,1,33396.53,20.0,26717.22,Billetera Virtual,M. Gómez
+VTA-10233,2025-08-26,Avellaneda,Venta Online,Construcción,Membrana Asfáltica 10m,1,49241.05,0.0,49241.05,Tarjeta de Débito,A. López
+VTA-10936,2025-08-06,Avellaneda,Salón,Construcción,Cemento Portland 50kg,1,13044.38,5.0,12392.16,Tarjeta de Crédito,M. Gómez
+VTA-10608,2025-07-16,San Martín,Salón,Construcción,Cemento Portland 50kg,4,12545.76,5.0,47673.89,Transferencia,N. Torres
+VTA-10672,2025-08-23,Avellaneda,Salón,Electricidad,Pack 10 Lámparas LED 12W,1,16342.3,5.0,15525.18,Tarjeta de Crédito,A. López
+VTA-10374,2025-01-29,Belgrano,Venta Online,Herramientas,Set Destornilladores 12pz,1,26751.89,10.0,24076.7,Billetera Virtual,N. Torres
+VTA-10664,2025-03-15,Avellaneda,Salón,Construcción,Adhesivo Cerámico 30kg,1,14768.19,5.0,14029.78,Billetera Virtual,M. Gómez
+VTA-10909,2025-03-26,Palermo,Salón,Herramientas,Llave Francesa Ajustable,2,17196.18,5.0,32672.74,Transferencia,S. Díaz
+VTA-10234,2025-04-07,,Venta Online,Herramientas,Llave Francesa Ajustable,5,19313.72,10.0,86911.74,Tarjeta de Débito,C. Rodríguez
+VTA-11015,2025-06-25,Palermo,Venta Online,Pinturería,Esmalte Sintético 4L,1,32597.92,0.0,32597.92,Efectivo,F. Sosa
+VTA-10846,2025-10-04,Almagro,Venta Online,Jardinería,Manguera Reforzada 25m,2,33125.84,0.0,66251.68,Transferencia,N. Torres
+VTA-10677,2025-08-29,Avellaneda,Venta Online,Herramientas,Llave Francesa Ajustable,2,19012.04,10.0,34221.67,Tarjeta de Crédito,V. Romero
+VTA-10318,2025-09-25,Belgrano,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,3,43023.7,10.0,116163.99,Tarjeta de Crédito,G. Martínez
+VTA-10649,2025-12-07,Caballito,Salón,Electricidad,Térmica Bipolar 2x20A,2,13311.6,15.0,22629.72,Transferencia,V. Romero
+VTA-10411,2025-09-25,Avellaneda,Venta Online,Herramientas,Llave Francesa Ajustable,1,19482.17,0.0,19482.17,Transferencia,M. Gómez
+VTA-10966,2025-08-23,Avellaneda,Salón,Pinturería,Enduido Interior 10kg,1,22873.01,0.0,22873.01,Tarjeta de Débito,C. Rodríguez
+VTA-10710,2025-09-21,Almagro,Venta Online,Pinturería,Látex Interior Blanco 20L,1,83440.69,0.0,83440.69,Efectivo,A. López
+VTA-10359,2025-01-28,Palermo,Salón,Herramientas,Set Destornilladores 12pz,2,27312.1,0.0,54624.2,Tarjeta de Crédito,G. Martínez
+VTA-10259,2025-06-03,Almagro,Venta Online,Jardinería,Manguera Reforzada 25m,2,31476.8,0.0,62953.6,Tarjeta de Débito,L. Fernández
+VTA-10745,2025-09-16,Morón,Salón,Jardinería,Manguera Reforzada 25m,1,28710.45,5.0,27274.93,Transferencia,F. Sosa
+VTA-10628,2025-09-22,San Martín,Salón,Jardinería,Bordeadora Eléctrica 500W,2,58943.73,5.0,111993.09,Tarjeta de Crédito,F. Sosa
+VTA-10633,2025-02-27,Belgrano,Salón,Jardinería,Tijera de Podar Profesional,1,19114.43,10.0,17202.99,Efectivo,C. Rodríguez
+VTA-10283,2025-04-16,Palermo,Venta Online,Herramientas,Sierra Circular 1400W,4,140700.81,0.0,562803.24,Efectivo,C. Rodríguez
+VTA-10377,2025-08-17,Almagro,Venta Telefónica,Construcción,Membrana Asfáltica 10m,150,50892.8,10.0,7633920.0,Efectivo,L. Fernández
+VTA-10385,2025-10-26,Avellaneda,Venta Telefónica,Pinturería,Rodillo Antigota 22cm,1,9310.13,0.0,9310.13,,J. Pérez
+VTA-10225,2025-08-01,Avellaneda,Salón,Construcción,Membrana Asfáltica 10m,4,53299.15,10.0,191876.94,Billetera Virtual,L. Fernández
+VTA-10445,2025-02-14,Palermo,VENTA ONLINE,Construcción,Adhesivo Cerámico 30kg,2,15229.54,0.0,30459.08,Billetera Virtual,C. Rodríguez
+VTA-10877,2025-08-14,Almagro,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,1,61833.34,0.0,61833.34,Tarjeta de Débito,A. López
+VTA-10473,2025-09-04,Morón,Venta Online,Electricidad,Cable Unipolar 2.5mm 100m,1,55895.29,10.0,50305.76,Tarjeta de Crédito,A. López
+VTA-10348,2025-10-28,San Martín,Salón,Electricidad,Disyuntor Diferencial 2x40A,3,48097.23,0.0,144291.69,Transferencia,J. Pérez
+VTA-10506,2025-06-25,Almagro,Salón,Electricidad,Pack 10 Lámparas LED 12W,1,17672.77,10.0,15905.49,Efectivo,N. Torres
+VTA-10640,2025-12-11,Belgrano,Venta Online,Jardinería,Manguera Reforzada 25m,10,31480.77,0.0,314807.7,Tarjeta de Crédito,G. Martínez
+VTA-10695,2025-01-03,,Salón,Jardinería,Manguera Reforzada 25m,1,31304.01,10.0,28173.61,BILLETERA VIRTUAL,M. Gómez
+VTA-10798,2025-11-29,Almagro,Salón,Jardinería,Bordeadora Eléctrica 500W,3,57065.9,0.0,171197.7,Transferencia,G. Martínez
+VTA-11000,2025-06-03,Palermo,Salón,Pinturería,Rodillo Antigota 22cm,1,8259.78,10.0,7433.8,Tarjeta de Débito,M. Gómez
+VTA-10974,2025-09-29,Caballito,Salón,Jardinería,Tijera de Podar Profesional,3,21308.62,0.0,63925.86,Tarjeta de Débito,L. Fernández
+VTA-10620,2025-11-10,Belgrano,Salón,Pinturería,Rodillo Antigota 22cm,5,8181.1,15.0,34769.67,Tarjeta de Crédito,F. Sosa
+VTA-10953,2025-03-28,Caballito,Venta Telefónica,Construcción,Membrana Asfáltica 10m,1,50790.41,0.0,50790.41,Tarjeta de Crédito,L. Fernández
+VTA-10865,2025-10-24,San Martín,Salón,Herramientas,Taladro Percutor 650W,4,87165.72,5.0,331229.74,Tarjeta de Débito,G. Martínez
+VTA-10646,2025-06-20,San Martín,Salón,Electricidad,Disyuntor Diferencial 2x40A,2,43600.83,15.0,74121.41,Billetera Virtual,S. Díaz
+VTA-10913,2025-07-20,Almagro,Salón,Herramientas,Set Destornilladores 12pz,1,24027.13,0.0,24027.13,Tarjeta de Crédito,F. Sosa
+VTA-10557,2025-10-26,Avellaneda,Salón,Electricidad,Disyuntor Diferencial 2x40A,1,40404.92,5.0,38384.67,Efectivo,G. Martínez
+VTA-10682,2025-12-12,Palermo,Retiro en Sucursal,Herramientas,Llave Francesa Ajustable,2,18416.13,0.0,36832.26,Tarjeta de Débito,F. Sosa
+VTA-10578,2025-12-31,Almagro,Retiro en Sucursal,Herramientas,Set Destornilladores 12pz,2,24862.97,5.0,47239.64,Tarjeta de Débito,L. Fernández
+VTA-10796,2025-06-05,Belgrano,Retiro en Sucursal,Jardinería,Manguera Reforzada 25m,8,31555.84,5.0,239824.38,Efectivo,L. Fernández
+VTA-10086,2025-08-13,San Martín,Venta Online,Construcción,Membrana Asfáltica 10m,1,48694.29,0.0,48694.29,Billetera Virtual,N. Torres
+VTA-10243,2025-10-28,Avellaneda,Venta Online,Pinturería,Enduido Interior 10kg,5,20827.33,0.0,104136.65,Tarjeta de Crédito,C. Rodríguez
+VTA-10699,2025-07-21,Almagro,Salón,Jardinería,Tijera de Podar Profesional,1,20520.07,5.0,19494.07,Transferencia,M. Gómez
+VTA-10941,2025-03-28,Morón,Salón,Herramientas,Taladro Percutor 650W,1,93903.64,0.0,93903.64,Efectivo,S. Díaz
+VTA-10160,2025-05-03,Palermo,Venta Telefónica,Construcción,Cemento Portland 50kg,5,11771.03,20.0,47084.12,Transferencia,A. López
+VTA-10525,2025-05-05,San Martín,Venta Telefónica,Jardinería,Tijera de Podar Profesional,2,20378.56,0.0,40757.12,Tarjeta de Crédito,C. Rodríguez
+VTA-10036,2025-08-15,Belgrano,Venta Online,Jardinería,Bordeadora Eléctrica 500W,5,57370.11,5.0,272508.02,Tarjeta de Débito,F. Sosa
+VTA-10541,2025-05-04,Belgrano,Salón,Construcción,Membrana Asfáltica 10m,1,54491.01,15.0,46317.36,Transferencia,S. Díaz
+VTA-10171,2025-10-25,Avellaneda,Venta Online,Pinturería,Látex Interior Blanco 20L,1,79595.87,5.0,75616.08,Transferencia,V. Romero
+VTA-10655,2025-10-01,Morón,Retiro en Sucursal,Herramientas,Taladro Percutor 650W,1,86517.85,5.0,82191.96,Transferencia,L. Fernández
+VTA-10971,2025-01-06,San Martín,Salón,Herramientas,Llave Francesa Ajustable,5,19409.07,0.0,97045.35,Billetera Virtual,N. Torres
+VTA-10924,2025-04-15,Avellaneda,Salón,Jardinería,Manguera Reforzada 25m,1,31837.68,0.0,31837.68,Tarjeta de Crédito,F. Sosa
+VTA-10914,2025-04-21,Caballito,Venta Online,Jardinería,Tijera de Podar Profesional,2,21108.91,0.0,42217.82,Efectivo,V. Romero
+VTA-11016,2025-06-27,Palermo,Salón,Herramientas,Llave Francesa Ajustable,1,17343.75,15.0,14742.19,Billetera Virtual,G. Martínez
+VTA-10734,2025-08-19,Palermo,Retiro en Sucursal,Construcción,Adhesivo Cerámico 30kg,1,14166.5,5.0,13458.17,Efectivo,M. Gómez
+VTA-10096,2025-09-17,Palermo,Retiro en Sucursal,Electricidad,Pack 10 Lámparas LED 12W,2,18438.67,5.0,35033.47,Tarjeta de Débito,V. Romero
+VTA-10564,2025-08-02,Almagro,Venta Online,Construcción,Adhesivo Cerámico 30kg,1,16752.82,0.0,16752.82,Tarjeta de Débito,M. Gómez
+VTA-10241,2025-09-29,Almagro,Salón,Electricidad,Disyuntor Diferencial 2x40A,1,42674.21,0.0,42674.21,Efectivo,L. Fernández
+VTA-10743,2025-10-02,Almagro,Salón,Herramientas,Set Destornilladores 12pz,1,28156.52,0.0,28156.52,Tarjeta de Crédito,N. Torres
+VTA-10864,2025-06-24,Morón,Salón,Electricidad,Disyuntor Diferencial 2x40A,3,47825.8,5.0,136303.53,Tarjeta de Crédito,V. Romero
+VTA-10575,2025-09-22,Morón,Venta Online,Herramientas,Amoladora Angular 115mm,1,62510.62,0.0,62510.62,Efectivo,V. Romero
+VTA-10691,2025-05-14,Almagro,Salón,Electricidad,Cable Unipolar 2.5mm 100m,1,52902.05,15.0,44966.74,Billetera Virtual,M. Gómez
+VTA-10461,2025-02-22,Avellaneda,Venta Telefónica,Electricidad,Pack 10 Lámparas LED 12W,2,17584.48,0.0,35168.96,Transferencia,J. Pérez
+VTA-10554,2025-03-21,Morón,Venta Online,Herramientas,Taladro Percutor 650W,1,93322.89,5.0,88656.75,Tarjeta de Débito,A. López
+VTA-10858,2025-04-27,Belgrano,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,1,47020.4,15.0,39967.34,Billetera Virtual,N. Torres
+VTA-10945,2025-09-06,Avellaneda,Venta Online,Herramientas,Taladro Percutor 650W,8,85273.37,5.0,648077.61,Tarjeta de Crédito,L. Fernández
+VTA-10207,2025-08-03,Almagro,Salón,Pinturería,Enduido Interior 10kg,2,22057.64,0.0,44115.28,Tarjeta de Crédito,M. Gómez
+VTA-10393,2025-01-03,San Martín,Salón,Electricidad,Cable Unipolar 2.5mm 100m,3,60933.67,0.0,182801.01,Tarjeta de Crédito,G. Martínez
+VTA-10795,2025-10-01,San Martín,Salón,Herramientas,Taladro Percutor 650W,2,83669.5,5.0,158972.05,Billetera Virtual,V. Romero
+VTA-10871,2025-10-26,Belgrano,Venta Online,Pinturería,Enduido Interior 10kg,1,21246.43,0.0,21246.43,Tarjeta de Crédito,F. Sosa
+VTA-10398,2025-11-01,San Martín,Venta Online,Herramientas,Taladro Percutor 650W,1,92475.75,0.0,92475.75,Billetera Virtual,A. López
+VTA-10767,2025-03-29,Belgrano,Salón,Jardinería,Manguera Reforzada 25m,5,32035.48,10.0,144159.66,Transferencia,L. Fernández
+VTA-10915,2025-01-27,Belgrano,Salón,Construcción,Cemento Portland 50kg,1,13061.29,0.0,13061.29,Tarjeta de Crédito,G. Martínez
+VTA-10218,2025-01-05,Palermo,Venta Online,Herramientas,Set Destornilladores 12pz,10,24669.35,0.0,246693.5,Transferencia,M. Gómez
+VTA-10005,2025-10-10,Palermo,Retiro en Sucursal,Jardinería,Manguera Reforzada 25m,3,30898.64,0.0,92695.92,Tarjeta de Débito,A. López
+VTA-10769,2025-04-21,Morón,Salón,Pinturería,Enduido Interior 10kg,3,20707.55,0.0,62122.65,Efectivo,C. Rodríguez
+VTA-10643,2025-02-14,Morón,Venta Online,Construcción,Membrana Asfáltica 10m,2,52933.03,10.0,95279.45,Tarjeta de Débito,L. Fernández
+VTA-10965,2025-12-23,Almagro,Venta Online,Jardinería,Manguera Reforzada 25m,1,28114.45,10.0,25303.01,Tarjeta de Crédito,A. López
+VTA-10613,2025-10-12,Avellaneda,Salón,Electricidad,Térmica Bipolar 2x20A,1,12877.04,5.0,12233.19,Billetera Virtual,M. Gómez
+VTA-10739,2025-05-01,Avellaneda,Salón,Herramientas,Taladro Percutor 650W,1,95521.98,0.0,95521.98,Billetera Virtual,J. Pérez
+VTA-10547,2025-12-01,Morón,Venta Online,Herramientas,Llave Francesa Ajustable,2,17294.86,0.0,34589.72,Billetera Virtual,M. Gómez
+VTA-10726,2025-09-01,Avellaneda,Salón,Herramientas,Llave Francesa Ajustable,1,19519.54,0.0,19519.54,Tarjeta de Crédito,L. Fernández
+VTA-10986,2025-05-25,Belgrano,Salón,Herramientas,Taladro Percutor 650W,5,83652.71,0.0,418263.55,Efectivo,F. Sosa
+VTA-10684,2025-12-26,Almagro,Venta Online,Pinturería,Rodillo Antigota 22cm,1,8674.61,5.0,8240.88,Efectivo,G. Martínez
+VTA-10099,2025-12-06,Morón,Retiro en Sucursal,Pinturería,Enduido Interior 10kg,1,24002.26,15.0,20401.92,Efectivo,L. Fernández
+VTA-10805,2025-05-31,Avellaneda,Venta Online,Construcción,Membrana Asfáltica 10m,1,51864.0,0.0,51864.0,Tarjeta de Débito,N. Torres
+VTA-10728,2025-06-23,Almagro,Venta Online,Construcción,Cemento Portland 50kg,1,11460.6,0.0,11460.6,Billetera Virtual,N. Torres
+VTA-10574,2025-02-25,Caballito,Salón,Herramientas,Amoladora Angular 115mm,1,65331.91,5.0,62065.31,Billetera Virtual,S. Díaz
+VTA-10407,2025-07-17,Avellaneda,Retiro en Sucursal,Construcción,Membrana Asfáltica 10m,1,54106.79,0.0,54106.79,Tarjeta de Crédito,M. Gómez
+VTA-10503,2025-12-14,Belgrano,Salón,Jardinería,Tijera de Podar Profesional,1,21056.61,10.0,18950.95,Efectivo,J. Pérez
+VTA-10048,2025-08-15,Caballito,,Jardinería,Manguera Reforzada 25m,8,32153.67,5.0,244367.89,Tarjeta de Crédito,A. López
+VTA-10033,2025-12-08,Morón,Venta Online,Herramientas,Amoladora Angular 115mm,4,62179.38,5.0,236281.64,Tarjeta de Débito,A. López
+VTA-10780,2025-04-19,Belgrano,Venta Telefónica,Herramientas,Sierra Circular 1400W,1,159988.58,15.0,135990.29,Tarjeta de Débito,V. Romero
+VTA-10840,2025-02-16,San Martín,Venta Telefónica,Jardinería,Bordeadora Eléctrica 500W,1,59417.15,10.0,53475.44,Tarjeta de Débito,A. López
+VTA-10201,2025-04-12,Belgrano,Salón,Jardinería,Bordeadora Eléctrica 500W,1,56584.58,0.0,56584.58,Transferencia,F. Sosa
+VTA-10135,2025-06-29,San Martín,Salón,Pinturería,Enduido Interior 10kg,3,20242.26,20.0,48581.42,Tarjeta de Crédito,F. Sosa
+VTA-10028,2025-09-18,San Martín,Retiro en Sucursal,Herramientas,Sierra Circular 1400W,4,139720.87,0.0,558883.48,Billetera Virtual,C. Rodríguez
+VTA-10947,2025-06-22,Belgrano,Salón,Electricidad,Pack 10 Lámparas LED 12W,3,18973.17,15.0,48381.58,Transferencia,S. Díaz
+VTA-10231,2025-07-15,Caballito,Retiro en Sucursal,Construcción,Adhesivo Cerámico 30kg,8,14297.54,10.0,102942.29,Tarjeta de Débito,J. Pérez
+VTA-10490,2025-12-11,Avellaneda,Retiro en Sucursal,Herramientas,Sierra Circular 1400W,2,164760.49,0.0,329520.98,Billetera Virtual,A. López
+VTA-10773,2025-06-04,Caballito,Venta Online,Pinturería,Látex Interior Blanco 20L,1,83155.6,0.0,83155.6,Efectivo,
+VTA-10379,2025-09-20,San Martín,Retiro en Sucursal,Herramientas,Llave Francesa Ajustable,2,20381.46,5.0,38724.77,Tarjeta de Crédito,C. Rodríguez
+VTA-10289,2025-03-11,Almagro,Retiro en Sucursal,Jardinería,Tijera de Podar Profesional,1,21071.97,0.0,21071.97,Transferencia,V. Romero
+VTA-10419,2025-02-24,Palermo,Venta Online,Pinturería,Látex Interior Blanco 20L,1,88611.37,0.0,88611.37,Tarjeta de Débito,J. Pérez
+VTA-10675,2025-10-30,Caballito,Retiro en Sucursal,Electricidad,Cable Unipolar 2.5mm 100m,3,59184.19,0.0,177552.57,Efectivo,S. Díaz
+VTA-10392,2025-09-08,Morón,Venta Online,Herramientas,Amoladora Angular 115mm,2,66519.55,0.0,133039.1,Transferencia,S. Díaz
+VTA-10593,2025-08-01,Caballito,Salón,Electricidad,Disyuntor Diferencial 2x40A,1,39994.9,0.0,39994.9,Tarjeta de Crédito,A. López
+VTA-10499,2025-05-01,Belgrano,Salón,Construcción,Cemento Portland 50kg,8,11260.44,0.0,90083.52,Tarjeta de Crédito,M. Gómez
+VTA-10139,2025-09-27,Avellaneda,Salón,Pinturería,Enduido Interior 10kg,1,24084.67,0.0,24084.67,Tarjeta de Débito,M. Gómez
+VTA-10063,2025-01-16,Almagro,Salón,Herramientas,Sierra Circular 1400W,1,142169.09,5.0,135060.64,Billetera Virtual,C. Rodríguez
+VTA-10472,2025-01-01,Morón,Venta Online,Construcción,Membrana Asfáltica 10m,4,49638.57,5.0,188626.57,Transferencia,C. Rodríguez
+VTA-10648,2025-01-18,San Martín,Salón,Electricidad,Térmica Bipolar 2x20A,2,11921.91,5.0,22651.63,Tarjeta de Crédito,G. Martínez
+VTA-10129,2025-08-09,Caballito,Retiro en Sucursal,Construcción,Adhesivo Cerámico 30kg,1,16509.16,5.0,15683.7,Efectivo,S. Díaz
+VTA-10097,2025-10-03,Caballito,Salón,Jardinería,Tijera de Podar Profesional,5,19996.12,10.0,89982.54,Tarjeta de débito,N. Torres
+VTA-10521,2025-04-09,Morón,Salón,Construcción,Cemento Portland 50kg,3,11205.51,0.0,33616.53,Transferencia,C. Rodríguez
+VTA-10839,2025-09-09,Morón,Retiro en Sucursal,Electricidad,Térmica Bipolar 2x20A,1,12326.27,0.0,12326.27,Transferencia,A. López
+VTA-10071,2025-05-13,Palermo,Salón,Jardinería,Tijera de Podar Profesional,2,21957.42,0.0,43914.84,,L. Fernández
+VTA-10065,2025-02-25,Belgrano,,Electricidad,Térmica Bipolar 2x20A,3,12866.64,0.0,38599.92,Tarjeta de Débito,L. Fernández
+VTA-10813,2025-03-04,Morón,Salón,Construcción,Cemento Portland 50kg,3,11489.23,0.0,34467.69,Billetera Virtual,M. Gómez
+VTA-10015,2025-11-03,Palermo,Salón,Herramientas,Set Destornilladores 12pz,4,27580.74,0.0,110322.96,Tarjeta de Crédito,C. Rodríguez
+VTA-10157,2025-04-09,Almagro,Venta Telefónica,Pinturería,Látex Interior Blanco 20L,3,78714.36,0.0,236143.08,Billetera Virtual,F. Sosa
+VTA-10041,2025-06-06,Morón,Venta Online,Pinturería,Esmalte Sintético 4L,1,32460.92,0.0,32460.92,Tarjeta de Crédito,A. López
+VTA-10493,2025-01-04,Morón,Retiro en Sucursal,Herramientas,Llave Francesa Ajustable,1,18436.31,10.0,16592.68,Billetera Virtual,A. López
+VTA-10380,2025-05-10,Belgrano,Retiro en Sucursal,Electricidad,Pack 10 Lámparas LED 12W,1,17073.56,0.0,17073.56,Efectivo,C. Rodríguez
+VTA-10188,2025-03-05,Belgrano,Salón,Pinturería,Esmalte Sintético 4L,3,34494.09,0.0,103482.27,Billetera Virtual,A. López
+VTA-10764,2025-09-02,Morón,Venta Online,Electricidad,Disyuntor Diferencial 2x40A,4,45674.72,10.0,164428.99,Tarjeta de Débito,L. Fernández
+VTA-10217,2025-04-01,San Martín,Venta Telefónica,Construcción,Adhesivo Cerámico 30kg,3,14611.48,10.0,39451.0,Efectivo,G. Martínez
+VTA-10922,2025-09-19,Avellaneda,Venta Online,Jardinería,Tijera de Podar Profesional,1,21273.05,0.0,21273.05,Tarjeta de Crédito,A. López
+VTA-10792,2025-07-01,Palermo,Venta Online,Jardinería,Bordeadora Eléctrica 500W,2,57394.44,0.0,114788.88,Tarjeta de Débito,S. Díaz
+VTA-10053,2025-08-26,Avellaneda,Salón,Jardinería,Tijera de Podar Profesional,3,19762.46,0.0,59287.38,Billetera Virtual,S. Díaz
+VTA-10879,2025-12-13,Almagro,Salón,Herramientas,Set Destornilladores 12pz,1,27861.96,0.0,27861.96,Efectivo,M. Gómez
+VTA-10338,2025-07-22,Caballito,Salón,Construcción,Cemento Portland 50kg,5,11739.07,0.0,58695.35,Transferencia,M. Gómez
+VTA-10749,2025-05-17,Morón,Salón,Pinturería,Rodillo Antigota 22cm,1,9242.65,0.0,9242.65,Tarjeta de Débito,C. Rodríguez
+VTA-10720,2025-06-28,Palermo,Salón,Jardinería,Tijera de Podar Profesional,2,20915.53,0.0,41831.06,Billetera Virtual,G. Martínez
+VTA-10725,2025-06-09,Avellaneda,Venta Telefónica,Construcción,Cemento Portland 50kg,1,12199.01,10.0,10979.11,Tarjeta de Débito,L. Fernández
+VTA-10296,2025-09-21,Avellaneda,Retiro en Sucursal,Pinturería,Enduido Interior 10kg,10,23808.83,10.0,214279.47,Tarjeta de Débito,M. Gómez
+VTA-10702,2025-03-13,Morón,Venta Online,Herramientas,Amoladora Angular 115mm,2,61476.52,10.0,110657.74,Efectivo,L. Fernández
+VTA-10252,2025-12-04,Caballito,Salón,Jardinería,Tijera de Podar Profesional,1,20129.22,5.0,19122.76,Billetera Virtual,A. López
+VTA-10727,2025-03-15,Caballito,Salón,Jardinería,Bordeadora Eléctrica 500W,4,64798.9,0.0,259195.6,Efectivo,C. Rodríguez
+VTA-10462,2025-10-28,Avellaneda,Retiro en Sucursal,Herramientas,Sierra Circular 1400W,8,145046.01,0.0,1160368.08,Transferencia,J. Pérez
+VTA-10456,2025-07-27,Morón,Venta Online,Herramientas,Sierra Circular 1400W,4,145307.87,0.0,581231.48,Tarjeta de Débito,J. Pérez
+VTA-10271,2025-10-22,Morón,Salón,Construcción,Adhesivo Cerámico 30kg,1,16476.82,0.0,16476.82,Billetera Virtual,C. Rodríguez
+VTA-10816,2025-08-15,Almagro,Venta Online,Jardinería,Bordeadora Eléctrica 500W,1,57050.38,20.0,45640.3,Tarjeta de Débito,S. Díaz
+VTA-10863,2025-09-03,Caballito,Retiro en Sucursal,Jardinería,Tijera de Podar Profesional,4,22171.74,0.0,88686.96,Transferencia,C. Rodríguez
+VTA-10270,2025-06-03,Palermo,Venta Online,Pinturería,Enduido Interior 10kg,8,21269.57,15.0,144633.08,Efectivo,V. Romero
+VTA-10032,2025-05-06,Palermo,salón,Construcción,Membrana Asfáltica 10m,2,52353.98,20.0,83766.37,Billetera Virtual,G. Martínez
+VTA-10202,2025-08-22,Almagro,Venta Online,Jardinería,Bordeadora Eléctrica 500W,2,59920.0,0.0,119840.0,Billetera Virtual,A. López
+VTA-10162,2025-10-11,San Martín,Venta Online,Jardinería,Bordeadora Eléctrica 500W,3,59413.74,0.0,178241.22,Billetera Virtual,M. Gómez
+VTA-10556,2025-04-15,Belgrano,,Electricidad,Térmica Bipolar 2x20A,10,13432.6,5.0,127609.7,Tarjeta de Crédito,S. Díaz
+VTA-10730,2025-05-23,Almagro,Venta Online,Herramientas,Taladro Percutor 650W,2,85011.73,5.0,161522.29,Tarjeta de Débito,G. Martínez
+VTA-10402,2025-04-17,Avellaneda,Retiro en Sucursal,Electricidad,Disyuntor Diferencial 2x40A,2,39923.0,15.0,67869.1,Billetera Virtual,V. Romero
+VTA-10703,2025-10-30,Morón,Salón,Herramientas,Llave Francesa Ajustable,1,19399.7,0.0,19399.7,Transferencia,N. Torres
+VTA-10477,2025-09-05,Almagro,Salón,Jardinería,Manguera Reforzada 25m,1,29021.91,0.0,29021.91,Transferencia,M. Gómez
+VTA-10822,2025-10-04,Belgrano,Salón,Electricidad,Térmica Bipolar 2x20A,1,14342.39,0.0,14342.39,Efectivo,A. López
+VTA-10772,2025-07-01,Belgrano,Retiro en Sucursal,Jardinería,Tijera de Podar Profesional,1,21443.14,0.0,21443.14,Billetera Virtual,S. Díaz
+VTA-10106,2025-08-24,Palermo,Venta Online,Construcción,Adhesivo Cerámico 30kg,1,16065.73,0.0,16065.73,Efectivo,N. Torres
+VTA-10566,2025-03-16,Avellaneda,Retiro en Sucursal,Pinturería,Rodillo Antigota 22cm,2,8190.28,5.0,15561.53,Tarjeta de Débito,J. Pérez
+VTA-10390,2025-06-25,Caballito,Venta Telefónica,Construcción,Cemento Portland 50kg,3,11652.68,10.0,31462.24,Transferencia,J. Pérez
+VTA-10002,2025-10-30,Caballito,Salón,Herramientas,Amoladora Angular 115mm,2,61785.0,0.0,123570.0,Billetera Virtual,S. Díaz
+VTA-11009,2025-07-14,Caballito,Salón,Pinturería,Esmalte Sintético 4L,2,34586.01,0.0,69172.02,Tarjeta de Crédito,A. López
+VTA-10351,2025-06-12,Morón,venta telefónica,Pinturería,Látex Interior Blanco 20L,1,88712.33,5.0,84276.71,Tarjeta de Débito,J. Pérez
+VTA-10562,2025-05-22,Morón,Salón,Electricidad,Térmica Bipolar 2x20A,3,14101.01,0.0,42303.03,Billetera Virtual,A. López
+VTA-10932,2025-05-26,Caballito,Venta Online,Construcción,Cemento Portland 50kg,3,11691.44,0.0,35074.32,Tarjeta de Débito,G. Martínez
+VTA-10081,2025-10-19,Belgrano,Salón,Herramientas,Amoladora Angular 115mm,1,66656.39,0.0,66656.39,Tarjeta de Débito,M. Gómez
+VTA-10206,2025-07-14,Almagro,Retiro en Sucursal,Pinturería,Látex Interior Blanco 20L,3,83032.1,0.0,249096.3,Transferencia,J. Pérez
+VTA-10035,2025-02-17,Avellaneda,Salón,Electricidad,Cable Unipolar 2.5mm 100m,3,51338.29,5.0,146314.13,Efectivo,M. Gómez
+VTA-10943,2025-04-06,Almagro,Salón,Pinturería,Esmalte Sintético 4L,5,34063.59,0.0,170317.95,Billetera Virtual,L. Fernández
+VTA-10776,2025-06-10,Caballito,Retiro en Sucursal,Electricidad,Térmica Bipolar 2x20A,1,13784.19,10.0,12405.77,Transferencia,G. Martínez
+VTA-10509,2025-05-15,Belgrano,Salón,Construcción,Adhesivo Cerámico 30kg,3,14738.89,0.0,44216.67,Tarjeta de Débito,M. Gómez
+VTA-10428,2025-05-17,Morón,Venta Online,Electricidad,Pack 10 Lámparas LED 12W,1,16158.21,10.0,14542.39,Tarjeta de Débito,F. Sosa
+VTA-10455,2025-10-03,Almagro,Salón,Herramientas,Taladro Percutor 650W,4,95915.79,5.0,364480.0,Billetera Virtual,N. Torres
+VTA-10300,2025-04-22,Caballito,Retiro en Sucursal,CONSTRUCCIÓN,Adhesivo Cerámico 30kg,1,15015.68,0.0,15015.68,Tarjeta de Débito,N. Torres
+VTA-10367,2025-02-04,San Martín,Salón,Construcción,Membrana Asfáltica 10m,1,48730.82,0.0,48730.82,Tarjeta de Crédito,N. Torres
+VTA-10092,2025-05-28,Caballito,Retiro en Sucursal,Construcción,Cemento Portland 50kg,2,10991.4,10.0,19784.52,Tarjeta de Débito,A. López
+VTA-10340,2025-07-16,Almagro,Salón,Jardinería,Bordeadora Eléctrica 500W,3,63492.9,10.0,171430.83,Transferencia,J. Pérez
+VTA-10898,2025-10-01,Caballito,Salón,Herramientas,Set Destornilladores 12pz,2,26065.62,10.0,46918.12,Tarjeta de Crédito,M. Gómez
+VTA-10565,2025-10-25,Belgrano,Venta Online,Pinturería,Esmalte Sintético 4L,3,34401.19,0.0,103203.57,Tarjeta de Débito,S. Díaz
+VTA-10346,2025-04-23,San Martín,Salón,Herramientas,Set Destornilladores 12pz,1,27772.69,0.0,27772.69,Tarjeta de Débito,J. Pérez
+VTA-10777,2025-04-07,Almagro,Salón,Pinturería,Látex Interior Blanco 20L,1,81435.86,0.0,81435.86,Tarjeta de Crédito,V. Romero
+VTA-10242,2025-10-02,Avellaneda,Retiro en Sucursal,Herramientas,Set Destornilladores 12pz,2,25123.12,0.0,50246.24,Tarjeta de Crédito,C. Rodríguez
+VTA-10014,2025-04-02,Belgrano,Retiro en Sucursal,Electricidad,Disyuntor Diferencial 2x40A,3,41183.85,0.0,123551.55,Billetera Virtual,G. Martínez
+VTA-10316,2025-12-24,Caballito,Venta Online,Pinturería,Látex Interior Blanco 20L,5,77913.88,0.0,389569.4,Billetera Virtual,N. Torres
+VTA-10601,2025-08-16,Belgrano,Salón,Construcción,Membrana Asfáltica 10m,1,47079.15,0.0,47079.15,Billetera Virtual,A. López
+VTA-10388,2025-05-14,Belgrano,Salón,Herramientas,Llave Francesa Ajustable,2,17293.24,0.0,34586.48,Billetera Virtual,L. Fernández
+VTA-10274,2025-07-13,San Martín,Salón,Jardinería,Manguera Reforzada 25m,2,30927.02,15.0,52575.93,Transferencia,F. Sosa
+VTA-10167,2025-08-03,Avellaneda,Venta Online,Construcción,Cemento Portland 50kg,5,11179.97,,55899.85,Tarjeta de Crédito,F. Sosa
+VTA-10841,2025-07-28,Avellaneda,Salón,Jardinería,Manguera Reforzada 25m,3,28602.46,0.0,85807.38,Tarjeta de Crédito,J. Pérez
+VTA-10021,2025-05-05,Morón,Salón,Construcción,Cemento Portland 50kg,2,11141.95,0.0,22283.9,Transferencia,V. Romero
+VTA-10647,2025-04-02,Avellaneda,Salón,Pinturería,Enduido Interior 10kg,2,20867.22,15.0,35474.27,Efectivo,L. Fernández
+VTA-10819,2025-11-09,Almagro,Venta Online,Construcción,Membrana Asfáltica 10m,2,47569.28,10.0,85624.7,Transferencia,J. Pérez
+VTA-10485,2025-10-26,Palermo,Salón,Electricidad,Disyuntor Diferencial 2x40A,1,44993.45,15.0,38244.43,Billetera Virtual,G. Martínez
+VTA-10261,2025-07-23,Morón,salón,Electricidad,Térmica Bipolar 2x20A,1,13101.51,15.0,11136.28,Transferencia,M. Gómez
+VTA-10505,2025-11-24,Morón,Retiro en Sucursal,Construcción,Membrana Asfáltica 10m,1,51478.18,15.0,43756.45,Tarjeta de Crédito,M. Gómez
+VTA-10832,2025-01-25,Palermo,Retiro en Sucursal,Pinturería,Esmalte Sintético 4L,2,37870.05,0.0,75740.1,Efectivo,L. Fernández
+VTA-10244,2025-04-08,Avellaneda,Salón,Construcción,Cemento Portland 50kg,3,12524.94,0.0,37574.82,Tarjeta de Débito,F. Sosa
+VTA-10567,2025-03-16,Avellaneda,Salón,Electricidad,Térmica Bipolar 2x20A,1,14277.99,5.0,13564.09,Efectivo,M. Gómez
+VTA-10876,2025-04-16,Caballito,Salón,Herramientas,Set Destornilladores 12pz,1,23323.47,0.0,23323.47,Tarjeta de Débito,A. López
+VTA-10563,2025-04-26,Almagro,Salón,Construcción,Membrana Asfáltica 10m,3,46917.7,0.0,140753.1,Billetera Virtual,C. Rodríguez
+VTA-10586,2025-02-14,San martín,Salón,Pinturería,Esmalte Sintético 4L,2,36870.22,5.0,70053.42,Billetera Virtual,N. Torres
+VTA-10687,2025-02-09,San Martín,Salón,Herramientas,Amoladora Angular 115mm,4,65054.48,0.0,260217.92,Tarjeta de Crédito,A. López
+VTA-10958,2025-07-08,Almagro,Retiro en Sucursal,Construcción,Membrana Asfáltica 10m,1,52674.41,0.0,52674.41,Tarjeta de Débito,S. Díaz
+VTA-10190,2025-10-31,Belgrano,Salón,Jardinería,Tijera de Podar Profesional,1,22042.8,15.0,18736.38,Tarjeta de Crédito,G. Martínez
+VTA-10976,2025-04-16,Avellaneda,Salón,Jardinería,Manguera Reforzada 25m,1,32488.41,20.0,25990.73,Billetera Virtual,A. López
+VTA-10700,2025-08-07,Palermo,Salón,Herramientas,Set Destornilladores 12pz,1,24965.11,0.0,24965.11,Billetera Virtual,L. Fernández
+VTA-10511,2025-10-08,Caballito,Salón,Jardinería,Bordeadora Eléctrica 500W,2,63021.8,5.0,119741.42,Billetera Virtual,S. Díaz
+VTA-10475,2025-01-04,Caballito,Venta Online,Electricidad,Térmica Bipolar 2x20A,1,12780.67,5.0,12141.64,Efectivo,A. López
+VTA-10857,2025-09-14,Caballito,Salón,Pinturería,Esmalte Sintético 4L,1,32744.45,0.0,32744.45,Efectivo,N. Torres
+VTA-10748,2025-05-04,Almagro,Venta Online,Electricidad,Térmica Bipolar 2x20A,4,12900.65,15.0,43862.21,Tarjeta de Débito,S. Díaz
+VTA-10253,2025-01-09,Belgrano,Retiro en Sucursal,Construcción,Cemento Portland 50kg,1,11171.14,0.0,11171.14,Tarjeta de Débito,N. Torres
+VTA-10022,2025-01-28,Avellaneda,Venta Online,Herramientas,Taladro Percutor 650W,1,87594.56,10.0,78835.1,Tarjeta de Débito,C. Rodríguez
+VTA-10460,2025-04-30,San Martín,Venta Online,Jardinería,Manguera Reforzada 25m,5,29800.94,10.0,134104.23,Tarjeta de Crédito,J. Pérez
+VTA-10277,2025-09-19,Avellaneda,Salón,Jardinería,Tijera de Podar Profesional,1,20768.42,0.0,20768.42,Billetera Virtual,F. Sosa
+VTA-10956,2025-02-03,Avellaneda,Salón,Construcción,Membrana Asfáltica 10m,2,51764.18,10.0,93175.52,Tarjeta de Débito,C. Rodríguez
+VTA-10386,2025-09-17,Palermo,Retiro en Sucursal,Jardinería,Bordeadora Eléctrica 500W,2,59516.65,5.0,113081.63,Billetera Virtual,M. Gómez
+VTA-10806,2025-04-17,Palermo,Venta Online,Herramientas,Llave Francesa Ajustable,1,17564.75,5.0,16686.51,Tarjeta de Crédito,S. Díaz
+VTA-10344,2025-03-30,Almagro,Salón,Electricidad,Pack 10 Lámparas LED 12W,1,18691.13,5.0,17756.57,Billetera Virtual,N. Torres
+VTA-10770,2025-11-13,Caballito,Retiro en Sucursal,Electricidad,Térmica Bipolar 2x20A,2,12089.35,10.0,21760.83,Transferencia,C. Rodríguez
+VTA-10131,2025-03-08,Belgrano,Salón,Jardinería,Tijera de Podar Profesional,1,19810.62,0.0,19810.62,Transferencia,G. Martínez
+VTA-10872,2025-10-28,Avellaneda,Venta Online,Herramientas,Amoladora Angular 115mm,4,65188.14,10.0,234677.3,Transferencia,J. Pérez
+VTA-10088,2025-04-03,Belgrano,Salón,Construcción,Cemento Portland 50kg,1,12006.02,0.0,12006.02,Tarjeta de Crédito,M. Gómez
+VTA-10331,2025-04-14,Almagro,Venta Online,Jardinería,Bordeadora Eléctrica 500W,1,57883.84,0.0,57883.84,Transferencia,L. Fernández
+VTA-10467,2025-05-13,Almagro,Salón,Construcción,Membrana Asfáltica 10m,2,54904.74,10.0,98828.53,Efectivo,L. Fernández
+VTA-10122,2025-06-18,Morón,Salón,Jardinería,Bordeadora Eléctrica 500W,10,59321.84,20.0,474574.72,Billetera Virtual,A. López
+VTA-10529,2025-10-05,Avellaneda,Salón,JARDINERÍA,Bordeadora Eléctrica 500W,1,62464.72,0.0,62464.72,Billetera Virtual,F. Sosa
+VTA-10861,2025-01-25,Palermo,Retiro en Sucursal,Jardinería,Manguera Reforzada 25m,1,29384.2,0.0,29384.2,Billetera Virtual,G. Martínez
