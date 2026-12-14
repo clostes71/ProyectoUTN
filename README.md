@@ -56,6 +56,33 @@ En todo flujo de trabajo de Ciencia de Datos, la calidad de los datos de entrada
 
 ---
 
+## 📊 Dashboard en Power BI (`Proyecto_UTN_PBi.pbix`)
+
+El dashboard interactivo fue construido en **Power BI Desktop** utilizando el dataset procesado (`dataset_ventas_sucursales_corregido.csv`) e incluye:
+
+* **KPIs principales (Tarjetas):**
+  * Facturación Total
+  * Cantidad de Ventas
+  * Unidades Vendidas
+* **Visualizaciones:**
+  1. Facturación Total por Categoría (barras horizontales)
+  2. Evolución Mensual de la Facturación (líneas por `anio_mes`)
+  3. Facturación por Producto (barras horizontales)
+  4. Facturación por Sucursal y Canal de Venta (columnas agrupadas)
+* **Panel de Filtros (Segmentadores):** Sucursal, Canal de Venta y Categoría.
+
+---
+
+## 📁 Estructura del Repositorio
+
+* `Copia de Data_set_cargado.ipynb` — Notebook de Google Colab con auditoría, limpieza y exploración visual.
+* `dataset_ventas_sucursales.csv` — Dataset original.
+* `dataset_ventas_sucursales_corregido.csv` — Dataset procesado para Power BI.
+* `Proyecto_UTN_PBi.pbix` — Dashboard interactivo de Power BI.
+* `README.md` — Documentación del proyecto.
+
+---
+
 ## 📊 Resultados
 
 * **Registros iniciales:** `[Completar cantidad]`
