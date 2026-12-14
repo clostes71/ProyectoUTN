@@ -81,22 +81,9 @@ El dashboard interactivo fue construido en **Power BI Desktop** utilizando el da
 * `Proyecto_UTN_PBi.pbix` — Dashboard interactivo de Power BI.
 * `README.md` — Documentación del proyecto.
 
----
 
-## 📊 Resultados
-
-* **Registros iniciales:** `[Completar cantidad]`
-* **Registros eliminados (nulos/duplicados/outliers):** `[Completar cantidad]`
-* **Registros finales:** `[Completar cantidad]`
-
----
-
-## 👥 Información Académica
-
-* **Institución:** Universidad Tecnológica Nacional (UTN) — Facultad Regional `[Completar Regional, ej. FRBA / FRC / FRRo]`
-* **Materia:** `[Nombre de la materia]`
-* **Comisión / Curso:** `[Número de comisión]`
-* **Docente(s):** `[Nombre del docente]`
-* **Integrantes:**
-  * `[Tu Nombre y Apellido]` — Legajo: `[Tu Legajo]`
-  * `[Nombre de compañero/a]` *(si corresponde)*
+* **Institución:** Universidad Tecnológica Nacional (UTN) 
+* **Docente(s):** `[Virginia Marich]`
+* **Nombre del curso:** `[Herramientas básicas para el Análisis de Datos]`
+* **Integrante:**
+  * `[Cristian Lostes]`
