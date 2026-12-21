@@ -1,89 +1,62 @@
-# 🧹 Limpieza de Datos y Eliminación de Outliers
+# Trabajo Final Integrador — Análisis de Ventas por Sucursal
 
-Proyecto desarrollado para la **Universidad Tecnológica Nacional (UTN)** enfocado en el preprocesamiento de datos, tratamiento de valores atípicos (*outliers*) y preparación de un dataset para análisis posteriores, implementado en **Google Colab**.
-
----
-
-## 📋 Descripción del Proyecto
-
-En todo flujo de trabajo de Ciencia de Datos, la calidad de los datos de entrada determina la confiabilidad de los resultados. Este proyecto aborda las etapas críticas de limpieza de un conjunto de datos crudo, identificando inconsistencias, valores faltantes, duplicados y registros atípicos que puedan sesgar modelos estadísticos o visualizaciones.
-
-## 🎯 Objetivos
-
-* Explorar la estructura, tipos de datos y distribución inicial del dataset.
-* Detectar y tratar valores nulos (`NaN`) y registros duplicados.
-* Identificar y eliminar *outliers* mediante métodos estadísticos y visuales.
-* Generar un dataset limpio y exportable, listo para etapas de modelado o visualización.
+* **Autor:** Cristian Lostes
+* **Curso:** Curso de Herramientas básicas para el Análisis de Datos — Centro de e-Learning UTN.BA
+* **Cohorte:** 2026
 
 ---
 
-## 🛠️ Tecnologías y Librerías
+## Objetivo y Preguntas de Análisis
 
-* **Entorno:** Google Colaboratory (Jupyter Notebook en la nube)
-* **Lenguaje:** Python 3.x
-* **Librerías principales:**
-  * `pandas` — Manipulación y análisis de estructuras de datos.
-  * `numpy` — Operaciones numéricas y manejo de arreglos.
-  * `matplotlib` / `seaborn` — Visualización de distribuciones (Boxplots, histogramas).
-  * `scipy` *(opcional)* — Cálculo de puntajes Z (*Z-Score*).
+Desarrollar un flujo de análisis de datos *end-to-end* integrando **Python** (`pandas`, `matplotlib`, `seaborn`), **Power BI** y **GitHub** sobre un dataset transaccional de ventas minoristas por sucursal (año 2025).
+
+* **Pregunta principal:** ¿Cómo evolucionaron las ventas mensuales por categoría, sucursal y canal de venta durante 2025, y qué productos concentran la mayor facturación?
+* **Subpregunta (KPIs):** ¿Cuál es el volumen de facturación total, la cantidad de operaciones y las unidades vendidas una vez depurados los datos?
 
 ---
 
-## ⚙️ Metodología Aplicada
+## Dataset y Limpieza de Datos (Python)
 
-1. **Carga e Inspección Inicial (EDA):**
-   * Lectura del archivo fuente (`.csv` / `.xlsx`).
-   * Revisión de dimensiones, tipos de columnas (`info()`) y estadísticas descriptivas (`describe()`).
-2. **Limpieza General:**
-   * Estandarización de nombres de columnas y formatos (fechas, texto, tipos numéricos).
-   * Eliminación de filas duplicadas.
-   * Imputación o eliminación de valores faltantes según el criterio definido para cada variable.
-3. **Detección y Eliminación de Outliers:**
-   * Análisis visual mediante diagramas de caja (*Boxplots*) e histogramas.
-   * Aplicación de filtrado estadístico (por ejemplo, **Rango Intercuartílico - IQR** o **Z-Score**).
-   * Comparación de métricas y gráficos antes y después del filtrado.
-4. **Exportación:**
-   * Guardado del dataset procesado en formato `.csv` limpio.
+Se utilizó el dataset de transacciones [dataset_ventas_sucursales.csv](data/raw/dataset_ventas_sucursales.csv) (1.050 registros y 12 columnas). En el notebook [Data_set_cargado.ipynb](notebooks/Data_set_cargado.ipynb) se ejecutaron las siguientes etapas:
+
+1. **Auditoría:** detección de 30 registros duplicados (`id_venta`), valores nulos en variables categóricas y numéricas, inconsistencias de mayúsculas/minúsculas y valores atípicos (*outliers*) mediante el método **IQR**.
+2. **Estandarización y exportación:** normalización de fechas (`anio_mes`), limpieza de textos y generación del archivo listo para análisis en [dataset_ventas_sucursales_corregido.csv](data/processed/dataset_ventas_sucursales_corregido.csv).
 
 ---
 
-## 🚀 Cómo Ejecutar el Proyecto
+## Exploración Visual e Insights (EDA)
 
-1. Descargá el archivo `.ipynb` de este repositorio (o abrí el enlace directo a Colab).
-2. Ingresá a [Google Colab](https://colab.research.google.com/) y subí el notebook.
-3. Cargá el archivo del dataset en el entorno de ejecución (o montá tu Google Drive si el código lo requiere).
-4. Ejecutá todas las celdas en orden desde el menú: `Entorno de ejecución > Ejecutar todas` (`Ctrl + F9`).
+En el notebook se construyeron 4 gráficos analíticos con Matplotlib y Seaborn:
 
----
-
-## 📊 Dashboard en Power BI (`Proyecto_UTN_PBi.pbix`)
-
-El dashboard interactivo fue construido en **Power BI Desktop** utilizando el dataset procesado (`dataset_ventas_sucursales_corregido.csv`) e incluye:
-
-* **KPIs principales (Tarjetas):**
-  * Facturación Total
-  * Cantidad de Ventas
-  * Unidades Vendidas
-* **Visualizaciones:**
-  1. Facturación Total por Categoría (barras horizontales)
-  2. Evolución Mensual de la Facturación (líneas por `anio_mes`)
-  3. Facturación por Producto (barras horizontales)
-  4. Facturación por Sucursal y Canal de Venta (columnas agrupadas)
-* **Panel de Filtros (Segmentadores):** Sucursal, Canal de Venta y Categoría.
+* **Facturación por categoría:** *Herramientas* y *Construcción* concentran el mayor volumen de ingresos.
+* **Evolución mensual:** se observan variaciones a lo largo de 2025 con picos marcados en determinados meses.
+* **Top 8 productos:** un grupo reducido de productos de mayor ticket impulsa una proporción clave de la facturación.
+* **Sucursal y canal de venta:** el canal *Salón* y *Venta Online* lideran la recaudación en la mayoría de las sucursales.
 
 ---
 
-## 📁 Estructura del Repositorio
+## Dashboard Interactivo (Power BI)
 
-* `Copia de Data_set_cargado.ipynb` — Notebook de Google Colab con auditoría, limpieza y exploración visual.
-* `dataset_ventas_sucursales.csv` — Dataset original.
-* `dataset_ventas_sucursales_corregido.csv` — Dataset procesado para Power BI.
-* `Proyecto_UTN_PBi.pbix` — Dashboard interactivo de Power BI.
-* `README.md` — Documentación del proyecto.
+El tablero [Proyecto_UTN_PBi.pbix](dashboard/Proyecto_UTN_PBi.pbix) sintetiza el análisis con:
 
+* **3 KPIs:** Facturación Total, Cantidad de Ventas y Unidades Vendidas.
+* **4 visualizaciones:** Facturación por Categoría, Evolución Mensual, Facturación por Producto y Facturación por Sucursal y Canal.
+* **Panel de filtros:** segmentadores interactivos por Sucursal, Canal de Venta y Categoría.
 
-* **Institución:** Universidad Tecnológica Nacional (UTN) 
-* **Docente(s):** `[Virginia Marich]`
-* **Nombre del curso:** `[Herramientas básicas para el Análisis de Datos]`
-* **Integrante:**
-  * `[Cristian Lostes]`
+---
+
+## Estructura del Repositorio
+
+* [`/data/raw/`](data/raw/dataset_ventas_sucursales.csv) — Dataset original sin procesar.
+* [`/data/processed/`](data/processed/dataset_ventas_sucursales_corregido.csv) — Dataset procesado para Power BI.
+* [`/notebooks/`](notebooks/Data_set_cargado.ipynb) — Notebook de auditoría, limpieza y EDA en Python.
+* [`/dashboard/`](dashboard/Proyecto_UTN_PBi.pbix) — Archivo de Power BI Desktop (`.pbix`).
+* [`README.md`](README.md) — Documentación principal del proyecto.
+
+---
+
+## Referencias
+
+* [Documentación oficial de pandas](https://pandas.pydata.org/docs/)
+* [Matplotlib](https://matplotlib.org/stable/index.html) y [Seaborn](https://seaborn.pydata.org/)
+* [Microsoft Power BI Documentation](https://learn.microsoft.com/es-es/power-bi/)
